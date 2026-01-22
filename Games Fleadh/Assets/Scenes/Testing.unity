@@ -2062,7 +2062,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0e20a036e242f64d9e29e1bd69be336, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  jumpForce: 11
+  jumpForce: 15
   jumpReleaseMultiplier: 0.5
   coyoteTime: 0.1
   jumpBufferTime: 0.1
@@ -2100,7 +2100,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8dc66ad45e9ff944b9e5d6d4fef3381, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 5
+  maxSpeed: 5
+  accelerationTime: 0.5
   sprintMultiplier: 2
   steps: []
 --- !u!114 &1938714104
@@ -2370,7 +2371,7 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 2
-  m_LinearDamping: 0
+  m_LinearDamping: 1
   m_AngularDamping: 0.05
   m_GravityScale: 1.5
   m_Material: {fileID: 6200000, guid: e080f81627148264b83a55e151bbe74c, type: 2}

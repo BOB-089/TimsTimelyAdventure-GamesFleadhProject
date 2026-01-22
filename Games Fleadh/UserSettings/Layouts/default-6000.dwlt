@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2560
     height: 1336
   m_ShowMode: 4
-  m_Title: Scene
+  m_Title: Game
   m_RootView: {fileID: 2}
   m_MinSize: {x: 875, y: 338}
   m_MaxSize: {x: 10000, y: 10000}
@@ -274,8 +274,8 @@ MonoBehaviour:
     y: 0
     width: 604
     height: 1280
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 20}
   m_Panes:
   - {fileID: 20}
@@ -693,12 +693,11 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: 53240
+      - m_Data: 50250
       m_LastClickedID:
-        m_Data: 53240
+        m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -1334
-      - m_Data: 53240
+      - m_Data: -1314
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1349,7 +1348,7 @@ MonoBehaviour:
   m_Position:
     m_Target: {x: -4.612443, y: 2.4097595, z: -8.449854}
     speed: 2
-    m_Value: {x: -4.210447, y: 2.3765235, z: -8.456011}
+    m_Value: {x: -4.612443, y: 2.4097595, z: -8.449854}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1401,7 +1400,7 @@ MonoBehaviour:
   m_Size:
     m_Target: 13.0655775
     speed: 2
-    m_Value: 13.681233
+    m_Value: 13.0655775
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1580,7 +1579,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scripts
+    - Packages/com.unity.2d.tooling/Editor/Insider/SpriteAtlas/SpriteAtlasIssueReport/SpriteAtlasPageIssue
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1590,7 +1589,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Scripts
+  - Packages/com.unity.2d.tooling/Editor/Insider/SpriteAtlas/SpriteAtlasIssueReport/SpriteAtlasPageIssue
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Users\james\Downloads\gamesfleadhproject-joseph-james\Games
     Fleadh
@@ -1598,23 +1597,28 @@ MonoBehaviour:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 172}
+    scrollPos: {x: 0, y: 415}
     m_SelectedIDs:
-    - m_Data: 55692
+    - m_Data: 55694
     m_LastClickedID:
-      m_Data: 55692
+      m_Data: 55694
     m_ExpandedIDs:
     - m_Data: 0
+    - m_Data: 53414
+    - m_Data: 53416
     - m_Data: 53418
     - m_Data: 53420
     - m_Data: 53422
     - m_Data: 53424
     - m_Data: 53426
     - m_Data: 53428
-    - m_Data: 53430
-    - m_Data: 55644
-    - m_Data: 55694
+    - m_Data: 55696
+    - m_Data: 55698
+    - m_Data: 55700
+    - m_Data: 55702
+    - m_Data: 55704
     - m_Data: 1000000000
+    - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1647,13 +1651,14 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
+    - m_Data: 53414
+    - m_Data: 53416
     - m_Data: 53418
     - m_Data: 53420
     - m_Data: 53422
     - m_Data: 53424
     - m_Data: 53426
     - m_Data: 53428
-    - m_Data: 53430
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1681,12 +1686,13 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: 53240
-    m_LastClickedInstanceID: 53240
+    - m_Data: 50250
+    m_LastClickedInstanceID: 50250
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 102194
     - m_Data: 51018
+    - m_Data: 50248
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 

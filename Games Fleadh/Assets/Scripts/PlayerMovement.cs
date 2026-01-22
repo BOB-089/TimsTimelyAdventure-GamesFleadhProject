@@ -4,9 +4,11 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
-    [SerializeField] private float speed = 5f;
+    [SerializeField] private float maxSpeed = 5f;
+    [SerializeField] private float accelerationTime = 2f;
     [SerializeField] private float sprintMultiplier = 2f;
     private bool sprinting = false;
+    private float acceleration;
     private Vector2 moveDirection;
 
     private PlayerManager playerManager;
@@ -25,23 +27,24 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        if (moveDirection.x != 0) { transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x) * (moveDirection.x < 0 ? -1 : 1), transform.localScale.y, transform.localScale.z); }
+        if (moveDirection.x != 0) { transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x) * Mathf.Sign(moveDirection.x), transform.localScale.y, transform.localScale.z); }
         bool moving = moveDirection != Vector2.zero;
         animator.SetBool("Walking", moving && !sprinting);
         animator.SetBool("Sprinting", moving && sprinting);
-        if (Keyboard.current.leftShiftKey.wasPressedThisFrame) { sprinting = true; }
-        if (Keyboard.current.leftShiftKey.wasReleasedThisFrame) { sprinting = false; }
+        sprinting = Keyboard.current.leftShiftKey.isPressed;
+        Debug.Log(sprinting);
     }
 
     private void FixedUpdate()
     {
-        rb.linearVelocity = new Vector2((sprinting ? sprintMultiplier: 1) * speed * moveDirection.x, rb.linearVelocity.y);
+        acceleration = (maxSpeed / accelerationTime) * (sprinting ? sprintMultiplier : 1);
+        rb.linearVelocity = new Vector2(Mathf.MoveTowards(rb.linearVelocity.x, moveDirection.x * maxSpeed * (sprinting ? sprintMultiplier : 1), acceleration * Time.fixedDeltaTime), rb.linearVelocity.y);
     }
 
-    public void OnMove(InputValue movePosition) 
-    { 
-        moveDirection = new Vector2(movePosition.Get<Vector2>().x, 0f); 
+    public void OnMove(InputValue movePosition)
+    {
+        moveDirection = new Vector2(movePosition.Get<Vector2>().x, 0f);
     }
 
-    public void step() { if (playerManager.grounded) { mainAudioSource.PlayOneShot(steps[Random.Range(0, 3)]); } }
+    public void step() { if (playerManager.grounded) { mainAudioSource.PlayOneShot(steps[Random.Range(0, steps.Length)]); } }
 }
