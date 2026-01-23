@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-james" at "2026-01-20T21:02:01.1377953Z"
 Built from '6000.3/staging' branch; Version is '6000.3.4f1 (fdd3b8998ec4) revision 16634808'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 16225 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-james" at "2026-01-21T23:51:49.7347751Z"
 System  architecture: x64
 Process architecture: x64
-Date: 2026-01-20T21:02:01Z
+Date: 2026-01-21T23:51:49Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.4f1\Editor\Unity.exe
@@ -19,7 +19,7 @@ C:/Users/james/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-53823
+50138
 -licensingIpc
 LicenseClient-james
 -job-worker-count
@@ -67,12 +67,12 @@ C:/Users/james/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [38412]  Target information:
+Player connection [15068]  Target information:
 
-Player connection [38412]  * "[IP] 192.168.0.4 [Port] 0 [Flags] 2 [Guid] 2049269508 [EditorId] 2049269508 [Version] 1048832 [Id] WindowsEditor(7,BOB) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [15068]  * "[IP] 192.168.0.4 [Port] 0 [Flags] 2 [Guid] 3512150223 [EditorId] 3512150223 [Version] 1048832 [Id] WindowsEditor(7,BOB) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [38412] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [38412] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [15068] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15068] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -84,7 +84,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 3.76 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.30 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.4f1 (fdd3b8998ec4)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/Resources/UnitySubsystems
@@ -100,44 +100,44 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56956
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56432
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002366 seconds.
-- Loaded All Assemblies, in  0.528 seconds
+Registered in 0.001674 seconds.
+- Loaded All Assemblies, in  0.429 seconds
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.553 seconds
-Domain Reload Profiling: 1078ms
-	BeginReloadAssembly (188ms)
+- Finished resetting the current domain, in  0.472 seconds
+Domain Reload Profiling: 899ms
+	BeginReloadAssembly (133ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (49ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (58ms)
-	LoadAllAssembliesAndSetupDomain (216ms)
-		LoadAssemblies (184ms)
+	RebuildCommonClasses (42ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (191ms)
+		LoadAssemblies (130ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (213ms)
-			TypeCache.Refresh (211ms)
-				TypeCache.ScanAssembly (197ms)
+		AnalyzeDomain (188ms)
+			TypeCache.Refresh (186ms)
+				TypeCache.ScanAssembly (169ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (553ms)
+	FinalizeReload (473ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (509ms)
+		SetupLoadedEditorAssemblies (432ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (53ms)
+			InitializePlatformSupportModulesInManaged (51ms)
 			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (141ms)
-			ProcessInitializeOnLoadAttributes (218ms)
-			ProcessInitializeOnLoadMethodAttributes (91ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (193ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -149,22 +149,22 @@ Begin MonoManager ReloadAssembly
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              911451e7112e4091b447b77cc091abd4
-  Correlation Id:          9a3e10d3b4bbcb6994933c920c98ae73
-  External correlation Id: 6967978519216141428
+  Session Id:              680c692716d0478bb6eb34a2d83e3a8c
+  Correlation Id:          25bdb3b38a442d1402d908359ce4454f
+  External correlation Id: 6184274107921369665
   Machine Id:              ZVVYFvdtXmGmxE5CMcPgRm8ekwc=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-james" (connect: 0.00s, validation: 0.00s, handshake: 2.30s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-james-notifications" at "2026-01-20T21:02:03.4357517Z"
-[Licensing::Module] Licensing Background thread has ended after 2.30s
-[Licensing::Module] Licensing is initialized (took 0.06s).
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-james" (connect: 0.00s, validation: 0.00s, handshake: 2.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-james-notifications" at "2026-01-21T23:51:51.791229Z"
+[Licensing::Module] Licensing Background thread has ended after 2.06s
+[Licensing::Module] Licensing is initialized (took 0.21s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: F4-YVE5-8SPR-8Y6J-Z955-XXXX
   Product: Unity Personal
   Type: ULF
   Expiration: Unlimited
-- Loaded All Assemblies, in  0.995 seconds
-Refreshing native plugins compatible for Editor in 1.94 ms, found 4 plugins.
+- Loaded All Assemblies, in  1.068 seconds
+Refreshing native plugins compatible for Editor in 1.28 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -172,322 +172,219 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.913 seconds
-Domain Reload Profiling: 1902ms
-	BeginReloadAssembly (267ms)
+- Finished resetting the current domain, in  0.824 seconds
+Domain Reload Profiling: 1887ms
+	BeginReloadAssembly (408ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (7ms)
+		DisableScriptedObjects (5ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (33ms)
-	RebuildCommonClasses (48ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (43ms)
-	LoadAllAssembliesAndSetupDomain (617ms)
-		LoadAssemblies (423ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (566ms)
+		LoadAssemblies (391ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (312ms)
-			TypeCache.Refresh (227ms)
-				TypeCache.ScanAssembly (208ms)
-			BuildScriptInfoCaches (71ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (914ms)
+		AnalyzeDomain (278ms)
+			TypeCache.Refresh (203ms)
+				TypeCache.ScanAssembly (189ms)
+			BuildScriptInfoCaches (59ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (825ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (742ms)
+		SetupLoadedEditorAssemblies (679ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (2ms)
 			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (164ms)
-			ProcessInitializeOnLoadAttributes (430ms)
-			ProcessInitializeOnLoadMethodAttributes (136ms)
-			AfterProcessingInitializeOnLoad (5ms)
+			BeforeProcessingInitializeOnLoad (147ms)
+			ProcessInitializeOnLoadAttributes (394ms)
+			ProcessInitializeOnLoadMethodAttributes (124ms)
+			AfterProcessingInitializeOnLoad (6ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 1.74 ms, found 4 plugins.
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.41 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6930 unused Assets / (5.6 MB). Loaded Objects now: 7747.
-Memory consumption went from 156.9 MB to 151.3 MB.
-Total: 10.151400 ms (FindLiveObjects: 0.601200 ms CreateObjectMapping: 0.616500 ms MarkObjects: 5.777400 ms  DeleteObjects: 3.154800 ms)
+Unloading 6930 unused Assets / (5.2 MB). Loaded Objects now: 7747.
+Memory consumption went from 158.9 MB to 153.7 MB.
+Total: 9.307700 ms (FindLiveObjects: 0.871200 ms CreateObjectMapping: 0.576300 ms MarkObjects: 5.316200 ms  DeleteObjects: 2.542700 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 374287.543793 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_329.asset
-  artifactKey: Guid(6cd3669e3b4e30c4fa14bc0b64edb2ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_329.asset using Guid(6cd3669e3b4e30c4fa14bc0b64edb2ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '26825bce65f5af8c3006decae3caaf4e') in 0.0878098 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 470873.957465 seconds.
+  path: Packages/com.unity.2d.tooling/Editor/Insider/SpriteAtlas/SpriteAtlasIssueReport/SpriteAtlasPageIssue/AtlasPageReportSettings.uss
+  artifactKey: Guid(12ce7a28dfc7465fa6ef94d40b586de7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.2d.tooling/Editor/Insider/SpriteAtlas/SpriteAtlasIssueReport/SpriteAtlasPageIssue/AtlasPageReportSettings.uss using Guid(12ce7a28dfc7465fa6ef94d40b586de7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bedc4d1ead36b2639dc65be33c2ea5f1') in 0.0255681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_394.asset
-  artifactKey: Guid(528af9d9d0de25545866677cef042a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_394.asset using Guid(528af9d9d0de25545866677cef042a62) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '195af4f453b527ebf00c570672bf7d7b') in 0.0165451 seconds
+  Time since last request: 22.030662 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Tileset/water2.png
+  artifactKey: Guid(66c9e337313f8c643bbc8515e402bcc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Tileset/water2.png using Guid(66c9e337313f8c643bbc8515e402bcc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cfb8163a11c23e9c5288872d60594dc8') in 0.0732209 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_387.asset
-  artifactKey: Guid(b79b56448111a414c984d55e45c9d935) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_387.asset using Guid(b79b56448111a414c984d55e45c9d935) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8859c9e4a403006f6ace8b75a8040e96') in 0.0313731 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.81 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.6 MB). Loaded Objects now: 7757.
+Memory consumption went from 157.6 MB to 153.0 MB.
+Total: 9.746100 ms (FindLiveObjects: 0.921700 ms CreateObjectMapping: 0.929000 ms MarkObjects: 5.901500 ms  DeleteObjects: 1.992400 ms)
 
+Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_330.asset
-  artifactKey: Guid(b7cfe96cb09b8554fb83c6f30128ea4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_330.asset using Guid(b7cfe96cb09b8554fb83c6f30128ea4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1fdc4c25e178ef42c0d39329d7ef66ed') in 0.0178643 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_414.asset
-  artifactKey: Guid(ebea5a21c24b8bc4684608716a58aa46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_414.asset using Guid(ebea5a21c24b8bc4684608716a58aa46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dbb9e3ca04ebadea765e74bbbbd2716a') in 0.031348 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 13.745684 seconds.
+  path: Assets/Tim - characterAnimations - v1.2.zip
+  artifactKey: Guid(6085222ed29775d4fa26b5d315419bad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Tim - characterAnimations - v1.2.zip using Guid(6085222ed29775d4fa26b5d315419bad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '06059681b1eb593f3e6c98fdec26913f') in 0.0562682 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000016 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_341.asset
-  artifactKey: Guid(ba730a341f4106f479704f67d373f05b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_341.asset using Guid(ba730a341f4106f479704f67d373f05b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f218609b7ac5d51152a0f10c9eb84034') in 0.0167536 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_381.asset
-  artifactKey: Guid(5a811545da951494eaa33a3bfe2230cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_381.asset using Guid(5a811545da951494eaa33a3bfe2230cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '911db6048329ce02c548152cd647e34b') in 0.0169546 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_342.asset
-  artifactKey: Guid(eefb870f8b3216b47a19002b3d95cac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_342.asset using Guid(eefb870f8b3216b47a19002b3d95cac2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b80d2652ae1052aebd9610f920b88c01') in 0.0144637 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_348.asset
-  artifactKey: Guid(ca78c23014efc594a883c66f01c0e7c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_348.asset using Guid(ca78c23014efc594a883c66f01c0e7c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6fe92a5b1f32f7b0be2c45af075bb8c2') in 0.01639 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_413.asset
-  artifactKey: Guid(1da1460cf350c564787a816c534ec46a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_413.asset using Guid(1da1460cf350c564787a816c534ec46a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '99732685f673f6de143938e1b3b48853') in 0.0210896 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_339.asset
-  artifactKey: Guid(eb78f6331ea0377439c3cdd8087ff92c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_339.asset using Guid(eb78f6331ea0377439c3cdd8087ff92c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0e595c849582430fb5211257567df2ea') in 0.0381008 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_383.asset
-  artifactKey: Guid(7fdb1e9c53eaf7b4cba2a513e4bcf42c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_383.asset using Guid(7fdb1e9c53eaf7b4cba2a513e4bcf42c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7c6811e4c444d5d963eb61f8d21159fc') in 0.0145784 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000024 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_344.asset
-  artifactKey: Guid(1d1ed3527f6f5d2489b5a340cb53ee30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_344.asset using Guid(1d1ed3527f6f5d2489b5a340cb53ee30) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '79bc922a586a8d782a7b88fb9ded0624') in 0.038893 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Scripts/GravityInvert.cs
-  artifactKey: Guid(0549d9b41e9daec49a45f89665de6483) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/GravityInvert.cs using Guid(0549d9b41e9daec49a45f89665de6483) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '63ae1e1f39ae2c58b1833411a679ff04') in 0.0859282 seconds
+  path: Assets/PlayerMovermentWithAcceleration/PlayerMovement.cs
+  artifactKey: Guid(d58b95dae00580a438149e907aa6004c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/PlayerMovermentWithAcceleration/PlayerMovement.cs using Guid(d58b95dae00580a438149e907aa6004c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b7f30dfd8e833b9ef009218988568250') in 0.0399882 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_424.asset
-  artifactKey: Guid(337b8ac8ca915c340a0f8d5470792bbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_424.asset using Guid(337b8ac8ca915c340a0f8d5470792bbf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '08672ba5dda3f2fdde4d9c287d0444bf') in 0.0160015 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 8.521201 seconds.
+  path: Assets/magic staff pack.zip
+  artifactKey: Guid(53f888b4d99ca364a8dcbfff30eaf900) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/magic staff pack.zip using Guid(53f888b4d99ca364a8dcbfff30eaf900) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4771eb7e9bb6491b086cedacacd49593') in 0.0013944 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_398.asset
-  artifactKey: Guid(6cd52e047e2b6e44994340b886ebb1ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_398.asset using Guid(6cd52e047e2b6e44994340b886ebb1ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6d5f0ba388d17362d7b231969907ce3b') in 0.0172382 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 16.576334 seconds.
+  path: Assets/magic staff pack/magic staff pack
+  artifactKey: Guid(fb2f00734bc4dc24fa74e8bc9c6c1053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/magic staff pack/magic staff pack using Guid(fb2f00734bc4dc24fa74e8bc9c6c1053) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8d6ffd7a749529e3250179b793f6eb91') in 0.0180237 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000037 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_331.asset
-  artifactKey: Guid(7481b1bc8de99b44e85c11414203b916) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_331.asset using Guid(7481b1bc8de99b44e85c11414203b916) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5a7b5e5f1b0221a20fec48dcfba3eaf4') in 0.0192731 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_367.asset
-  artifactKey: Guid(aa866c7a30db8114d821b743c8a190a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_367.asset using Guid(aa866c7a30db8114d821b743c8a190a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd03545c6d9f01eda89aa55a82c851af8') in 0.0153139 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_369.asset
-  artifactKey: Guid(66a29a236e124994395120d7a53b8056) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_369.asset using Guid(66a29a236e124994395120d7a53b8056) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6eef47dc9bf6e29b23fe2787c7237be1') in 0.0441759 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_439.asset
-  artifactKey: Guid(16ef15c2b5f111b43a1c9ca3d78371e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_439.asset using Guid(16ef15c2b5f111b43a1c9ca3d78371e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e6e3f059a72f94704b0f79415b355c6') in 0.0162068 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000021 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_392.asset
-  artifactKey: Guid(dbb47818707b2814b907b1e820a35365) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_392.asset using Guid(dbb47818707b2814b907b1e820a35365) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1b563cacabaa98b75fea2ac63825b25d') in 0.0152355 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_430.asset
-  artifactKey: Guid(8b8bf2c27f727274bae6db19dac608bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_430.asset using Guid(8b8bf2c27f727274bae6db19dac608bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4e3deb4b781815f09df57df4044a8ba8') in 0.0150332 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 0.000016 seconds.
+  path: Assets/magic staff pack
+  artifactKey: Guid(09d67717b8d568c41835db61e4b6b715) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/magic staff pack using Guid(09d67717b8d568c41835db61e4b6b715) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd9f6506abf7d94421e066bf67df0167') in 0.0154173 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000017 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_351.asset
-  artifactKey: Guid(7925c777e92a5e641b63d4a76e342285) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_351.asset using Guid(7925c777e92a5e641b63d4a76e342285) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e8c0bff30d67477f22c3f3fa556b15f1') in 0.014942 seconds
+  path: Assets/magic staff pack/magic staff pack/mage staff.png
+  artifactKey: Guid(3cadc776b476a7e43b585c24b95eed88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/magic staff pack/magic staff pack/mage staff.png using Guid(3cadc776b476a7e43b585c24b95eed88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '630aadba98615af6a5547504166f1ab1') in 0.0750037 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/magic staff pack/magic staff pack/trident staff.png
+  artifactKey: Guid(f75e4f53db69d424db3f59477e3276b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/magic staff pack/magic staff pack/trident staff.png using Guid(f75e4f53db69d424db3f59477e3276b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a3b6d38cf57bd7308b62b8fcd5611313') in 0.0520147 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.466897 seconds.
+  path: Assets/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/shadow_transparent.png
+  artifactKey: Guid(930f7221c618c6d4d9d052ab4e9ca2a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/shadow_transparent.png using Guid(930f7221c618c6d4d9d052ab4e9ca2a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7a1f8c836d67ec1808b90660b6637726') in 0.0225979 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
   Time since last request: 0.000027 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_357.asset
-  artifactKey: Guid(9fd864aa807fa5040ae79fefe6009743) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_357.asset using Guid(9fd864aa807fa5040ae79fefe6009743) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '709f4a35f66ccadea674eb80ea82ab30') in 0.0173006 seconds
+  path: Assets/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/JumpPack_CharacterSpriteSheet.png
+  artifactKey: Guid(4aecd95f1a3da29468d8b5279ed2836b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/JumpPack_CharacterSpriteSheet.png using Guid(4aecd95f1a3da29468d8b5279ed2836b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c8f332945c9b6f1323235b302926bf6e') in 0.0452358 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 35
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.770563 seconds.
+  path: Assets/Prefabs/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2
+  artifactKey: Guid(492a168be58e3904f8fe4d0c974484cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2 using Guid(492a168be58e3904f8fe4d0c974484cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '376ca894b48c2bae905f71fce8da3c8b') in 0.0190639 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Prefabs/magic staff pack/magic staff pack/holy staff.png
+  artifactKey: Guid(cb4eee863ea7069468f9e5754ac2b867) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/magic staff pack/magic staff pack/holy staff.png using Guid(cb4eee863ea7069468f9e5754ac2b867) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '271f2e87f10ca1d63adc4ccb51a084e4') in 0.0194636 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_365.asset
-  artifactKey: Guid(32a1a3f14a28cd84f9e4c2c028b5debc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_365.asset using Guid(32a1a3f14a28cd84f9e4c2c028b5debc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fed08b2e9c17964e92bd9cc39f366692') in 0.0151821 seconds
+  Time since last request: 0.000030 seconds.
+  path: Assets/Prefabs/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/shadow.png
+  artifactKey: Guid(3a3dd009332b04c47b206fbb893ca492) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/shadow.png using Guid(3a3dd009332b04c47b206fbb893ca492) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9d07919dfb50a51c17d0f5bf97eb9033') in 0.0177541 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_393.asset
-  artifactKey: Guid(0992e3d495956484bb478d9da94332f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_393.asset using Guid(0992e3d495956484bb478d9da94332f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '55485b939a1d48b1bb90c0d5a3e1e9c7') in 0.0146753 seconds
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/README.txt
+  artifactKey: Guid(1220a40c71e435448aede2add962cb3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/README.txt using Guid(1220a40c71e435448aede2add962cb3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '42de8681ae37ed2cefb3245afc8f635a') in 0.0150082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.316421 seconds.
+  path: Assets/Prefabs/Player/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2
+  artifactKey: Guid(492a168be58e3904f8fe4d0c974484cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Player/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2 using Guid(492a168be58e3904f8fe4d0c974484cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cfac30ebc3695c31665db190e900c60b') in 0.0165635 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Prefabs/Player/magic staff pack/magic staff pack/ice staff.png
+  artifactKey: Guid(870ce77cc2b01274cb5f7a391bcd9296) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Player/magic staff pack/magic staff pack/ice staff.png using Guid(870ce77cc2b01274cb5f7a391bcd9296) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '457b1afc4c3992735d77da4b8abbe326') in 0.0197827 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000123 seconds.
-  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_375.asset
-  artifactKey: Guid(dc9c655b615029f4380d0a26c7d7bbcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/DungeonTileMap/Tilesetv3_375.asset using Guid(dc9c655b615029f4380d0a26c7d7bbcb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6a540d2763afb6cc45c65959cee6562f') in 0.0168473 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 20.701974 seconds.
-  path: Assets/Settings/Renderer2D.asset
-  artifactKey: Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Settings/Renderer2D.asset using Guid(424799608f7334c24bf367e4bbfa7f9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '403a0a9c0aeae1e5730532c1b4a28511') in 0.0013433 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 0.000018 seconds.
+  path: Assets/Prefabs/Player/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/JumpPack_CharacterSpriteSheet.png
+  artifactKey: Guid(4aecd95f1a3da29468d8b5279ed2836b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Player/Tim - characterAnimations - v1.2/Tim - characterAnimations - v1.2/JumpPack_CharacterSpriteSheet.png using Guid(4aecd95f1a3da29468d8b5279ed2836b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e2e53afca28a43014be43b69e8f51d0f') in 0.0494575 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 35
 
 ========================================================================
 Received Prepare
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-- Loaded All Assemblies, in  0.850 seconds
-Refreshing native plugins compatible for Editor in 1.47 ms, found 4 plugins.
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.824 seconds
-Domain Reload Profiling: 1673ms
-	BeginReloadAssembly (242ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (17ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (56ms)
-	RebuildCommonClasses (39ms)
-	RebuildNativeTypeToScriptingClass (16ms)
-	initialDomainReloadingComplete (29ms)
-	LoadAllAssembliesAndSetupDomain (521ms)
-		LoadAssemblies (385ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (237ms)
-			TypeCache.Refresh (8ms)
-				TypeCache.ScanAssembly (0ms)
-			BuildScriptInfoCaches (211ms)
-			ResolveRequiredComponents (14ms)
-	FinalizeReload (825ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (662ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (177ms)
-			ProcessInitializeOnLoadAttributes (386ms)
-			ProcessInitializeOnLoadMethodAttributes (84ms)
-			AfterProcessingInitializeOnLoad (7ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (15ms)
-Refreshing native plugins compatible for Editor in 1.72 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.30 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6928 unused Assets / (4.8 MB). Loaded Objects now: 7758.
-Memory consumption went from 158.1 MB to 153.3 MB.
-Total: 9.295500 ms (FindLiveObjects: 0.615700 ms CreateObjectMapping: 0.765300 ms MarkObjects: 5.579000 ms  DeleteObjects: 2.333900 ms)
+Unloading 6920 unused Assets / (4.6 MB). Loaded Objects now: 7758.
+Memory consumption went from 157.8 MB to 153.2 MB.
+Total: 12.866200 ms (FindLiveObjects: 0.663500 ms CreateObjectMapping: 0.929900 ms MarkObjects: 8.122400 ms  DeleteObjects: 3.148900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.09 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6919 unused Assets / (4.4 MB). Loaded Objects now: 7757.
+Memory consumption went from 157.8 MB to 153.4 MB.
+Total: 12.925200 ms (FindLiveObjects: 0.604400 ms CreateObjectMapping: 1.029900 ms MarkObjects: 8.592600 ms  DeleteObjects: 2.696700 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout

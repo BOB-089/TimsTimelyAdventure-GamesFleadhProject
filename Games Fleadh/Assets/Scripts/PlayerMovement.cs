@@ -1,6 +1,7 @@
 using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Windows;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -8,8 +9,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float accelerationTime = 2f;
     [SerializeField] private float sprintMultiplier = 2f;
     private bool sprinting = false;
-    private float acceleration;
     private Vector2 moveDirection;
+    private float input;
 
     private PlayerManager playerManager;
     private Rigidbody2D rb;
@@ -27,23 +28,27 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        if (moveDirection.x != 0) { transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x) * Mathf.Sign(moveDirection.x), transform.localScale.y, transform.localScale.z); }
+        float axisInput = Vector2.Dot(moveDirection, playerManager.moveAxis);
+        if (axisInput != 0) { transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x) * Mathf.Sign(axisInput), transform.localScale.y, transform.localScale.z); } // uses Vector3 to preserve camera z
         bool moving = moveDirection != Vector2.zero;
         animator.SetBool("Walking", moving && !sprinting);
         animator.SetBool("Sprinting", moving && sprinting);
         sprinting = Keyboard.current.leftShiftKey.isPressed;
-        Debug.Log(sprinting);
     }
 
     private void FixedUpdate()
     {
-        acceleration = (maxSpeed / accelerationTime) * (sprinting ? sprintMultiplier : 1);
-        rb.linearVelocity = new Vector2(Mathf.MoveTowards(rb.linearVelocity.x, moveDirection.x * maxSpeed * (sprinting ? sprintMultiplier : 1), acceleration * Time.fixedDeltaTime), rb.linearVelocity.y);
+        float acceleration = (maxSpeed / accelerationTime) * (sprinting ? sprintMultiplier : 1);
+        float moveVelocity = Vector2.Dot(rb.linearVelocity, playerManager.moveAxis);
+        float gravityVelocity = Vector2.Dot(rb.linearVelocity, playerManager.gravityDirection);
+        float targetVelocity = input * maxSpeed * (sprinting ? sprintMultiplier : 1);
+        rb.linearVelocity = playerManager.moveAxis * Mathf.MoveTowards(moveVelocity, targetVelocity, acceleration * Time.fixedDeltaTime) + playerManager.gravityDirection * gravityVelocity;
     }
 
     public void OnMove(InputValue movePosition)
     {
-        moveDirection = new Vector2(movePosition.Get<Vector2>().x, 0f);
+        input = movePosition.Get<Vector2>().x;
+        moveDirection = playerManager.moveAxis * input;
     }
 
     public void step() { if (playerManager.grounded) { mainAudioSource.PlayOneShot(steps[Random.Range(0, steps.Length)]); } }

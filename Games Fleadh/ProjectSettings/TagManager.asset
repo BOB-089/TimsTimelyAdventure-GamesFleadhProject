@@ -8,6 +8,9 @@ TagManager:
   - Coin
   - Key
   - Merchant
+  - GravityCeiling
+  - GravityLeftWall
+  - GravityRightWall
   layers:
   - Default
   - TransparentFX
