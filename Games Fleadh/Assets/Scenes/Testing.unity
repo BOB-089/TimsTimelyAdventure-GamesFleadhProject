@@ -2935,7 +2935,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0e20a036e242f64d9e29e1bd69be336, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  jumpForce: 15
+  jumpForce: 25
   jumpReleaseMultiplier: 0.5
   coyoteTime: 0.1
   jumpBufferTime: 0.1
@@ -2976,8 +2976,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   maxSpeed: 5
-  accelerationTime: 0.5
-  sprintMultiplier: 2
+  accelerationTime: 0.3
+  sprintMultiplier: 3
+  decelerationMultiplier: 10
   steps: []
 --- !u!114 &1938714104
 MonoBehaviour:
@@ -3183,7 +3184,7 @@ Animator:
   m_GameObject: {fileID: 1938714100}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b85ceba71ddb1914f9819f13d6a53564, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -3245,9 +3246,9 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 2
-  m_LinearDamping: 1
+  m_LinearDamping: 0.05
   m_AngularDamping: 0.05
-  m_GravityScale: 1.5
+  m_GravityScale: 6
   m_Material: {fileID: 6200000, guid: e080f81627148264b83a55e151bbe74c, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
