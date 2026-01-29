@@ -1,6 +1,7 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.5f1-a1ec4b2f2d19' branch; Version is '6000.3.5f2 (3fa8bc678cb0) revision 4171964'; Using compiler version '194234433'; Build Type 'Release'
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 [Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00327279" at "2026-01-28T15:14:39.7309573Z"
 OS: 'Windows 11  (10.0.26100) Education' Language: 'en' Physical Memory: 32477 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
@@ -8,12 +9,17 @@ System  architecture: x64
 Process architecture: x64
 Date: 2026-01-28T15:14:39Z
 =======
+=======
+>>>>>>> Stashed changes
 OS: 'Windows 11  (10.0.26100) Education' Language: 'en' Physical Memory: 32477 MB
 [Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00330758" at "2026-01-28T16:42:26.4020848Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
 Date: 2026-01-28T16:42:26Z
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 
 COMMAND LINE ARGUMENTS:
@@ -25,6 +31,7 @@ C:\Program Files\Unity 6000.3.5f2\Editor\Unity.exe
 AssetImportWorker5
 -projectPath
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 C:/Users/A00327279/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
 -logFile
 Logs/AssetImportWorker5.log
@@ -33,6 +40,8 @@ Logs/AssetImportWorker5.log
 -licensingIpc
 LicenseClient-A00327279
 =======
+=======
+>>>>>>> Stashed changes
 C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
 -logFile
 Logs/AssetImportWorker5.log
@@ -40,6 +49,9 @@ Logs/AssetImportWorker5.log
 63350
 -licensingIpc
 LicenseClient-A00330758
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 -job-worker-count
 9
@@ -50,8 +62,13 @@ LicenseClient-A00330758
 -name
 AssetImport
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 Successfully changed project path to: C:/Users/A00327279/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
 C:/Users/A00327279/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
+=======
+Successfully changed project path to: C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
+C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
+>>>>>>> Stashed changes
 =======
 Successfully changed project path to: C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
 C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
@@ -92,6 +109,7 @@ C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 Player connection [10924]  Target information:
 
 Player connection [10924]  * "[IP] 192.168.222.20 [Port] 0 [Flags] 2 [Guid] 1213591409 [EditorId] 1213591409 [Version] 1048832 [Id] WindowsEditor(7,AT-X207-11) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
@@ -101,6 +119,8 @@ Player connection [10924]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 121359
 Player connection [10924] Host joined multi-casting on [225.0.0.222:54997]...
 Player connection [10924] Host joined alternative multi-casting on [225.0.0.222:34997]...
 =======
+=======
+>>>>>>> Stashed changes
 Player connection [21884]  Target information:
 
 Player connection [21884]  * "[IP] 192.168.222.182 [Port] 0 [Flags] 2 [Guid] 3427164602 [EditorId] 3427164602 [Version] 1048832 [Id] WindowsEditor(7,AT-X207-12) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
@@ -109,6 +129,9 @@ Player connection [21884]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 342716
 
 Player connection [21884] Host joined multi-casting on [225.0.0.222:54997]...
 Player connection [21884] Host joined alternative multi-casting on [225.0.0.222:34997]...
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 JobSystem: Creating JobQueue using job-worker-count value 9
 Input System module state changed to: Initialized.
@@ -122,17 +145,23 @@ Library Redirect Path: Library/
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 Refreshing native plugins compatible for Editor in 3.95 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity 6000.3.5f2/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/A00327279/Downloads/gamesfleadhproject-joseph-james/Games Fleadh/Assets
 =======
+=======
+>>>>>>> Stashed changes
 Refreshing native plugins compatible for Editor in 4.37 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity 6000.3.5f2/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh/Assets
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
@@ -141,7 +170,11 @@ Direct3D:
     Vendor:   NVIDIA
     VRAM:     10053 MB
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
     Driver:   32.0.15.8142
+=======
+    Driver:   32.0.15.6624
+>>>>>>> Stashed changes
 =======
     Driver:   32.0.15.6624
 >>>>>>> Stashed changes
@@ -149,6 +182,7 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity 6000.3.5f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity 6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity 6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56164
 Begin MonoManager ReloadAssembly
@@ -163,6 +197,8 @@ Mono: successfully reloaded assembly
 Domain Reload Profiling: 1112ms
 	BeginReloadAssembly (189ms)
 =======
+=======
+>>>>>>> Stashed changes
 Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56684
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
@@ -175,12 +211,16 @@ Mono: successfully reloaded assembly
 - Finished resetting the current domain, in  0.539 seconds
 Domain Reload Profiling: 1064ms
 	BeginReloadAssembly (169ms)
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 	RebuildCommonClasses (48ms)
 	RebuildNativeTypeToScriptingClass (16ms)
@@ -204,6 +244,8 @@ Domain Reload Profiling: 1064ms
 			ProcessInitializeOnLoadAttributes (184ms)
 			ProcessInitializeOnLoadMethodAttributes (101ms)
 =======
+=======
+>>>>>>> Stashed changes
 	RebuildCommonClasses (47ms)
 	RebuildNativeTypeToScriptingClass (16ms)
 	initialDomainReloadingComplete (59ms)
@@ -225,6 +267,9 @@ Domain Reload Profiling: 1064ms
 			BeforeProcessingInitializeOnLoad (114ms)
 			ProcessInitializeOnLoadAttributes (194ms)
 			ProcessInitializeOnLoadMethodAttributes (104ms)
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
@@ -235,6 +280,7 @@ Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
 [Licensing::Module] Licensing is not yet initialized.
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
@@ -255,6 +301,8 @@ Begin MonoManager ReloadAssembly
 - Loaded All Assemblies, in  1.492 seconds
 Refreshing native plugins compatible for Editor in 2.37 ms, found 4 plugins.
 =======
+=======
+>>>>>>> Stashed changes
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.17.4'.
@@ -279,6 +327,9 @@ Refreshing native plugins compatible for Editor in 2.37 ms, found 4 plugins.
   Expiration: Unlimited
 - Loaded All Assemblies, in  4.125 seconds
 Refreshing native plugins compatible for Editor in 2.38 ms, found 4 plugins.
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
@@ -288,9 +339,15 @@ Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 - Finished resetting the current domain, in  1.156 seconds
 Domain Reload Profiling: 2643ms
 	BeginReloadAssembly (609ms)
+=======
+- Finished resetting the current domain, in  1.069 seconds
+Domain Reload Profiling: 5188ms
+	BeginReloadAssembly (3249ms)
+>>>>>>> Stashed changes
 =======
 - Finished resetting the current domain, in  1.069 seconds
 Domain Reload Profiling: 5188ms
@@ -300,6 +357,7 @@ Domain Reload Profiling: 5188ms
 		DisableScriptedObjects (7ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 		CreateAndSetChildDomain (52ms)
 	RebuildCommonClasses (45ms)
@@ -631,6 +689,8 @@ Received Import Request.
 Start importing Assets/Shaders/GravityZoneCeiling Shader.shadergraph using Guid(3f803c0ad8be07c4c94a3e2b4ea59d5a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '786b66186b5b2ab9169ffa9689ecf504') in 0.6329489 seconds
 Number of updated asset objects reloaded before import = 1Number of asset objects unloaded after import = 1
 =======
+=======
+>>>>>>> Stashed changes
 		CreateAndSetChildDomain (64ms)
 	RebuildCommonClasses (55ms)
 	RebuildNativeTypeToScriptingClass (17ms)
@@ -3216,6 +3276,9 @@ Received Import Request.
   artifactKey: Guid(3cadc776b476a7e43b585c24b95eed88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
 Start importing Assets/Sprites/Magic Staffs/magic staff pack/mage staff.png using Guid(3cadc776b476a7e43b585c24b95eed88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ec624174e1f464da382d124768ece91') in 0.0344849 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 
 ========================================================================
@@ -3223,8 +3286,13 @@ Received Prepare
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 - Loaded All Assemblies, in  1.127 seconds
 Refreshing native plugins compatible for Editor in 1.74 ms, found 4 plugins.
+=======
+- Loaded All Assemblies, in  1.030 seconds
+Refreshing native plugins compatible for Editor in 2.95 ms, found 4 plugins.
+>>>>>>> Stashed changes
 =======
 - Loaded All Assemblies, in  1.030 seconds
 Refreshing native plugins compatible for Editor in 2.95 ms, found 4 plugins.
@@ -3235,6 +3303,7 @@ Native extension for WindowsStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 - Finished resetting the current domain, in  0.974 seconds
 Domain Reload Profiling: 2104ms
@@ -3278,6 +3347,8 @@ Total: 14.299700 ms (FindLiveObjects: 1.181800 ms CreateObjectMapping: 1.629500 
 
 Prepare: number of updated asset objects reloaded= 1
 =======
+=======
+>>>>>>> Stashed changes
 - Finished resetting the current domain, in  0.922 seconds
 Domain Reload Profiling: 1954ms
 	BeginReloadAssembly (281ms)
@@ -3322,5 +3393,9 @@ Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AssetImportWorker is now disconnected from the server
 Process exiting
+<<<<<<< Updated upstream
+Exiting without the bug reporter. Application will terminate with return code 0
+>>>>>>> Stashed changes
+=======
 Exiting without the bug reporter. Application will terminate with return code 0
 >>>>>>> Stashed changes

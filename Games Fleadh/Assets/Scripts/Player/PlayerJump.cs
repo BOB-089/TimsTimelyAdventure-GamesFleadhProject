@@ -57,6 +57,8 @@ public class PlayerJump : MonoBehaviour
             coyoteTimeCounter = coyoteTime;
             if (wasAirborne)
             {
+                animator.SetTrigger("Land");
+                animator.ResetTrigger("Jump");
                 mainAudioSource.PlayOneShot(land, Mathf.InverseLerp(0f, 10f, Mathf.Abs(gravityAxisVelocity)));
                 wasAirborne = false;
             }
