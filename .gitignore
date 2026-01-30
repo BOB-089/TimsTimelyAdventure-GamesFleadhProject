@@ -34,3 +34,22 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+
+# Additional Unity ignores
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Extra ProjectSettings files that cause noise
+ProjectSettings/UnityConnectSettings.asset
+ProjectSettings/ClusterInputManager.asset
+ProjectSettings/PackageManagerSettings.asset
+ProjectSettings/VersionControlSettings.asset
+
+# IDE folders
+.idea/
+.vscode/
+
+# Unity cache DB files
+*.opendb
+*.VC.db
