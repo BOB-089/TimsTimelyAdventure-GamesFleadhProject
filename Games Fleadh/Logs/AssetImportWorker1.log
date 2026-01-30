@@ -269,3 +269,35 @@ Received Import Request.
 Start importing Assets/Animations/Player/Player.controller using Guid(b85ceba71ddb1914f9819f13d6a53564) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2c6899a47914b4e99f81ff6efedba6b1') in 0.0270632 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
 
+========================================================================
+Received Import Request.
+  Time since last request: 299.885224 seconds.
+  path: Assets/Sprites/Magic Staffs/magic staff pack/trident staff.png
+  artifactKey: Guid(97a6561c3e1e761439a19e16ab3cd571) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Magic Staffs/magic staff pack/trident staff.png using Guid(97a6561c3e1e761439a19e16ab3cd571) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aa5920d37dcf6b15c4b32ff6212a41bd') in 0.0290534 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Sprites/Magic Staffs/magic staff pack/fire staff.png
+  artifactKey: Guid(2833cce2434bc9746b7aed2ba9ef1df3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Magic Staffs/magic staff pack/fire staff.png using Guid(2833cce2434bc9746b7aed2ba9ef1df3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '40322a00d37eb4ae30760497f9495b46') in 0.0236142 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Sprites/Magic Staffs/magic staff pack
+  artifactKey: Guid(2354850bf2e98a84cbd782393981292e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Magic Staffs/magic staff pack using Guid(2354850bf2e98a84cbd782393981292e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5f9ac37491c9c3ed9be220f6d72f0a9e') in 0.0181286 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Sprites/Magic Staffs/magic staff pack/ice staff.png
+  artifactKey: Guid(6b6d8a85949627846a3f79d6e5ac2fbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Magic Staffs/magic staff pack/ice staff.png using Guid(6b6d8a85949627846a3f79d6e5ac2fbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '08929f8ee75b7be901436fde539b82b3') in 0.0238231 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+

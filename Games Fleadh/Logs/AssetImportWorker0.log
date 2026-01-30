@@ -261,3 +261,65 @@ Received Import Request.
 Start importing Assets/Prefabs/Gravity Zones/GZ LeftWall.prefab using Guid(e5a8c24c110fc7e4d8e70a352faca332) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f87da9ffe7d73c9eb62168b72604632d') in 0.0536925 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
 
+========================================================================
+Received Import Request.
+  Time since last request: 299.889951 seconds.
+  path: Assets/Sprites/Magic Staffs/magic staff pack/holy staff.png
+  artifactKey: Guid(35182cf14f9349b4c98d4c9f611875a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Magic Staffs/magic staff pack/holy staff.png using Guid(35182cf14f9349b4c98d4c9f611875a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cadfd2099e4b020fe6ac3c18762f55ab') in 0.0271858 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Animations/Player/player_jump.anim
+  artifactKey: Guid(002af0cb496fe4a4b9bc29c5e1a0f81e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Animations/Player/player_jump.anim using Guid(002af0cb496fe4a4b9bc29c5e1a0f81e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)The file 'Assets/Animations/Player/player_jump.anim' seems to have merge conflicts. Please open it in a text editor and fix the merge.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:LoadMainAssetAtPath (string)
+UnityEditor.Search.AssetIndexer:IndexProperties (int&,string&,bool&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexArtifactImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
+
+[ line 0]
+
+ -> (artifact id: 'dcdcaa4805894a383007b26c5a45faef') in 0.0194855 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sprites/Magic Staffs/magic staff pack/mage staff.png
+  artifactKey: Guid(2eaf23db21421df48a0c5404237916e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Sprites/Magic Staffs/magic staff pack/mage staff.png using Guid(2eaf23db21421df48a0c5404237916e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd2343684edd57e0811d2f94a74c7066a') in 0.0282989 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/UpdatedScripts
+  artifactKey: Guid(f19981898b04ab4449fa771346473238) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/UpdatedScripts using Guid(f19981898b04ab4449fa771346473238) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '58538d9608a9f3a18a535a9fca746ec0') in 0.0169865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Animations/Player/Player.controller
+  artifactKey: Guid(b85ceba71ddb1914f9819f13d6a53564) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Animations/Player/Player.controller using Guid(b85ceba71ddb1914f9819f13d6a53564) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)The file 'Assets/Animations/Player/Player.controller' seems to have merge conflicts. Please open it in a text editor and fix the merge.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:LoadMainAssetAtPath (string)
+UnityEditor.Search.AssetIndexer:IndexProperties (int&,string&,bool&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexArtifactImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
+
+[ line 0]
+
+ -> (artifact id: '62c6ea262e60932152b4ca3852ced79f') in 0.0157643 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
