@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.5f1-a1ec4b2f2d19' branch; Version is '6000.3.5f2 (3fa8bc678cb0) revision 4171964'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26100) Education' Language: 'en' Physical Memory: 32477 MB
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00330758" at "2026-01-30T14:18:56.0705987Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00330758" at "2026-01-30T14:57:43.6528849Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-01-30T14:18:56Z
+Date: 2026-01-30T14:57:43Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity 6000.3.5f2\Editor\Unity.exe
@@ -19,7 +19,7 @@ C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
 -logFile
 Logs/AssetImportWorker3.log
 -srvPort
-53442
+65305
 -licensingIpc
 LicenseClient-A00330758
 -job-worker-count
@@ -67,14 +67,14 @@ C:/Users/A00330758/Documents/GitHub/gamesfleadhproject-joseph-james/Games Fleadh
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [14656]  Target information:
+Player connection [25304]  Target information:
 
-Player connection [14656]  * "[IP] 192.168.222.182 [Port] 0 [Flags] 2 [Guid] 3599049569 [EditorId] 3599049569 [Version] 1048832 [Id] WindowsEditor(7,AT-X207-12) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [25304]  * "[IP] 192.168.222.182 [Port] 0 [Flags] 2 [Guid] 223070818 [EditorId] 223070818 [Version] 1048832 [Id] WindowsEditor(7,AT-X207-12) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [14656]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3599049569 [EditorId] 3599049569 [Version] 1048832 [Id] WindowsEditor(7,AT-X207-12) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [25304]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 223070818 [EditorId] 223070818 [Version] 1048832 [Id] WindowsEditor(7,AT-X207-12) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [14656] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [14656] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [25304] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25304] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 9
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -86,7 +86,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 5.60 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 4.34 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity 6000.3.5f2/Editor/Data/Resources/UnitySubsystems
@@ -102,44 +102,44 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity 6000.3.5f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity 6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity 6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56580
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56220
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity 6000.3.5f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001874 seconds.
-- Loaded All Assemblies, in  0.688 seconds
+Registered in 0.002480 seconds.
+- Loaded All Assemblies, in  0.699 seconds
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.773 seconds
-Domain Reload Profiling: 1458ms
-	BeginReloadAssembly (215ms)
+- Finished resetting the current domain, in  0.707 seconds
+Domain Reload Profiling: 1402ms
+	BeginReloadAssembly (226ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (82ms)
+	RebuildCommonClasses (59ms)
 	RebuildNativeTypeToScriptingClass (25ms)
-	initialDomainReloadingComplete (63ms)
-	LoadAllAssembliesAndSetupDomain (300ms)
-		LoadAssemblies (210ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (316ms)
+		LoadAssemblies (221ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (295ms)
-			TypeCache.Refresh (292ms)
-				TypeCache.ScanAssembly (265ms)
+		AnalyzeDomain (311ms)
+			TypeCache.Refresh (308ms)
+				TypeCache.ScanAssembly (284ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (773ms)
+	FinalizeReload (708ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (705ms)
+		SetupLoadedEditorAssemblies (644ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (87ms)
-			SetLoadedEditorAssemblies (8ms)
-			BeforeProcessingInitializeOnLoad (256ms)
-			ProcessInitializeOnLoadAttributes (242ms)
-			ProcessInitializeOnLoadMethodAttributes (113ms)
+			InitializePlatformSupportModulesInManaged (67ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (167ms)
+			ProcessInitializeOnLoadAttributes (275ms)
+			ProcessInitializeOnLoadMethodAttributes (128ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -154,25 +154,25 @@ Begin MonoManager ReloadAssembly
 	ResponseStatus: Unsupported protocol version '1.17.4'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-A00330758"
 [Licensing::IpcConnector] LicenseClient-A00330758 channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00330758-6000.3.5" at "2026-01-30T14:18:59.7232931Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00330758-6000.3.5" at "2026-01-30T14:57:47.1724722Z"
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              347b6c3de9564976883113f87ac19ca9
-  Correlation Id:          c687fc19dbe85740829c5fe2d6c0ce0c
-  External correlation Id: 8400723053943112270
+  Session Id:              f4d5f7481776490a8cfb841a01718daa
+  Correlation Id:          a537b8d3d47e0fb7b8baab68f0ce3b08
+  External correlation Id: 6663200248352532580
   Machine Id:              KLYDrC7huSHtQJEskilI2VXbkpc=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-A00330758-6000.3.5" (connect: 0.00s, validation: 0.00s, handshake: 3.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00330758-6000.3.5-notifications" at "2026-01-30T14:19:02.7252633Z"
-[Licensing::Module] Licensing Background thread has ended after 6.66s
-[Licensing::Module] Licensing is initialized (took 3.84s).
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-A00330758-6000.3.5" (connect: 0.00s, validation: 0.00s, handshake: 3.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-A00330758-6000.3.5-notifications" at "2026-01-30T14:57:50.193019Z"
+[Licensing::Module] Licensing Background thread has ended after 6.54s
+[Licensing::Module] Licensing is initialized (took 3.81s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 5772639516604-UnityPersXXXX
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-- Loaded All Assemblies, in  5.133 seconds
-Refreshing native plugins compatible for Editor in 1.61 ms, found 4 plugins.
+- Loaded All Assemblies, in  5.104 seconds
+Refreshing native plugins compatible for Editor in 2.56 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -180,56 +180,228 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.213 seconds
-Domain Reload Profiling: 6338ms
-	BeginReloadAssembly (4111ms)
+- Finished resetting the current domain, in  1.168 seconds
+Domain Reload Profiling: 6265ms
+	BeginReloadAssembly (4084ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (7ms)
+		DisableScriptedObjects (6ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (49ms)
-	RebuildCommonClasses (48ms)
-	RebuildNativeTypeToScriptingClass (19ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (54ms)
+	RebuildNativeTypeToScriptingClass (20ms)
 	initialDomainReloadingComplete (61ms)
-	LoadAllAssembliesAndSetupDomain (885ms)
-		LoadAssemblies (553ms)
+	LoadAllAssembliesAndSetupDomain (876ms)
+		LoadAssemblies (527ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (477ms)
-			TypeCache.Refresh (292ms)
-				TypeCache.ScanAssembly (271ms)
-			BuildScriptInfoCaches (160ms)
-			ResolveRequiredComponents (18ms)
-	FinalizeReload (1214ms)
+		AnalyzeDomain (495ms)
+			TypeCache.Refresh (298ms)
+				TypeCache.ScanAssembly (277ms)
+			BuildScriptInfoCaches (172ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (1169ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (982ms)
+		SetupLoadedEditorAssemblies (956ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (253ms)
-			ProcessInitializeOnLoadAttributes (535ms)
-			ProcessInitializeOnLoadMethodAttributes (176ms)
-			AfterProcessingInitializeOnLoad (6ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (248ms)
+			ProcessInitializeOnLoadAttributes (519ms)
+			ProcessInitializeOnLoadMethodAttributes (172ms)
+			AfterProcessingInitializeOnLoad (7ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 2.07 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.09 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6931 unused Assets / (4.3 MB). Loaded Objects now: 7748.
-Memory consumption went from 156.9 MB to 152.5 MB.
-Total: 13.603700 ms (FindLiveObjects: 1.122900 ms CreateObjectMapping: 1.487300 ms MarkObjects: 7.570600 ms  DeleteObjects: 3.421500 ms)
+Unloading 6931 unused Assets / (4.5 MB). Loaded Objects now: 7749.
+Memory consumption went from 161.0 MB to 156.4 MB.
+Total: 17.896800 ms (FindLiveObjects: 1.111300 ms CreateObjectMapping: 1.528700 ms MarkObjects: 9.957200 ms  DeleteObjects: 5.298400 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 10713.302482 seconds.
-  path: Assets/Sprites/Magic Staffs/magic staff pack/trident staff.png
-  artifactKey: Guid(97a6561c3e1e761439a19e16ab3cd571) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Sprites/Magic Staffs/magic staff pack/trident staff.png using Guid(97a6561c3e1e761439a19e16ab3cd571) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e306eb041abeb3001729df371aa77e64') in 0.2026638 seconds
+  Time since last request: 13040.650399 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/key_large/key_A_bronze.png
+  artifactKey: Guid(f8133b4b46ad350439a69ac01a3df871) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/key_large/key_A_bronze.png using Guid(f8133b4b46ad350439a69ac01a3df871) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4d091cf934c679ffd2b6d7c549b1511b') in 0.1712792 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
 
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/chest_small/frame0001.png
+  artifactKey: Guid(158dcc84271e45e4eb49756299b02ee3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/chest_small/frame0001.png using Guid(158dcc84271e45e4eb49756299b02ee3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'da929f99a32a7d597561e270882f0ace') in 0.0204316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/coin_small/frame0003.png
+  artifactKey: Guid(e942bfc82214aae4bbdbbb09aa78ebfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/coin_small/frame0003.png using Guid(e942bfc82214aae4bbdbbb09aa78ebfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1b377f70b43b0b40140f1273b96ff007') in 0.0199614 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/crate_large/frame0000.png
+  artifactKey: Guid(f99ad456f032d2846b3f8513de4151cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/crate_large/frame0000.png using Guid(f99ad456f032d2846b3f8513de4151cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '706d7986cb2d0ef3055bde9bef688890') in 0.0225478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/gem_small/frame0002.png
+  artifactKey: Guid(7d8f1201476cf544d82b6aa7dedcf546) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/gem_small/frame0002.png using Guid(7d8f1201476cf544d82b6aa7dedcf546) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9732d115f8132149a83867375f1da4dd') in 0.0188519 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/key_large/key_A_green.png
+  artifactKey: Guid(d732bfb977846224985e5e1c81be6965) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/key_large/key_A_green.png using Guid(d732bfb977846224985e5e1c81be6965) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1c29da9b8fe14f871ce5adb582a6df50') in 0.0234157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/crate_small/frame0000.png
+  artifactKey: Guid(31c7c9d6eb908d149a62cb8e6fcb2095) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/crate_small/frame0000.png using Guid(31c7c9d6eb908d149a62cb8e6fcb2095) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5160cd2bab55e0bc3278a65b51a2d887') in 0.0202191 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/gem_large/frame0006.png
+  artifactKey: Guid(a9478816aa7160441baef2b37911b457) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/gem_large/frame0006.png using Guid(a9478816aa7160441baef2b37911b457) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b3f82d1187b88dbf1adf84c352a32006') in 0.0236531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_small/potion_C_violet_half.png
+  artifactKey: Guid(a85669c78453b574a9d06039a697c515) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_small/potion_C_violet_half.png using Guid(a85669c78453b574a9d06039a697c515) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c1b7a9922ab32daa744f8421f87b585d') in 0.0205134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_large/potion_A_red_half.png
+  artifactKey: Guid(ce6336d4643bfaf418842b3cca7973bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_large/potion_A_red_half.png using Guid(ce6336d4643bfaf418842b3cca7973bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5d8df4e4e4662ecad054f413c653d622') in 0.0195627 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/money_small/frame0000.png
+  artifactKey: Guid(10b4d49872e7f8e40b4d83e3968e85fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/money_small/frame0000.png using Guid(10b4d49872e7f8e40b4d83e3968e85fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2ae340614fc5202c4fb83b3488683e8d') in 0.0181178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/potion_large/potion_A_yellow_half.png
+  artifactKey: Guid(bbe74a920349db94ea48b615d12a97f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/potion_large/potion_A_yellow_half.png using Guid(bbe74a920349db94ea48b615d12a97f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8b58d01ed583271eb0092ff3cd5411b3') in 0.023997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/gem_large/frame0004.png
+  artifactKey: Guid(10e416d6d60a66940914f854937ffef0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/gem_large/frame0004.png using Guid(10e416d6d60a66940914f854937ffef0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ad9be5c732e729b1f4bd78528d37b75a') in 0.0189347 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/gem_large/frame0005.png
+  artifactKey: Guid(3c0d6c52916d5ff42b5248c6ce4c6f25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/gem_large/frame0005.png using Guid(3c0d6c52916d5ff42b5248c6ce4c6f25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7ef0ef1c60ec67aaabe3ea3a82d50a62') in 0.020247 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/potion_large/potion_A_blue_half.png
+  artifactKey: Guid(5d7e7b745a5cf3549a9652e1ed7e223d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_light/potion_large/potion_A_blue_half.png using Guid(5d7e7b745a5cf3549a9652e1ed7e223d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '22443edeb941b91bd1e9f774f54c65ac') in 0.0194555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/props/rocks1.png
+  artifactKey: Guid(9e4a857a1c68ea1429a3ba2212e04fb0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/props/rocks1.png using Guid(9e4a857a1c68ea1429a3ba2212e04fb0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e065f95dc9174ed35698c267337466ab') in 0.0209714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Tileset/grass12.png
+  artifactKey: Guid(225883dcbd8dc4b4d968f865800d29b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Tileset/grass12.png using Guid(225883dcbd8dc4b4d968f865800d29b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'eacaf96fbb6c4baab5aa1141b7c811f3') in 0.020834 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/coin_small/frame0002.png
+  artifactKey: Guid(e5e2116ea794cb94baed16420d5f5ab7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/coin_small/frame0002.png using Guid(e5e2116ea794cb94baed16420d5f5ab7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9e7ad8637b813ca4f015570bb94e39e8') in 0.0177665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Background/BG-sun.png
+  artifactKey: Guid(54545e6cdcde287499db418ffbd0863a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Background/BG-sun.png using Guid(54545e6cdcde287499db418ffbd0863a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49c6141fe8b93becbdddc144f6ae5249') in 0.0177521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_large/potion_A_blue_full.png
+  artifactKey: Guid(5f1ad5c1c0434454896077e1e2e334a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_large/potion_A_blue_full.png using Guid(5f1ad5c1c0434454896077e1e2e334a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6f158bd484c2abc6ce50fcef0259e35f') in 0.0190849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/key_large/key_A_red.png
+  artifactKey: Guid(40eee56844f7b3d4b8014360babee55b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/key_large/key_A_red.png using Guid(40eee56844f7b3d4b8014360babee55b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '00b2ddf6578779e3e5b3ffacd23cd347') in 0.0243398 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Background/BG-mountains.png
+  artifactKey: Guid(cfe0e56f3106ba74aa2e53b46d33a8ea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/TileMaps/Desert/Background/BG-mountains.png using Guid(cfe0e56f3106ba74aa2e53b46d33a8ea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a80c5f5fb6c802dea7e0649d5a97769b') in 0.0202947 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_small/potion_C_green_half.png
+  artifactKey: Guid(7af5274c613a17d49a20db3bee2b118f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/OldGameFiles/JamesGame/PlatformerAssets/Design/Super Pixel Objects Sample/outline_none/potion_small/potion_C_green_half.png using Guid(7af5274c613a17d49a20db3bee2b118f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '25d2ebc8273beb8f92cdbdd8297f6e5a') in 0.0220468 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
