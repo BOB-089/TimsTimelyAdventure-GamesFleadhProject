@@ -32,11 +32,8 @@ public class PlayerMovement : MonoBehaviour
         float axisInput = Vector2.Dot(moveDirection, playerManager.moveAxis);
         if (axisInput != 0) { transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x) * Mathf.Sign(axisInput), transform.localScale.y, transform.localScale.z); } // uses Vector3 to preserve camera z
         bool moving = moveDirection != Vector2.zero;
-        if (playerManager.grounded)
-        {
-            animator.SetBool("Walking", moving && !sprinting);
-            animator.SetBool("Sprinting", moving && sprinting);
-        }
+        if (playerManager.grounded) { animator.SetBool("Walking", moving && !sprinting); }
+        animator.SetBool("Sprinting", moving && sprinting);
         sprinting = Keyboard.current.leftShiftKey.isPressed;
     }
 
