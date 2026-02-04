@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 452675838724172456}
   - component: {fileID: 2753667668518083165}
   - component: {fileID: 7791824935532356472}
-  - component: {fileID: 7726485723725115292}
   m_Layer: 0
   m_Name: GZ LeftWall
   m_TagString: GravityLeftWall
@@ -139,15 +138,3 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &7726485723725115292
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8045007617072063512}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0549d9b41e9daec49a45f89665de6483, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DirectionalGravity
