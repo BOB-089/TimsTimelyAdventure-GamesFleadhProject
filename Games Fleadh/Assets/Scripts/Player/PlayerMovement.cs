@@ -41,13 +41,16 @@ public class PlayerMovement : MonoBehaviour
     {
         float acceleration = (maxSpeed / accelerationTime) * (sprinting ? sprintMultiplier : 1);
         float moveVelocity = Vector2.Dot(rb.linearVelocity, playerManager.moveAxis);
-        float gravityVelocity = Vector2.Dot(rb.linearVelocity, playerManager.gravityDirection);
         float targetVelocity = input * maxSpeed * (sprinting ? sprintMultiplier : 1);
-        rb.linearVelocity = playerManager.moveAxis * Mathf.MoveTowards(moveVelocity, targetVelocity, acceleration * Time.fixedDeltaTime) + playerManager.gravityDirection * gravityVelocity;
-        if (playerManager.grounded && Mathf.Abs(moveVelocity) > 0f && input == 0) 
+        float nextVelocity = Mathf.MoveTowards(moveVelocity, targetVelocity, acceleration * Time.fixedDeltaTime);
+        float velocityChange = nextVelocity - moveVelocity;
+        Vector2 force = playerManager.moveAxis * (velocityChange * rb.mass / Time.fixedDeltaTime);
+        rb.AddForce(force, ForceMode2D.Force);
+        if (playerManager.grounded && input == 0 && Mathf.Abs(moveVelocity) > 0f)
         {
-            float decelerationRate = maxSpeed * decelerationMultiplier;
-            rb.linearVelocity = playerManager.moveAxis * Mathf.MoveTowards(moveVelocity, 0f, decelerationRate * Time.fixedDeltaTime) + playerManager.gravityDirection * gravityVelocity;
+            float decelRate = decelerationMultiplier;
+            Vector2 decelForce = -playerManager.moveAxis * moveVelocity * decelRate * rb.mass;
+            rb.AddForce(decelForce, ForceMode2D.Force);
         }
     }
 

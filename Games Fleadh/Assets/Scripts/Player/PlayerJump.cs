@@ -73,7 +73,7 @@ public class PlayerJump : MonoBehaviour
         {
             mainAudioSource.PlayOneShot(jump, 2f);
             rb.linearVelocity -= playerManager.gravityDirection * gravityAxisVelocity; // removes velocity along gravity axis for pure jump
-            rb.linearVelocity += jumpForce * -playerManager.gravityDirection;
+            rb.AddForce(jumpForce * -playerManager.gravityDirection, ForceMode2D.Impulse);
             isJumping = true;
             animator.SetTrigger("Jump");
             coyoteTimeCounter = 0;
