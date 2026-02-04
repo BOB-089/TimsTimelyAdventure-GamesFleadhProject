@@ -1,7 +1,9 @@
--Starter assets added
--Test Scene made
--PlayerManager started
--Basic PlayerMovement established
--Proper PlayerJump working
--Demo gravity flip zones implemented
--Enemies started
+<ul>
+  <li>Starter assets added</li>
+  <li>Test Scene made</li>
+  <li>PlayerManager started</li>
+  <li>Basic PlayerMovement established</li>
+  <li>Proper PlayerJump working</li>
+  <li>Demo gravity flip zones implemented</li>
+  <li>Enemies started</li>
+</ul>
