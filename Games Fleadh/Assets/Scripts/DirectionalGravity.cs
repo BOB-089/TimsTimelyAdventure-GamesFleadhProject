@@ -6,7 +6,7 @@ public class DirectionalGravity : MonoBehaviour
     private PlayerJump playerJump;
     private Rigidbody2D rb;
 
-    [SerializeField] private float gravityStrength = 9.81f;
+    private float gravityStrength = 9.81f;
     private Vector2 gravityDirection = Vector2.down;
 
     private void Start()
@@ -15,14 +15,14 @@ public class DirectionalGravity : MonoBehaviour
         playerJump = GetComponent<PlayerJump>();
         rb = GetComponent<Rigidbody2D>();
 
-        // Disable built-in gravity for this rigidbody
-        rb.gravityScale = 0f;
+        
+        gravityStrength *= rb.gravityScale;
+        rb.gravityScale = 0f; // Disable built-in gravity for this rigidbody
     }
 
     private void FixedUpdate()
     {
-        // Apply custom gravity ONLY to the player
-        rb.AddForce(gravityDirection * gravityStrength, ForceMode2D.Force);
+        rb.AddForce(gravityDirection * gravityStrength, ForceMode2D.Force); // Apply custom gravity ONLY to the player
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -46,12 +46,8 @@ public class DirectionalGravity : MonoBehaviour
     {
         gravityDirection = direction.normalized;
         playerManager.gravityDirection = gravityDirection;
-
-        // Rotate player to match gravity
-        transform.rotation = Quaternion.FromToRotation(Vector2.down, gravityDirection);
-
-        // Update movement axis (same logic you had)
-        if (direction != Vector2.up)
+        transform.rotation = Quaternion.FromToRotation(Vector2.down, gravityDirection); // Rotate player to match gravity
+        if (direction != Vector2.up) // Update movement axis
         {
             playerManager.moveAxis = new Vector2(
                 -gravityDirection.y,

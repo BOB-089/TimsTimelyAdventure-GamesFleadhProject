@@ -6114,7 +6114,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0e20a036e242f64d9e29e1bd69be336, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  jumpForce: 16
+  jumpForce: 25
   jumpReleaseMultiplier: 0.5
   coyoteTime: 0.1
   jumpBufferTime: 0.1
@@ -6451,7 +6451,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0549d9b41e9daec49a45f89665de6483, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GravityInvert
-  gravityStrength: 50
 --- !u!114 &1938714111
 MonoBehaviour:
   m_ObjectHideFlags: 0
