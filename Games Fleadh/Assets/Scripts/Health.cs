@@ -7,7 +7,7 @@ public class Health : MonoBehaviour
 {
     [SerializeField] private int maxHealth = 1;
     [HideInInspector] public int health;
-    private bool dead = false;
+    [HideInInspector] public bool dead = false;
     [SerializeField] private GameObject blood;
     [HideInInspector] public event Action Die;
 
