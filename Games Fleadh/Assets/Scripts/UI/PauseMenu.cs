@@ -14,9 +14,9 @@ public class PauseMenu : MonoBehaviour
     private void Start()
     {
         player = GameObject.Find("Player");
-        playerManager = player.GetComponent<PlayerManager>();
+        playerManager = player?.GetComponent<PlayerManager>();
         menuAudioSource = GameObject.Find("MenuAudioSource").GetComponent<AudioSource>();
-        pauseMenu = transform.Find("PauseMenu").gameObject;
+        pauseMenu = transform.Find("PauseMenu")?.gameObject;
     }
 
     public void pause()

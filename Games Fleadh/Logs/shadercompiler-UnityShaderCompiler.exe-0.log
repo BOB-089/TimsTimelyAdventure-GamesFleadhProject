@@ -1,4 +1,7 @@
 Base path: 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data', plugins path 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines', jobs: y
 Cmd: initializeCompiler
 
+<<<<<<< HEAD
 Cmd: shutdown
+=======
+>>>>>>> f81ab0c94838ea79185fcc29c59650813a56f0bd
