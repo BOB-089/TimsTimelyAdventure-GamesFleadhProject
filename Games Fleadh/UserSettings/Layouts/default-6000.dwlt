@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2560
     height: 1336
   m_ShowMode: 4
-  m_Title: Hierarchy
+  m_Title: Project
   m_RootView: {fileID: 8}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -74,7 +74,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 83
+  controlID: 104
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -153,7 +153,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 44
+  controlID: 45
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -256,7 +256,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 81
+  controlID: 102
   draggingID: 0
 --- !u!114 &11
 MonoBehaviour:
@@ -303,7 +303,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 82
+  controlID: 103
   draggingID: 0
 --- !u!114 &13
 MonoBehaviour:
@@ -568,7 +568,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 807
-    width: 1130
+    width: 1143
     height: 539
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -894,25 +894,16 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -8680
-      - m_Data: -8270
-      - m_Data: -7826
-      - m_Data: -7424
-      - m_Data: -7018
-      - m_Data: -6616
-      - m_Data: -6404
-      - m_Data: -5754
-      - m_Data: -5282
-      - m_Data: -3228
-      - m_Data: -2536
-      - m_Data: -1314
-      - m_Data: 53526
-      - m_Data: 54964
-      - m_Data: 56208
+      - m_Data: -6694
+      - m_Data: -5686
+      - m_Data: -1322
+      - m_Data: 49600
+      - m_Data: 54568
+      - m_Data: 55214
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: 
-        m_OriginalName: 
+        m_Name: 'UI '
+        m_OriginalName: 'UI '
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -920,10 +911,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: 0
+          m_Data: -1324
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 11
+        m_OriginalEventType: 0
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 5}
@@ -1034,7 +1025,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scenes
+    - Assets/Prefabs
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1044,7 +1035,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 96
   m_LastFolders:
-  - Assets/Scenes
+  - Assets/Prefabs
   m_LastFoldersGridSize: 96
   m_LastProjectPath: C:\Users\james\Downloads\gamesfleadhproject-joseph-james\Games
     Fleadh
@@ -1054,17 +1045,19 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 53400
+    - m_Data: 50744
     m_LastClickedID:
-      m_Data: 53400
+      m_Data: 50744
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50406
-    - m_Data: 50408
-    - m_Data: 50410
-    - m_Data: 50412
-    - m_Data: 50414
-    - m_Data: 50416
+    - m_Data: 50620
+    - m_Data: 50622
+    - m_Data: 50624
+    - m_Data: 50626
+    - m_Data: 50628
+    - m_Data: 50630
+    - m_Data: 50788
+    - m_Data: 50790
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1098,12 +1091,12 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 50406
-    - m_Data: 50408
-    - m_Data: 50410
-    - m_Data: 50412
-    - m_Data: 50414
-    - m_Data: 50416
+    - m_Data: 50620
+    - m_Data: 50622
+    - m_Data: 50624
+    - m_Data: 50626
+    - m_Data: 50628
+    - m_Data: 50630
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1899,9 +1892,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 11.173456, y: 1.3261249, z: 0.048143525}
+    m_Target: {x: 8.327997, y: 0.06674435, z: 53.21292}
     speed: 2
-    m_Value: {x: 12.271368, y: 1.5680189, z: 0.040820424}
+    m_Value: {x: 8.327997, y: 0.06674435, z: 53.21292}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1951,9 +1944,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 15.541237
+    m_Target: 12.94528
     speed: 2
-    m_Value: 16.273546
+    m_Value: 12.94528
   m_Ortho:
     m_Target: 1
     speed: 2
