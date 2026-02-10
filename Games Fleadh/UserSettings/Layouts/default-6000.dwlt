@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 2560
     height: 1336
   m_ShowMode: 4
-  m_Title: Project
+  m_Title: Scene
   m_RootView: {fileID: 8}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -39,9 +39,9 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 1144
+    x: 1165
     y: 0
-    width: 912
+    width: 891
     height: 565
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
@@ -93,7 +93,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1144
+    width: 1165
     height: 565
   m_MinSize: {x: 231, y: 276}
   m_MaxSize: {x: 10001, y: 10026}
@@ -894,16 +894,15 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -6694
-      - m_Data: -5686
-      - m_Data: -1322
-      - m_Data: 49600
-      - m_Data: 54568
-      - m_Data: 55214
+      - m_Data: -7706
+      - m_Data: -7302
+      - m_Data: -2688
+      - m_Data: -1314
+      - m_Data: 56162
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: 'UI '
-        m_OriginalName: 'UI '
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -911,10 +910,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: -1324
+          m_Data: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 5}
@@ -999,7 +998,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 807
-    width: 1143
+    width: 1164
     height: 539
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1025,7 +1024,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs
+    - Assets
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1035,7 +1034,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 96
   m_LastFolders:
-  - Assets/Prefabs
+  - Assets
   m_LastFoldersGridSize: 96
   m_LastProjectPath: C:\Users\james\Downloads\gamesfleadhproject-joseph-james\Games
     Fleadh
@@ -1045,9 +1044,9 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 50744
+    - m_Data: 50620
     m_LastClickedID:
-      m_Data: 50744
+      m_Data: 50620
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 50620
@@ -1056,8 +1055,8 @@ MonoBehaviour:
     - m_Data: 50626
     - m_Data: 50628
     - m_Data: 50630
-    - m_Data: 50788
-    - m_Data: 50790
+    - m_Data: 50632
+    - m_Data: 50634
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1097,6 +1096,8 @@ MonoBehaviour:
     - m_Data: 50626
     - m_Data: 50628
     - m_Data: 50630
+    - m_Data: 50632
+    - m_Data: 50634
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1187,9 +1188,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1144
+    x: 1165
     y: 807
-    width: 910
+    width: 889
     height: 539
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1210,7 +1211,7 @@ MonoBehaviour:
   m_ShowGizmos: 0
   m_TargetDisplay: 0
   m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
-  m_TargetSize: {x: 910, y: 512}
+  m_TargetSize: {x: 889, y: 500}
   m_TextureFilterMode: 0
   m_TextureHideFlags: 61
   m_RenderIMGUI: 1
@@ -1225,10 +1226,10 @@ MonoBehaviour:
     m_VRangeLocked: 0
     hZoomLockedByDefault: 0
     vZoomLockedByDefault: 0
-    m_HBaseRangeMin: -455
-    m_HBaseRangeMax: 455
-    m_VBaseRangeMin: -256
-    m_VBaseRangeMax: 256
+    m_HBaseRangeMin: -444.5
+    m_HBaseRangeMax: 444.5
+    m_VBaseRangeMin: -250
+    m_VBaseRangeMax: 250
     m_HAllowExceedBaseRangeMin: 1
     m_HAllowExceedBaseRangeMax: 1
     m_VAllowExceedBaseRangeMin: 1
@@ -1246,23 +1247,23 @@ MonoBehaviour:
       serializedVersion: 2
       x: 0
       y: 21
-      width: 910
+      width: 889
       height: 518
     m_Scale: {x: 1, y: 1}
-    m_Translation: {x: 455, y: 259}
+    m_Translation: {x: 444.5, y: 259}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -455
+      x: -444.5
       y: -259
-      width: 910
+      width: 889
       height: 518
     m_MinimalGUI: 1
   m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 910, y: 539}
+  m_LastWindowPixelSize: {x: 889, y: 539}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
@@ -1892,9 +1893,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 8.327997, y: 0.06674435, z: 53.21292}
+    m_Target: {x: 9.358142, y: -1.0722585, z: 75.07924}
     speed: 2
-    m_Value: {x: 8.327997, y: 0.06674435, z: 53.21292}
+    m_Value: {x: 512.35645, y: 310.75656, z: 3.2031486}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1944,9 +1945,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 12.94528
+    m_Target: 14.957324
     speed: 2
-    m_Value: 12.94528
+    m_Value: 257.09894
   m_Ortho:
     m_Target: 1
     speed: 2
