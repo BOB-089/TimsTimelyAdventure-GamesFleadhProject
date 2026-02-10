@@ -25,7 +25,7 @@ public class PlayerManager : MonoBehaviour
 
         rb = gameObject.GetComponent<Rigidbody2D>();
         animator = gameObject.GetComponent<Animator>();
-        mainAudioSource = transform.Find("MainAudioSource").GetComponent<AudioSource>();
+        mainAudioSource = transform.Find("audioSource").GetComponent<AudioSource>();
 
         gravityDirection = Physics2D.gravity.normalized;
         moveAxis = new Vector2(-gravityDirection.y, gravityDirection.x); // swapping x and y values to flip the axis

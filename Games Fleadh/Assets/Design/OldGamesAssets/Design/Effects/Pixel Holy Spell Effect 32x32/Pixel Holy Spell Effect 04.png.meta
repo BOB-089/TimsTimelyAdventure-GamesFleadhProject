@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: ac3e3bf3713c1104ab3d28a2c9a9d0e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4738858028579208610
+    second: Pixel Holy Spell Effect 04_0
+  - first:
+      213: -2553934293947388498
+    second: Pixel Holy Spell Effect 04_1
+  - first:
+      213: 916032635381890306
+    second: Pixel Holy Spell Effect 04_2
+  - first:
+      213: 4891352323132374634
+    second: Pixel Holy Spell Effect 04_3
+  - first:
+      213: 1113584095612358178
+    second: Pixel Holy Spell Effect 04_4
+  - first:
+      213: -2713884467540600686
+    second: Pixel Holy Spell Effect 04_5
+  - first:
+      213: 3788031919086556344
+    second: Pixel Holy Spell Effect 04_6
+  - first:
+      213: 7536634762186691016
+    second: Pixel Holy Spell Effect 04_7
+  - first:
+      213: 3976621907454260004
+    second: Pixel Holy Spell Effect 04_8
+  - first:
+      213: -1855373907905954175
+    second: Pixel Holy Spell Effect 04_9
+  - first:
+      213: 1777585493782559816
+    second: Pixel Holy Spell Effect 04_10
+  - first:
+      213: 6119069180674379856
+    second: Pixel Holy Spell Effect 04_11
+  - first:
+      213: -7729213163374575033
+    second: Pixel Holy Spell Effect 04_12
+  - first:
+      213: 2067508252245576386
+    second: Pixel Holy Spell Effect 04_13
+  - first:
+      213: -6595112275578840934
+    second: Pixel Holy Spell Effect 04_14
+  - first:
+      213: 2306653724070885156
+    second: Pixel Holy Spell Effect 04_15
+  - first:
+      213: 7059161533702143320
+    second: Pixel Holy Spell Effect 04_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 68
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adb87af44ec3c140800000000000000
+      internalID: 4738858028579208610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 61
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eade39d7a4a9e8cd0800000000000000
+      internalID: -2553934293947388498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_2
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d3a9a14d666bc00800000000000000
+      internalID: 916032635381890306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_3
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e369bb50391e340800000000000000
+      internalID: 4891352323132374634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ecf7eb5de347f00800000000000000
+      internalID: 1113584095612358178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_5
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 10
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298dace9478565ad0800000000000000
+      internalID: -2713884467540600686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_6
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 16
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4def6e5fac19430800000000000000
+      internalID: 3788031919086556344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_7
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 16
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c19ff9a261879860800000000000000
+      internalID: 7536634762186691016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_8
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 16
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423f8d74e8ccf2730800000000000000
+      internalID: 3976621907454260004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_9
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 19
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ebcbdc2436046e0800000000000000
+      internalID: -1855373907905954175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 34
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cfbcaa6904ba810800000000000000
+      internalID: 1777585493782559816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_11
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 37
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0501326effc4be450800000000000000
+      internalID: 6119069180674379856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_12
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 33
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74209cb34915cb490800000000000000
+      internalID: -7729213163374575033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_13
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca49412dc341bc10800000000000000
+      internalID: 2067508252245576386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_14
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 40
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a981e48e3547974a0800000000000000
+      internalID: -6595112275578840934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_15
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427b3134751e20020800000000000000
+      internalID: 2306653724070885156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel Holy Spell Effect 04_16
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dfa6c830e27f160800000000000000
+      internalID: 7059161533702143320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel Holy Spell Effect 04_0: 4738858028579208610
+      Pixel Holy Spell Effect 04_1: -2553934293947388498
+      Pixel Holy Spell Effect 04_10: 1777585493782559816
+      Pixel Holy Spell Effect 04_11: 6119069180674379856
+      Pixel Holy Spell Effect 04_12: -7729213163374575033
+      Pixel Holy Spell Effect 04_13: 2067508252245576386
+      Pixel Holy Spell Effect 04_14: -6595112275578840934
+      Pixel Holy Spell Effect 04_15: 2306653724070885156
+      Pixel Holy Spell Effect 04_16: 7059161533702143320
+      Pixel Holy Spell Effect 04_2: 916032635381890306
+      Pixel Holy Spell Effect 04_3: 4891352323132374634
+      Pixel Holy Spell Effect 04_4: 1113584095612358178
+      Pixel Holy Spell Effect 04_5: -2713884467540600686
+      Pixel Holy Spell Effect 04_6: 3788031919086556344
+      Pixel Holy Spell Effect 04_7: 7536634762186691016
+      Pixel Holy Spell Effect 04_8: 3976621907454260004
+      Pixel Holy Spell Effect 04_9: -1855373907905954175
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
