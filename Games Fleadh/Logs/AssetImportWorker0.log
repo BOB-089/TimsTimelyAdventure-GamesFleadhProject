@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.5f1-a1ec4b2f2d19' branch; Version is '6000.3.5f2 (3fa8bc678cb0) revision 4171964'; Using compiler version '194234433'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 16225 MB
+OS: 'Windows 11  (10.0.26200) Core' Language: 'en' Physical Memory: 16286 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jdthr" at "2026-02-10T01:50:23.0817182Z"
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-james" at "2026-02-09T22:57:27.6413911Z"
 System  architecture: x64
 Process architecture: x64
-Date: 2026-02-09T22:57:27Z
+Date: 2026-02-10T01:50:23Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.5f2\Editor\Unity.exe
@@ -15,13 +15,13 @@ C:\Program Files\Unity\Hub\Editor\6000.3.5f2\Editor\Unity.exe
 -name
 AssetImportWorker0
 -projectPath
-C:/Users/james/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
+C:/Users/jdthr/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-61430
+50280
 -licensingIpc
-LicenseClient-james
+LicenseClient-jdthr
 -job-worker-count
 7
 -background-job-worker-count
@@ -30,8 +30,8 @@ LicenseClient-james
 1
 -name
 AssetImport
-Successfully changed project path to: C:/Users/james/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
-C:/Users/james/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
+Successfully changed project path to: C:/Users/jdthr/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
+C:/Users/jdthr/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
     "memorysetup-temp-allocator-size-audio-worker=65536"
@@ -67,12 +67,14 @@ C:/Users/james/Downloads/gamesfleadhproject-joseph-james/Games Fleadh
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [24668]  Target information:
+Player connection [24628]  Target information:
 
-Player connection [24668]  * "[IP] 192.168.0.4 [Port] 0 [Flags] 2 [Guid] 4290988318 [EditorId] 4290988318 [Version] 1048832 [Id] WindowsEditor(7,BOB) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [24628]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2776107116 [EditorId] 2776107116 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-SUI5AHA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [24668] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [24668] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [24628]  * "[IP] 192.168.1.4 [Port] 0 [Flags] 2 [Guid] 2776107116 [EditorId] 2776107116 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-SUI5AHA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [24628] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [24628] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -84,60 +86,69 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 3.65 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.72 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.5f2 (3fa8bc678cb0)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/james/Downloads/gamesfleadhproject-joseph-james/Games Fleadh/Assets
+[Subsystems] Discovering subsystems at path C:/Users/jdthr/Downloads/gamesfleadhproject-joseph-james/Games Fleadh/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
-    Renderer: NVIDIA GeForce RTX 4060 (ID=0x2882)
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2503)
     Vendor:   NVIDIA
-    VRAM:     7957 MB
-    Driver:   32.0.15.8180
+    VRAM:     12115 MB
+    Driver:   32.0.15.8088
 Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56576
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56896
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.5f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001735 seconds.
-- Loaded All Assemblies, in  0.397 seconds
+Registered in 0.002143 seconds.
+- Loaded All Assemblies, in  0.449 seconds
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              5ac07ce808ca4e328cccaad9b185479d
+  Correlation Id:          5a53ceb24be4aff08ba9ae88bd7e2ec8
+  External correlation Id: 7873000130019620195
+  Machine Id:              8aICNPoxN1eeM7y2dIhir86x3Jg=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-jdthr" (connect: 0.00s, validation: 0.00s, handshake: 1.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jdthr-notifications" at "2026-02-10T01:50:24.1478917Z"
+[Licensing::Module] Licensing Background thread has ended after 1.07s
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.451 seconds
-Domain Reload Profiling: 846ms
-	BeginReloadAssembly (128ms)
+- Finished resetting the current domain, in  0.410 seconds
+Domain Reload Profiling: 856ms
+	BeginReloadAssembly (136ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (36ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (44ms)
-	LoadAllAssembliesAndSetupDomain (175ms)
-		LoadAssemblies (125ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (50ms)
+	LoadAllAssembliesAndSetupDomain (199ms)
+		LoadAssemblies (132ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (171ms)
-			TypeCache.Refresh (169ms)
-				TypeCache.ScanAssembly (152ms)
+		AnalyzeDomain (195ms)
+			TypeCache.Refresh (193ms)
+				TypeCache.ScanAssembly (177ms)
 			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (452ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (411ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (395ms)
+		SetupLoadedEditorAssemblies (373ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (50ms)
+			InitializePlatformSupportModulesInManaged (55ms)
 			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (93ms)
-			ProcessInitializeOnLoadAttributes (172ms)
-			ProcessInitializeOnLoadMethodAttributes (77ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (149ms)
+			ProcessInitializeOnLoadMethodAttributes (78ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -146,25 +157,14 @@ Domain Reload Profiling: 846ms
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
-[Licensing::Module] Licensing is not yet initialized.
-[Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.17.4+4293ba1
-  Session Id:              35f03069cf3e462b83e334f07fd59c56
-  Correlation Id:          c2d28120646a5a6de49f51bef8b17d69
-  External correlation Id: 3637181658892322742
-  Machine Id:              ZVVYFvdtXmGmxE5CMcPgRm8ekwc=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-james" (connect: 0.00s, validation: 0.00s, handshake: 1.89s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-james-notifications" at "2026-02-09T22:57:29.5383917Z"
-[Licensing::Module] Licensing Background thread has ended after 1.90s
-[Licensing::Module] Licensing is initialized (took 0.13s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
-  Id: F4-YVE5-8SPR-8Y6J-Z955-XXXX
+  Id: 5773821428444-UnityPersXXXX
   Product: Unity Personal
-  Type: ULF
+  Type: Assigned
   Expiration: Unlimited
-- Loaded All Assemblies, in  0.967 seconds
-Refreshing native plugins compatible for Editor in 1.25 ms, found 4 plugins.
+- Loaded All Assemblies, in  0.913 seconds
+Refreshing native plugins compatible for Editor in 1.98 ms, found 4 plugins.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -172,232 +172,196 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.800 seconds
-Domain Reload Profiling: 1762ms
-	BeginReloadAssembly (323ms)
+- Finished resetting the current domain, in  0.933 seconds
+Domain Reload Profiling: 1839ms
+	BeginReloadAssembly (185ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (6ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (35ms)
+		CreateAndSetChildDomain (31ms)
 	RebuildCommonClasses (39ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (40ms)
-	LoadAllAssembliesAndSetupDomain (547ms)
-		LoadAssemblies (375ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (625ms)
+		LoadAssemblies (396ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (276ms)
-			TypeCache.Refresh (184ms)
-				TypeCache.ScanAssembly (169ms)
-			BuildScriptInfoCaches (76ms)
-			ResolveRequiredComponents (10ms)
-	FinalizeReload (801ms)
+		AnalyzeDomain (332ms)
+			TypeCache.Refresh (223ms)
+				TypeCache.ScanAssembly (205ms)
+			BuildScriptInfoCaches (93ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (934ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (660ms)
+		SetupLoadedEditorAssemblies (771ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (2ms)
-			SetLoadedEditorAssemblies (5ms)
-			BeforeProcessingInitializeOnLoad (145ms)
-			ProcessInitializeOnLoadAttributes (375ms)
-			ProcessInitializeOnLoadMethodAttributes (127ms)
-			AfterProcessingInitializeOnLoad (5ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (188ms)
+			ProcessInitializeOnLoadAttributes (420ms)
+			ProcessInitializeOnLoadMethodAttributes (148ms)
+			AfterProcessingInitializeOnLoad (7ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (6ms)
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 1.28 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 2.14 ms, found 4 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6923 unused Assets / (4.6 MB). Loaded Objects now: 7742.
-Memory consumption went from 155.2 MB to 150.6 MB.
-Total: 9.294000 ms (FindLiveObjects: 0.557700 ms CreateObjectMapping: 0.510500 ms MarkObjects: 6.186600 ms  DeleteObjects: 2.037500 ms)
+Unloading 6925 unused Assets / (4.7 MB). Loaded Objects now: 7744.
+Memory consumption went from 154.6 MB to 150.0 MB.
+Total: 10.071600 ms (FindLiveObjects: 0.807300 ms CreateObjectMapping: 1.287600 ms MarkObjects: 5.426400 ms  DeleteObjects: 2.548600 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 204975.371234 seconds.
-  path: Assets/PlatformerAssets
-  artifactKey: Guid(831b62ccccf927149b2099981ff14177) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/PlatformerAssets using Guid(831b62ccccf927149b2099981ff14177) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '18c45b37a8b5ff8a457400d8988f57c9') in 0.0048265 seconds
+  Time since last request: 30310.107702 seconds.
+  path: Assets/Prefabs/Gravity Zones/GZ Ceiling.prefab
+  artifactKey: Guid(4646c8bdd70ee9a499c50edb1d8342b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Gravity Zones/GZ Ceiling.prefab using Guid(4646c8bdd70ee9a499c50edb1d8342b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '13f5a317a16e432defae8a39b31422f2') in 0.3986664 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/Gravity Zones/GZ RightWall 1.prefab
+  artifactKey: Guid(3bb932f61e2561240804ea4494976ab0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Gravity Zones/GZ RightWall 1.prefab using Guid(3bb932f61e2561240804ea4494976ab0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2a9f663a4b13dd128e2a1ad6add692a7') in 0.0145776 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.621767 seconds.
+  path: Assets/Scenes/Testing.unity
+  artifactKey: Guid(d474dfefa14972b4f8c40f9cbb4d0e6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Testing.unity using Guid(d474dfefa14972b4f8c40f9cbb4d0e6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dd2ae03391049973cefd243543f03e3e') in 0.0005465 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 5.298895 seconds.
-  path: Assets/OldGamesAssets
-  artifactKey: Guid(831b62ccccf927149b2099981ff14177) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/OldGamesAssets using Guid(831b62ccccf927149b2099981ff14177) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f885ded79c0927aba89bfe980d81c6ef') in 0.0005507 seconds
+  Time since last request: 11.934271 seconds.
+  path: Assets/Scenes/Testing/Testing.unity
+  artifactKey: Guid(d474dfefa14972b4f8c40f9cbb4d0e6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Testing/Testing.unity using Guid(d474dfefa14972b4f8c40f9cbb4d0e6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1a36efcbfe8a36488073b4518d464272') in 0.0542418 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 403.021424 seconds.
+  path: Assets/Scenes
+  artifactKey: Guid(109e9bdd0fcc649c5bc59085c35bdc83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes using Guid(109e9bdd0fcc649c5bc59085c35bdc83) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'afdff4c3a2fdaa6f8b2ca806ac4aa93d') in 0.0007546 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 10.778403 seconds.
-  path: Assets/Design/OldGamesAssets/Characters
-  artifactKey: Guid(7046f3d5f55f75d46b1ffad945ed877d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Characters using Guid(7046f3d5f55f75d46b1ffad945ed877d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '269dfbf075b6ba1fc5d053982f02ce18') in 0.000509 seconds
+  Time since last request: 11.628409 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '974d5428b46fc66ec852b25315082822') in 0.0006 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1.141096 seconds.
-  path: Assets/Design/OldGamesAssets/Characters/Enemies
-  artifactKey: Guid(5528c97eaec9e3d43aded8d14f496f8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Characters/Enemies using Guid(5528c97eaec9e3d43aded8d14f496f8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1ae6b96a0fdec0754713a223579188c2') in 0.0006756 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 0.887600 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '436c28b5b00097ac36effcd08e26243e') in 0.012354 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 1.800365 seconds.
-  path: Assets/Design/OldGamesAssets/Characters/Enemies/barrel bomber
-  artifactKey: Guid(67a0350c3fdbb4a4d865f8163f8a13b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Characters/Enemies/barrel bomber using Guid(67a0350c3fdbb4a4d865f8163f8a13b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '384f2ca5cc3614ca41b61440abb9f77b') in 0.0005194 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 519.283075 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ff15dbd81a381c74aa6786e68d17cd19') in 0.0166455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.632825 seconds.
-  path: Assets/Design/OldGamesAssets/Characters/Enemies/stormhead
-  artifactKey: Guid(e6b82ccdf5b486e4090162ca5e3954dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Characters/Enemies/stormhead using Guid(e6b82ccdf5b486e4090162ca5e3954dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a710b05bc1fd083b09621080d492cca4') in 0.0006305 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 744.639310 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a45ee55ee44a7652dfd2c0d4a62ab7c8') in 0.0149366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 15.825310 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Coin_Gems
-  artifactKey: Guid(ef2759a056fa7764f86b457e83c50cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Coin_Gems using Guid(ef2759a056fa7764f86b457e83c50cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76c5483490f66bfe2e6407adf13bd8c1') in 0.0006689 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+  Time since last request: 247.480041 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd7de541d54c04fd699d460b9a74b74bb') in 0.0157273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.050905 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Coin_Gems/MonedaD.png
-  artifactKey: Guid(defc8bac8d1acda42b880d90b4de1678) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Coin_Gems/MonedaD.png using Guid(defc8bac8d1acda42b880d90b4de1678) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4edcc820ff168c066bcf2cae474cbf35') in 0.1105897 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+  Time since last request: 32.929068 seconds.
+  path: Assets/Prefabs/Gravity Zones/GZ RightWall.prefab
+  artifactKey: Guid(3bb932f61e2561240804ea4494976ab0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Gravity Zones/GZ RightWall.prefab using Guid(3bb932f61e2561240804ea4494976ab0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '96ea17ed804719eb3fed57e0363fbeeb') in 0.0104554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000029 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Coin_Gems/MonedaR.png
-  artifactKey: Guid(4a056f5a25235e14cbd5577ada78de15) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Coin_Gems/MonedaR.png using Guid(4a056f5a25235e14cbd5577ada78de15) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f0640cc08d4056bd5f2ea1a60257b936') in 0.0346434 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+  Time since last request: 0.875545 seconds.
+  path: Assets/Prefabs/Gravity Zones/GZ RightWall.prefab
+  artifactKey: Guid(3bb932f61e2561240804ea4494976ab0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Gravity Zones/GZ RightWall.prefab using Guid(3bb932f61e2561240804ea4494976ab0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '174bc1a3fdb238392d8e96405da0e508') in 0.0689149 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000027 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Coin_Gems/spr_coin_ama.png
-  artifactKey: Guid(232af644fdb002149980179c6521de45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Coin_Gems/spr_coin_ama.png using Guid(232af644fdb002149980179c6521de45) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fb0573ef789961ad0f5cf98ce44b07ac') in 0.0480313 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+  Time since last request: 5.772995 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '86f949e6981c655bb5a76567175341a2') in 0.0137417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000023 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Coin_Gems/spr_coin_gri.png
-  artifactKey: Guid(e1dda018bd092c34eaec2a5e15b94b6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Coin_Gems/spr_coin_gri.png using Guid(e1dda018bd092c34eaec2a5e15b94b6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3a3cbcca87cdc95e32e2217d2ebb3e57') in 0.023538 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+  Time since last request: 50.181193 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8f3ba7745cd6eb39dbea9a380559f54a') in 0.0178378 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 12.932426 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/BloodFX Batch 1/VFX Blood Batch 1_1.gif
-  artifactKey: Guid(77c1f4c3e1dff674582cbbbeb4dba3c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/BloodFX Batch 1/VFX Blood Batch 1_1.gif using Guid(77c1f4c3e1dff674582cbbbeb4dba3c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '145429584cfba5dd0f941859acaf78a3') in 0.0282975 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 266.667725 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b0ff4f752706e662537106e53501fed4') in 0.01676 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000020 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/BloodFX Batch 1/VFX Blood Batch 1_SpriteSheetRows.png
-  artifactKey: Guid(68f2191fcf45e704990cf9bc7c61334e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/BloodFX Batch 1/VFX Blood Batch 1_SpriteSheetRows.png using Guid(68f2191fcf45e704990cf9bc7c61334e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cedb3b3ea941e38ea1c9c45e3fe53646') in 0.7588936 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 254
+  Time since last request: 8865.624714 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dd84e00269515b1006bfcde47a0ea952') in 0.0203344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 8.972330 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0000.png
-  artifactKey: Guid(732f49dc056d57744a91040cf0d01044) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0000.png using Guid(732f49dc056d57744a91040cf0d01044) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd5029d5ae216a04fbaeacfae31cf0902') in 0.0233312 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+  Time since last request: 26.775387 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e7cdf917f8352168999b12212c0b1956') in 0.0163348 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0008.png
-  artifactKey: Guid(2b2a79414f477a646a5605c015458bce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0008.png using Guid(2b2a79414f477a646a5605c015458bce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '43fe2479f9a864b51ef97c70dbcd26a5') in 0.0252245 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+  Time since last request: 99.725175 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a57c169c375f5f4f0c5726a27fce0ab1') in 0.016894 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
 ========================================================================
 Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0009.png
-  artifactKey: Guid(463d52e97beb3114fb823b5d51deffc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0009.png using Guid(463d52e97beb3114fb823b5d51deffc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0db6fac9aed99093b38b36f9e9cc6342') in 0.0405181 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+  Time since last request: 114.189604 seconds.
+  path: Assets/Scenes/Level 1.unity
+  artifactKey: Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Level 1.unity using Guid(f1df7592a61bc254da8bfece9c8861e1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '19f479ecad8b08bfb3c2eaea6a42c9c2') in 0.0205091 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000022 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0016.png
-  artifactKey: Guid(d8231417b1d29be4dbeceaec9b1a1b60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0016.png using Guid(d8231417b1d29be4dbeceaec9b1a1b60) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7ef93a1d0bb1b6cf2aae22ce5060ee97') in 0.0814766 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000033 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0021.png
-  artifactKey: Guid(905d9b5d0898cc34d94ba9a91d644445) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0021.png using Guid(905d9b5d0898cc34d94ba9a91d644445) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd9b563b1fa46fcda87cd3a001dd5a108') in 0.0306926 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0020.png
-  artifactKey: Guid(858651eb3a8e7824185406a3ba9ba3d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0020.png using Guid(858651eb3a8e7824185406a3ba9ba3d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '23eea79ff8304d7df800cf74afd97a42') in 0.0200423 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0010.png
-  artifactKey: Guid(f475800195fb3094a97ef4333ae38fa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Effects/explosions/explosion1/frame0010.png using Guid(f475800195fb3094a97ef4333ae38fa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '68d47df5da71977c9606e479f192838e') in 0.0318442 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 32.306765 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Sound/SFX/Buff&Heal/02_Heal_02.wav
-  artifactKey: Guid(00179c40aa1c4784183e2f7335d09f27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Sound/SFX/Buff&Heal/02_Heal_02.wav using Guid(00179c40aa1c4784183e2f7335d09f27) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cace6b9c55e0029de4a593fa8cd8d52f') in 0.0563858 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000014 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Sound/Music Loops/9 Searching Further INTRO TomMusic.ogg
-  artifactKey: Guid(411f6df05a3d4d8469c85e31dc1e26ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Sound/Music Loops/9 Searching Further INTRO TomMusic.ogg using Guid(411f6df05a3d4d8469c85e31dc1e26ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '92c5ecb36b3b52272abdc4b0561d85ea') in 0.0192276 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Design/OldGamesAssets/Design/Sound/SFX/Spells/30_Earth_02.wav
-  artifactKey: Guid(6c4560c09aabe684c93c0e0b3722d5d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Design/OldGamesAssets/Design/Sound/SFX/Spells/30_Earth_02.wav using Guid(6c4560c09aabe684c93c0e0b3722d5d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a5093a8a02c24aba07857c46ace162a7') in 0.0440383 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
-AssetImportWorker is now disconnected from the server
-Process exiting
-Exiting without the bug reporter. Application will terminate with return code 0
