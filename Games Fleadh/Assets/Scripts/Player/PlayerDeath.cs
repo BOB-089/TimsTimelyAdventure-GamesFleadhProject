@@ -24,7 +24,7 @@ public class PlayerDeath : MonoBehaviour
     private void HandleDeath()
     {
         animator.SetTrigger("Die");
-        input.SwitchCurrentActionMap("UI"); //needs pause menu and ability to press pause in UI action map
+        input.SwitchCurrentActionMap("UI");
         GetComponent<PlayerMovement>().enabled = false;
         GetComponent<PlayerJump>().enabled = false;
         GetComponent<TimeStaff>().enabled = false;

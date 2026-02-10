@@ -28,13 +28,12 @@ public class PlayerManager : MonoBehaviour
         rb = gameObject.GetComponent<Rigidbody2D>();
         animator = gameObject.GetComponent<Animator>();
         mainAudioSource = transform.Find("audioSource").GetComponent<AudioSource>();
-        pauseMenu = transform.Find("Design/UI").GetComponent<PauseMenu>();
-
+        pauseMenu = FindFirstObjectByType<PauseMenu>(FindObjectsInactive.Include);
         gravityDirection = Physics2D.gravity.normalized;
         moveAxis = new Vector2(-gravityDirection.y, gravityDirection.x); // swapping x and y values to flip the axis
     }
 
-    public void Pause()
+    public void OnPause()
     {
         if (!paused) { pauseMenu.pause(); } else { pauseMenu.unpause(); }
     }
