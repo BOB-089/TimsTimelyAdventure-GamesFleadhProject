@@ -5,8 +5,10 @@ using UnityEngine.UI;
 public class TimeStaff : MonoBehaviour
 {
     private Vector3 mousePos;
-    private GameObject timeStaff;
     private UnityEngine.UI.Image slowMeterBar;
+    private GameObject timeStaff;
+    private GameObject firingPoint;
+    [SerializeField] private GameObject projectile;
     [SerializeField] private float slowSpeed = 0.5f;
     [SerializeField] private float slowRate = 2f;
     [SerializeField] private float slowMeterMax = 2f;
@@ -20,6 +22,7 @@ public class TimeStaff : MonoBehaviour
         slowMeter = slowMeterMax;
         timeStaff = GameObject.Find("TimeStaff");
         slowMeterBar = GameObject.Find("SlowMeterBar").GetComponent<Image>();
+        firingPoint = timeStaff.transform.Find("FiringPoint").gameObject;
     }
 
     void Update()
@@ -54,8 +57,8 @@ public class TimeStaff : MonoBehaviour
         timeStaff.transform.rotation = Quaternion.Euler(0, 0, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg - 45);
     }
 
-    public void Fire()
+    public void OnFire()
     {
-        //...
+        Instantiate(projectile, firingPoint.transform.position, firingPoint.transform.rotation);
     }
 }

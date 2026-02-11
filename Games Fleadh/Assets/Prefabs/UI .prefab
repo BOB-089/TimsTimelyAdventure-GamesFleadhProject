@@ -1694,8 +1694,8 @@ RectTransform:
   - {fileID: 7112265138493606774}
   - {fileID: 634661308807409525}
   - {fileID: 8473554056146813823}
-  - {fileID: 3692538915129932397}
   - {fileID: 7302711199414322263}
+  - {fileID: 3692538915129932397}
   - {fileID: 5350052972006168570}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
