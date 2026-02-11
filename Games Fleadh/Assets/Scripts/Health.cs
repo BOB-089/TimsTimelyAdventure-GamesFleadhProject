@@ -33,4 +33,13 @@ public class Health : MonoBehaviour
         //audioSource.Play();
         if (health <= 0 && !dead) { dead = true; Die.Invoke(); }
     }
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Health"))
+        {
+            Heal();
+            Destroy(collision.gameObject);
+        }
+    }
 }

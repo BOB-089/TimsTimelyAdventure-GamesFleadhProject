@@ -11,6 +11,7 @@ TagManager:
   - GravityCeiling
   - GravityLeftWall
   - GravityRightWall
+  - Health
   layers:
   - Default
   - TransparentFX
