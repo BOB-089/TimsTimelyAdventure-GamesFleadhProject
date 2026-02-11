@@ -23,7 +23,8 @@ public class PlayerDeath : MonoBehaviour
 
     private void HandleDeath()
     {
-        animator.SetTrigger("Die");
+        animator.SetBool("Sprinting", false);
+        animator.SetBool("Die", true);
         input.SwitchCurrentActionMap("UI");
         GetComponent<PlayerMovement>().enabled = false;
         GetComponent<PlayerJump>().enabled = false;
