@@ -19,6 +19,9 @@ public class TimeStaff : MonoBehaviour
     private bool slowTime = false;
     private float slowMeter;
     private Vector3 savedVelocity;
+    private float savedGravity;
+    private RigidbodyConstraints2D savedConstraints;
+
 
     void Start()
     {
@@ -68,17 +71,34 @@ public class TimeStaff : MonoBehaviour
 
     public void FreezeObject(Rigidbody2D objRb)
     {
-        if (frozenObjRb != null) { } // unfreeze
+        UnFreezeObject();
         frozenObjRb = objRb;
         savedVelocity = frozenObjRb.linearVelocity;
-        frozenObjRb.bodyType = RigidbodyType2D.Static;
-        StartCoroutine(unFreeze());
+        savedGravity = objRb.gravityScale; 
+        savedConstraints = objRb.constraints;
+        objRb.linearVelocity = Vector2.zero;
+        objRb.gravityScale = 0f; 
+        objRb.constraints = RigidbodyConstraints2D.FreezeAll;
+        StartCoroutine(UnFreezeTimer(objRb));
     }
 
-    private System.Collections.IEnumerator unFreeze()
+    private void UnFreezeObject()
+    {
+        if (frozenObjRb != null)
+        {
+            frozenObjRb.linearVelocity = savedVelocity;
+            frozenObjRb.gravityScale = savedGravity; 
+            frozenObjRb.constraints = savedConstraints;
+            frozenObjRb = null;
+        }
+    }
+
+    private System.Collections.IEnumerator UnFreezeTimer(Rigidbody2D objRb)
     {
         yield return new WaitForSeconds(freezeDuration);
-        frozenObjRb.linearVelocity = savedVelocity;
-        frozenObjRb.bodyType = RigidbodyType2D.Static; //Opposite
+        if (frozenObjRb == objRb)
+        {
+            UnFreezeObject();
+        }
     }
 }
