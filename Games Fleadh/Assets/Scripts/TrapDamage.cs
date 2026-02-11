@@ -24,8 +24,8 @@ public class TrapDamage : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.name.Equals(player.name)) { playerColliding = true; healthScript.Damage(); }
-    }
+        if (collision.name.Equals(player.name) && !gameObject.name.Equals("Enemy")) { playerColliding = true; healthScript.Damage(); }
+    } //remove temp &&
 
     private void OnTriggerExit2D(Collider2D collision)
     {
