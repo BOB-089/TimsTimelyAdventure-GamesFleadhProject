@@ -8,7 +8,9 @@ public class TimeStaff : MonoBehaviour
     private UnityEngine.UI.Image slowMeterBar;
     private GameObject timeStaff;
     private GameObject firingPoint;
+    private GameObject frozenObj;
     [SerializeField] private GameObject projectile;
+    [SerializeField] private float freezeDuration = 2f;
     [SerializeField] private float slowSpeed = 0.5f;
     [SerializeField] private float slowRate = 2f;
     [SerializeField] private float slowMeterMax = 2f;
@@ -59,6 +61,48 @@ public class TimeStaff : MonoBehaviour
 
     public void OnFire()
     {
-        Instantiate(projectile, firingPoint.transform.position, firingPoint.transform.rotation);
+        GameObject projectileInstance = Instantiate(projectile, firingPoint.transform.position, firingPoint.transform.rotation);
+        projectileInstance.GetComponent<TimeProjectile>().timeStaff = gameObject;
+    }
+
+    public void FreezeObject(GameObject obj)
+    {
+        if (frozenObj != null) { }
+        var rb = obj.GetComponent<Rigidbody2D>();
+        Vector3 velocity = rb.linearVelocity;
+        rb.bodyType = RigidbodyType2D.Static;
+
     }
 }
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    public void Freeze(float duration)
+    {
+        if (!frozen)
+            StartCoroutine(FreezeRoutine(duration));
+    }
+
+    private System.Collections.IEnumerator FreezeRoutine(float duration)
+    {
+        frozen = true;
+
+        // Save current velocity
+        savedVelocity = rb.velocity;
+
+        // Stop movement
+        rb.velocity = Vector2.zero;
+        rb.isKinematic = true; // fully freezes physics
+
+        // Wait
+        yield return new WaitForSeconds(duration);
+
+        // Restore movement
+        rb.isKinematic = false;
+        rb.velocity = savedVelocity;
+
+        frozen = false;
+    }
+}*/
