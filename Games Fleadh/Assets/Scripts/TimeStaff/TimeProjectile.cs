@@ -22,7 +22,7 @@ public class TimeProjectile : MonoBehaviour
 
         if (collision.CompareTag("Enemy"))
         {
-            timeStaff.GetComponent<TimeStaff>().FreezeObject(collision.gameObject);
+            timeStaff.GetComponent<TimeStaff>().FreezeObject(collision.gameObject.GetComponent<Rigidbody2D>());
             Destroy(gameObject);
         }
     }

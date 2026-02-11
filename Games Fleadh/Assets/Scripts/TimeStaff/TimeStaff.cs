@@ -8,7 +8,7 @@ public class TimeStaff : MonoBehaviour
     private UnityEngine.UI.Image slowMeterBar;
     private GameObject timeStaff;
     private GameObject firingPoint;
-    private GameObject frozenObj;
+    private Rigidbody2D frozenObjRb;
     [SerializeField] private GameObject projectile;
     [SerializeField] private float freezeDuration = 2f;
     [SerializeField] private float slowSpeed = 0.5f;
@@ -18,6 +18,7 @@ public class TimeStaff : MonoBehaviour
     [SerializeField] private float emptyMeterPenalty = 1f;
     private bool slowTime = false;
     private float slowMeter;
+    private Vector3 savedVelocity;
 
     void Start()
     {
@@ -65,44 +66,19 @@ public class TimeStaff : MonoBehaviour
         projectileInstance.GetComponent<TimeProjectile>().timeStaff = gameObject;
     }
 
-    public void FreezeObject(GameObject obj)
+    public void FreezeObject(Rigidbody2D objRb)
     {
-        if (frozenObj != null) { }
-        var rb = obj.GetComponent<Rigidbody2D>();
-        Vector3 velocity = rb.linearVelocity;
-        rb.bodyType = RigidbodyType2D.Static;
+        if (frozenObjRb != null) { } // unfreeze
+        frozenObjRb = objRb;
+        savedVelocity = frozenObjRb.linearVelocity;
+        frozenObjRb.bodyType = RigidbodyType2D.Static;
+        StartCoroutine(unFreeze());
+    }
 
+    private System.Collections.IEnumerator unFreeze()
+    {
+        yield return new WaitForSeconds(freezeDuration);
+        frozenObjRb.linearVelocity = savedVelocity;
+        frozenObjRb.bodyType = RigidbodyType2D.Static; //Opposite
     }
 }
-    void Awake()
-    {
-        rb = GetComponent<Rigidbody2D>();
-    }
-
-    public void Freeze(float duration)
-    {
-        if (!frozen)
-            StartCoroutine(FreezeRoutine(duration));
-    }
-
-    private System.Collections.IEnumerator FreezeRoutine(float duration)
-    {
-        frozen = true;
-
-        // Save current velocity
-        savedVelocity = rb.velocity;
-
-        // Stop movement
-        rb.velocity = Vector2.zero;
-        rb.isKinematic = true; // fully freezes physics
-
-        // Wait
-        yield return new WaitForSeconds(duration);
-
-        // Restore movement
-        rb.isKinematic = false;
-        rb.velocity = savedVelocity;
-
-        frozen = false;
-    }
-}*/
