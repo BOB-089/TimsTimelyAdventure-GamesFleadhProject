@@ -3452,6 +3452,63 @@ ParentConstraint:
   m_Sources:
   - sourceTransform: {fileID: 1938714106}
     weight: 1
+--- !u!1001 &674390864
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1873887794896034623, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_Name
+      value: Slime (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -8.356752
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 9.1866
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
 --- !u!1 &710933096
 GameObject:
   m_ObjectHideFlags: 0
@@ -6419,7 +6476,7 @@ PrefabInstance:
       objectReference: {fileID: 408150553}
     - target: {fileID: 5350052972006168570, guid: d64cda47ccb3a174980913aec1d80e26, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 11.499847
+      value: 11.499832
       objectReference: {fileID: 0}
     - target: {fileID: 5458601461959188192, guid: d64cda47ccb3a174980913aec1d80e26, type: 3}
       propertyPath: m_Pivot.x
@@ -6857,10 +6914,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1720901174469337112, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
-      propertyPath: m_Size.x
-      value: 1.37
-      objectReference: {fileID: 0}
     - target: {fileID: 2972962388049661126, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
       propertyPath: m_Name
       value: Player
@@ -7042,11 +7095,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -29.27
+      value: -26.73
       objectReference: {fileID: 0}
     - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.49
+      value: -1.02
       objectReference: {fileID: 0}
     - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7279,3 +7332,4 @@ SceneRoots:
   - {fileID: 858658839}
   - {fileID: 5223250142497303025}
   - {fileID: 962543817}
+  - {fileID: 674390864}

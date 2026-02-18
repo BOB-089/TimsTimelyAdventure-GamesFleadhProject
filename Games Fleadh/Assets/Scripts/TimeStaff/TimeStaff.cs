@@ -81,7 +81,6 @@ public class TimeStaff : MonoBehaviour
         objRb.constraints = RigidbodyConstraints2D.FreezeAll;
         objRb.GetComponent<Animator>().speed = 0f;
         //objRb.GetComponent<TrapDamage>().enabled = false;
-        objRb.GetComponent<CircleCollider2D>().enabled = false;
         objRb.GetComponent<SpriteRenderer>().color = Color.cyan;
         StartCoroutine(UnFreezeTimer(objRb));
     }
@@ -95,7 +94,6 @@ public class TimeStaff : MonoBehaviour
             frozenObjRb.constraints = savedConstraints;
             frozenObjRb.GetComponent<Animator>().speed = 1f;
             //frozenObjRb.GetComponent<TrapDamage>().enabled = true;
-            frozenObjRb.GetComponent<CircleCollider2D>().enabled = true;
             frozenObjRb.GetComponent<SpriteRenderer>().color = Color.white;
             frozenObjRb = null;
         }
