@@ -16,6 +16,7 @@ public class TimeStaff : MonoBehaviour
     [SerializeField] private float slowMeterMax = 2f;
     [SerializeField] private float slowMeterChargeRate = 2f;
     [SerializeField] private float emptyMeterPenalty = 1f;
+    [SerializeField, Range(1, 100)] private float timeProjectilePercantageCost = 1f;
     private bool slowTime = false;
     private float slowMeter;
     private Vector3 savedVelocity;
@@ -65,12 +66,22 @@ public class TimeStaff : MonoBehaviour
 
     public void OnFire()
     {
-        GameObject projectileInstance = Instantiate(projectile, firingPoint.transform.position, firingPoint.transform.rotation);
-        projectileInstance.GetComponent<TimeProjectile>().timeStaff = gameObject;
+        if (slowMeter > 0)
+        {
+            GameObject projectileInstance = Instantiate(projectile, firingPoint.transform.position, firingPoint.transform.rotation);
+            projectileInstance.GetComponent<TimeProjectile>().timeStaff = gameObject;
+            slowMeter -= slowMeterMax * (timeProjectilePercantageCost / 100f);
+        }
     }
 
     public void FreezeObject(Rigidbody2D objRb)
     {
+        if (frozenObjRb == objRb)
+        {
+            StopAllCoroutines();
+            StartCoroutine(UnFreezeTimer(objRb));
+            return;
+        }
         UnFreezeObject();
         frozenObjRb = objRb;
         savedVelocity = frozenObjRb.linearVelocity;
@@ -80,7 +91,7 @@ public class TimeStaff : MonoBehaviour
         objRb.gravityScale = 0f; 
         objRb.constraints = RigidbodyConstraints2D.FreezeAll;
         objRb.GetComponent<Animator>().speed = 0f;
-        //objRb.GetComponent<TrapDamage>().enabled = false;
+        objRb.GetComponent<IFreezable>().OnFreeze();
         objRb.GetComponent<SpriteRenderer>().color = Color.cyan;
         StartCoroutine(UnFreezeTimer(objRb));
     }
@@ -93,7 +104,7 @@ public class TimeStaff : MonoBehaviour
             frozenObjRb.gravityScale = savedGravity; 
             frozenObjRb.constraints = savedConstraints;
             frozenObjRb.GetComponent<Animator>().speed = 1f;
-            //frozenObjRb.GetComponent<TrapDamage>().enabled = true;
+            frozenObjRb.GetComponent<IFreezable>().OnUnfreeze();
             frozenObjRb.GetComponent<SpriteRenderer>().color = Color.white;
             frozenObjRb = null;
         }

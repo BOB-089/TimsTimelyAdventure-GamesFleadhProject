@@ -6,19 +6,24 @@ public class SlimeMovement : MonoBehaviour
     [SerializeField] private float jumpHorizontalForce = 2f;
     [SerializeField] private float jumpInterval = 2f;
     private float jumpTimer;
+    private SlimeManager slimeManager;
     private Rigidbody2D rb;
+    private Collider2D groundCheck;
     private Collider2D groundAheadCheck;
 
     void Start()
     {
+        slimeManager = GetComponent<SlimeManager>();
         rb = GetComponent<Rigidbody2D>();
         jumpTimer = jumpInterval;
         groundAheadCheck = transform.Find("GroundAheadCheck").GetComponent<Collider2D>();
+        groundCheck = transform.Find("GroundCheck").GetComponent<Collider2D>();
     }
 
     void Update()
     {
-        jumpTimer -= Time.deltaTime;
+        if (slimeManager.frozen) { return; }
+        if (groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"))) { jumpTimer -= Time.deltaTime; }
         if (jumpTimer <= 0f)
         {
             if (groundAheadCheck.IsTouchingLayers(LayerMask.GetMask("Ground")))
@@ -42,6 +47,7 @@ public class SlimeMovement : MonoBehaviour
 
     void OnTriggerStay2D(Collider2D collision)
     {
+        if (slimeManager.frozen) { return; }
         if (collision.CompareTag("Player"))
         {
             Vector3 scale = transform.localScale;
@@ -50,17 +56,19 @@ public class SlimeMovement : MonoBehaviour
         }
     }
 
-    void OnCollisionEnter2D(Collision2D col)
+    void OnCollisionEnter2D(Collision2D collision)
     {
-        if (col.collider.CompareTag("Player"))
+        if (slimeManager.frozen) { return; }
+        if (collision.collider.CompareTag("Player"))
         {
             rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezeRotation;
         }
     }
 
-    void OnCollisionExit2D(Collision2D col)
+    void OnCollisionExit2D(Collision2D collision)
     {
-        if (col.collider.CompareTag("Player"))
+        if (slimeManager.frozen) { return; }
+        if (collision.collider.CompareTag("Player"))
         {
             rb.constraints = RigidbodyConstraints2D.FreezeRotation;
         }
