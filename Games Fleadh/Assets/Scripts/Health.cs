@@ -36,7 +36,7 @@ public class Health : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Health"))
+        if (collision.CompareTag("Health") && health < maxHealth)
         {
             Heal();
             Destroy(collision.gameObject);
