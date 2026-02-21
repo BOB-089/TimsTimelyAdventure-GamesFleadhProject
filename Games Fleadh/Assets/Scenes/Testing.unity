@@ -6520,7 +6520,7 @@ PrefabInstance:
       objectReference: {fileID: 408150553}
     - target: {fileID: 5350052972006168570, guid: d64cda47ccb3a174980913aec1d80e26, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 11.499832
+      value: 11.499847
       objectReference: {fileID: 0}
     - target: {fileID: 5458601461959188192, guid: d64cda47ccb3a174980913aec1d80e26, type: 3}
       propertyPath: m_Pivot.x
@@ -6962,17 +6962,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 4944634754464861075, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
-      propertyPath: slowMeterMax
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 4944634754464861075, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
-      propertyPath: freezeDuration
-      value: 1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 4944634754464861075, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
-      propertyPath: timeProjectilePercantageCost
-      value: 20
+    - target: {fileID: 2972962388049661126, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5073916396317218732, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7012,6 +7004,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5073916396317218732, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8286040207935302347, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

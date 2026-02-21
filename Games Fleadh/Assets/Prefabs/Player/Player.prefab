@@ -9,6 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2125264222429457387}
+  - component: {fileID: 409275117547450864}
+  - component: {fileID: 8286040207935302347}
   m_Layer: 0
   m_Name: GroundCheck
   m_TagString: Untagged
@@ -31,6 +33,79 @@ Transform:
   m_Children: []
   m_Father: {fileID: 5073916396317218732}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!70 &409275117547450864
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 943409584835917618}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: -0.33}
+  m_Size: {x: 1.45, y: 0.02}
+  m_Direction: 1
+--- !u!58 &8286040207935302347
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 943409584835917618}
+  m_Enabled: 0
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.325}
+  m_Radius: 0.675
 --- !u!1 &2972962388049661126
 GameObject:
   m_ObjectHideFlags: 0
@@ -410,6 +485,8 @@ MonoBehaviour:
   rb: {fileID: 0}
   animator: {fileID: 0}
   paused: 0
+  sprinting: 0
+  groundCheck: {fileID: 0}
   grounded: 0
   gravityDirection: {x: 0, y: 0}
   moveAxis: {x: 0, y: 0}
@@ -447,10 +524,6 @@ MonoBehaviour:
   jumpReleaseMultiplier: 0.5
   coyoteTime: 0.1
   jumpBufferTime: 0.1
-  groundCheckRadius: 0.4
-  groundLayer:
-    serializedVersion: 2
-    m_Bits: 64
   jump: {fileID: 8300000, guid: 1c645584ff25c6047b6184cfd8c8381b, type: 3}
   land: {fileID: 8300000, guid: a94ca46d57fad45419129cd29c47a104, type: 3}
 --- !u!114 &5825869643321175388
@@ -478,12 +551,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   projectile: {fileID: 2445567549919680883, guid: ef7e6bf7bce6b054e9d11e701a3ef61f, type: 3}
-  freezeDuration: 2
+  freezeDuration: 1.5
   slowSpeed: 0.25
   slowRate: 2
-  slowMeterMax: 1
+  slowMeterMax: 3
   slowMeterChargeRate: 3
   emptyMeterPenalty: 0.5
+  timeProjectilePercantageCost: 20
 --- !u!114 &2163165198053444824
 MonoBehaviour:
   m_ObjectHideFlags: 0

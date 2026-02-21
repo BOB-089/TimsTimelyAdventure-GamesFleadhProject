@@ -15,8 +15,6 @@ public class PlayerMovement : MonoBehaviour
 
     private PlayerManager playerManager;
     private Rigidbody2D rb;
-    private Collider2D baseCollider;
-    private Collider2D sprintCollider;
     private Animator animator;
     private AudioSource mainAudioSource;
     [SerializeField] public AudioClip[] steps;
@@ -25,8 +23,6 @@ public class PlayerMovement : MonoBehaviour
     {
         playerManager = GetComponent<PlayerManager>();
         rb = playerManager.rb;
-        baseCollider = GetComponent<PolygonCollider2D>();
-        sprintCollider = GetComponent<CapsuleCollider2D>();
         animator = playerManager.animator;
         mainAudioSource = playerManager.mainAudioSource;
     }
@@ -43,16 +39,6 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (sprinting) 
-        { 
-            sprintCollider.enabled = true; 
-            baseCollider.enabled = false; 
-        } 
-        else 
-        { 
-            sprintCollider.enabled = false; 
-            baseCollider.enabled = true; 
-        }
         float acceleration = (maxSpeed / accelerationTime) * (sprinting ? sprintMultiplier : 1);
         float moveVelocity = Vector2.Dot(rb.linearVelocity, playerManager.moveAxis);
         float targetVelocity = input * maxSpeed * (sprinting ? sprintMultiplier : 1);

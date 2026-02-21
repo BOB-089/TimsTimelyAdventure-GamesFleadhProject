@@ -15,9 +15,7 @@ public class PlayerJump : MonoBehaviour
     private bool jumpShortened = false;
     private bool wasAirborne = false;
     private float gravityAxisVelocity;
-    [SerializeField] private float groundCheckRadius = 0.25f;
-    [SerializeField] private LayerMask groundLayer;
-    private Transform groundCheck;
+    private Collider2D groundCheck;
     private PlayerManager playerManager;
     private Rigidbody2D rb;
     private Animator animator;
@@ -27,11 +25,11 @@ public class PlayerJump : MonoBehaviour
 
     private void Start()
     {
-        groundCheck = transform.Find("GroundCheck").transform;
         playerManager = GetComponent<PlayerManager>();
         rb = playerManager.rb;
         animator = playerManager.animator;
         mainAudioSource = playerManager.mainAudioSource;
+        groundCheck = playerManager.groundCheck;
     }
 
     private void Update()
@@ -47,7 +45,7 @@ public class PlayerJump : MonoBehaviour
 
     private void FixedUpdate()
     {
-        playerManager.grounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+        playerManager.grounded = groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"));
         gravityAxisVelocity = Vector2.Dot(rb.linearVelocity, playerManager.gravityDirection); // Vector.Dot returns -1 if moving against gravity otherwise returns 1
         if (playerManager.grounded) //Landing
         {
@@ -89,13 +87,5 @@ public class PlayerJump : MonoBehaviour
             jumpShortened = true;
             jumpReleased = false;
         }
-    }
-
-    private void OnDrawGizmos() //Show groundCheck radius in SceneView
-    {
-        if (groundCheck == null) return;
-
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
     }
 }
