@@ -128,6 +128,7 @@ GameObject:
   - component: {fileID: 4944634754464861075}
   - component: {fileID: 2163165198053444824}
   - component: {fileID: 6206762336149975409}
+  - component: {fileID: 7031531882176613861}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -586,6 +587,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeaea0c387c567a47a55e3e6312bb493, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDeath
+--- !u!114 &7031531882176613861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2972962388049661126}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01ba0ecdc33288145abafb0a640caabd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrapDamage
+  damageInterval: 1
 --- !u!1 &7437409585976768814
 GameObject:
   m_ObjectHideFlags: 0
