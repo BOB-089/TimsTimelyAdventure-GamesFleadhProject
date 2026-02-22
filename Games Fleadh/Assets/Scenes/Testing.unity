@@ -3450,6 +3450,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Slime (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2075927184553963411, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2075927184553963411, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.62
@@ -6148,22 +6156,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Stickman
       objectReference: {fileID: 0}
-    - target: {fileID: 3113309223954400041, guid: a0a8f46292bdc2f40b2f481953bd1245, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3182839054870869948, guid: a0a8f46292bdc2f40b2f481953bd1245, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3182839054870869948, guid: a0a8f46292bdc2f40b2f481953bd1245, type: 3}
-      propertyPath: damageInterval
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3796310075648195521, guid: a0a8f46292bdc2f40b2f481953bd1245, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4667553694422726918, guid: a0a8f46292bdc2f40b2f481953bd1245, type: 3}
       propertyPath: m_LocalPosition.x
       value: 21.56598
@@ -7194,14 +7186,6 @@ PrefabInstance:
     - target: {fileID: 5103719718557792193, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5993527536399792295, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5993527536399792295, guid: 42381d22602cb174f9a3236bd887389f, type: 3}
-      propertyPath: damageInterval
-      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -6,6 +6,8 @@ public class TrapDamage : MonoBehaviour
     private Health healthScript;
     [SerializeField] private float damageInterval = 3f;
     private float currentDamageInterval;
+    [SerializeField] private float reentryCooldownDuration = 0.5f;
+    private float reentryCooldown;
     private bool colliding = false;
 
     void Start()
@@ -16,11 +18,16 @@ public class TrapDamage : MonoBehaviour
 
     void Update()
     {
-        if (colliding) { currentDamageInterval -= Time.deltaTime; }
-        if (currentDamageInterval <= 0)
+        reentryCooldown -= Time.deltaTime;
+        if (colliding)
         {
-            healthScript.Damage();
-            currentDamageInterval = damageInterval;
+            currentDamageInterval -= Time.deltaTime;
+
+            if (currentDamageInterval <= 0f)
+            {
+                healthScript.Damage();
+                currentDamageInterval = damageInterval;
+            }
         }
     }
 
@@ -28,9 +35,12 @@ public class TrapDamage : MonoBehaviour
     {
         if (collision.gameObject.layer == LayerMask.NameToLayer("Traps"))
         {
-            colliding = true;
-            healthScript.Damage();
-            currentDamageInterval = damageInterval;
+            if (!colliding && reentryCooldown <= 0f)
+            {
+                colliding = true;
+                healthScript.Damage();
+                currentDamageInterval = damageInterval;
+            }
         }
     }
 
@@ -40,6 +50,7 @@ public class TrapDamage : MonoBehaviour
         {
             colliding = false;
             currentDamageInterval = damageInterval;
+            reentryCooldown = reentryCooldownDuration;
         }
     }
 }
