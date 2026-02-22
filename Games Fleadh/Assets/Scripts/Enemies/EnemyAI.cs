@@ -8,7 +8,6 @@ public class EnemyAI : MonoBehaviour
 
     [Header("Attack")]
     public float attackCooldown = 1f;
-    public int damage = 1;
 
     private Transform player;
     private SpriteRenderer spriteRenderer;

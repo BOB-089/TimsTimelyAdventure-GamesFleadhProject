@@ -124,11 +124,9 @@ GameObject:
   - component: {fileID: 2507877478372873638}
   - component: {fileID: 6650809476270202248}
   - component: {fileID: 7009855632936605732}
-  - component: {fileID: 5825869643321175388}
   - component: {fileID: 4944634754464861075}
   - component: {fileID: 2163165198053444824}
   - component: {fileID: 6206762336149975409}
-  - component: {fileID: 7031531882176613861}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -150,6 +148,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2125264222429457387}
+  - {fileID: 2286986941561497532}
   - {fileID: 7750192557955405816}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -527,18 +526,6 @@ MonoBehaviour:
   jumpBufferTime: 0.1
   jump: {fileID: 8300000, guid: 1c645584ff25c6047b6184cfd8c8381b, type: 3}
   land: {fileID: 8300000, guid: a94ca46d57fad45419129cd29c47a104, type: 3}
---- !u!114 &5825869643321175388
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2972962388049661126}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0549d9b41e9daec49a45f89665de6483, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GravityInvert
 --- !u!114 &4944634754464861075
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -587,19 +574,121 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeaea0c387c567a47a55e3e6312bb493, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDeath
---- !u!114 &7031531882176613861
+--- !u!1 &4507044971338087971
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2286986941561497532}
+  - component: {fileID: 9116840474694066126}
+  - component: {fileID: 2870383152015356421}
+  - component: {fileID: 6477503494564680130}
+  m_Layer: 6
+  m_Name: bodyChecks
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2286986941561497532
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4507044971338087971}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5073916396317218732}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9116840474694066126
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2972962388049661126}
+  m_GameObject: {fileID: 4507044971338087971}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0549d9b41e9daec49a45f89665de6483, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DirectionalGravity
+--- !u!60 &2870383152015356421
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4507044971338087971}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 2, y: 2}
+    newSize: {x: 1, y: 2}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.17963162, y: 0.9884163}
+      - {x: -0.19314963, y: 0.9923537}
+      - {x: -0.42855164, y: 0.72990316}
+      - {x: -0.5042604, y: -0.060415715}
+      - {x: -0.75379205, y: -0.98}
+      - {x: 0.7524047, y: -0.98}
+      - {x: 0.49741566, y: -0.04681468}
+      - {x: 0.42822254, y: 0.7338389}
+  m_UseDelaunayMesh: 1
+--- !u!114 &6477503494564680130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4507044971338087971}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 01ba0ecdc33288145abafb0a640caabd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrapDamage
-  damageInterval: 1
+  damageInterval: 3
+  reentryCooldownDuration: 0.5
 --- !u!1 &7437409585976768814
 GameObject:
   m_ObjectHideFlags: 0

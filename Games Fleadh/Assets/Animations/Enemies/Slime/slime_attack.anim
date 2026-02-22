@@ -21,14 +21,12 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: -1171268063866256714, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
-    - time: 0.16666667
       value: {fileID: -3985041746258862451, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
-    - time: 0.33333334
+    - time: 0.41666666
       value: {fileID: -4226606195890203066, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
-    - time: 0.5
+    - time: 0.5833333
       value: {fileID: -4736734031075409921, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
-    - time: 0.6666667
+    - time: 0.75
       value: {fileID: -1103198008159215570, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
     attribute: m_Sprite
     path: 
@@ -52,7 +50,6 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: -1171268063866256714, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
     - {fileID: -3985041746258862451, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
     - {fileID: -4226606195890203066, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
     - {fileID: -4736734031075409921, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
@@ -62,7 +59,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.68333334
+    m_StopTime: 0.76666665
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -82,8 +79,15 @@ AnimationClip:
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
   m_Events:
-  - time: 0.33333334
-    functionName: 
+  - time: 0.41666666
+    functionName: AttackRelay
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.75
+    functionName: AttackOverRelay
     data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0

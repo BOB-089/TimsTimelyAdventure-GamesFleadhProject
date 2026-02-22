@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class SlimeMovement : MonoBehaviour
 {
@@ -6,10 +7,14 @@ public class SlimeMovement : MonoBehaviour
     [SerializeField] private float jumpHorizontalForce = 2f;
     [SerializeField] private float jumpInterval = 2f;
     private float jumpTimer;
+    private bool grounded = false;
+    private bool wasGrounded = true;
     private SlimeManager slimeManager;
     private Rigidbody2D rb;
     private Collider2D groundCheck;
     private Collider2D groundAheadCheck;
+    private Animator animator;
+    private AudioSource audioSource;
 
     void Start()
     {
@@ -18,15 +23,25 @@ public class SlimeMovement : MonoBehaviour
         jumpTimer = jumpInterval;
         groundAheadCheck = transform.Find("GroundAheadCheck").GetComponent<Collider2D>();
         groundCheck = transform.Find("GroundCheck").GetComponent<Collider2D>();
+        animator = GetComponent<Animator>();
+        audioSource = transform.Find("audioSource").GetComponent<AudioSource>();
     }
 
     void Update()
     {
         if (slimeManager.frozen) { return; }
-        if (groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"))) { jumpTimer -= Time.deltaTime; }
+
+        grounded = groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"));
+        if (!wasGrounded && grounded)
+        {
+            animator.SetTrigger("Land");
+            //audioSource.PlayOneShot(land);
+        }
+        wasGrounded = grounded;
+        if (grounded) { jumpTimer -= Time.deltaTime; }
         if (jumpTimer <= 0f)
         {
-            if (groundAheadCheck.IsTouchingLayers(LayerMask.GetMask("Ground")))
+            if (grounded)
             {
                 Jump();
             }
@@ -40,6 +55,7 @@ public class SlimeMovement : MonoBehaviour
 
     public void Jump()
     {
+        animator.SetTrigger("Jump");
         float direction = transform.localScale.x;
         Vector2 jumpForce = new Vector2(direction * jumpHorizontalForce, jumpUpwardForce);
         rb.AddForce(jumpForce, ForceMode2D.Impulse);
@@ -48,6 +64,7 @@ public class SlimeMovement : MonoBehaviour
     void OnTriggerStay2D(Collider2D collision)
     {
         if (slimeManager.frozen) { return; }
+
         if (collision.CompareTag("Player"))
         {
             Vector3 scale = transform.localScale;
@@ -59,6 +76,7 @@ public class SlimeMovement : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (slimeManager.frozen) { return; }
+
         if (collision.collider.CompareTag("Player"))
         {
             rb.constraints = RigidbodyConstraints2D.FreezePositionX | RigidbodyConstraints2D.FreezeRotation;
@@ -68,6 +86,7 @@ public class SlimeMovement : MonoBehaviour
     void OnCollisionExit2D(Collision2D collision)
     {
         if (slimeManager.frozen) { return; }
+
         if (collision.collider.CompareTag("Player"))
         {
             rb.constraints = RigidbodyConstraints2D.FreezeRotation;

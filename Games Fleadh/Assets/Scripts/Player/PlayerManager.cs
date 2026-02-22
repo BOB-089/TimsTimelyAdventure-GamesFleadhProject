@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class PlayerManager : MonoBehaviour
+public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
 {
     [HideInInspector] public static PlayerManager Instance;
     [HideInInspector] public Rigidbody2D rb;
@@ -28,13 +28,13 @@ public class PlayerManager : MonoBehaviour
         animator = gameObject.GetComponent<Animator>();
         mainAudioSource = transform.Find("audioSource").GetComponent<AudioSource>();
         pauseMenu = FindFirstObjectByType<PauseMenu>(FindObjectsInactive.Include);
-        gravityDirection = Physics2D.gravity.normalized;
-        moveAxis = new Vector2(-gravityDirection.y, gravityDirection.x); // swapping x and y values to flip the axis
         baseCollider = GetComponent<PolygonCollider2D>();
         sprintCollider = GetComponent<CapsuleCollider2D>();
         baseGroundCheck = transform.Find("GroundCheck").GetComponent<CapsuleCollider2D>();
         sprintGroundCheck = transform.Find("GroundCheck").GetComponent<CircleCollider2D>();
         groundCheck = baseGroundCheck;
+        gravityDirection = Physics2D.gravity.normalized;
+        moveAxis = new Vector2(-gravityDirection.y, gravityDirection.x); // swapping x and y values to flip the axis
     }
 
     private void Update()
@@ -49,7 +49,6 @@ public class PlayerManager : MonoBehaviour
             sprintCollider.enabled = true;
             baseCollider.enabled = false;
             groundCheck = sprintGroundCheck;
-            //dsiable/enable groundchecks
         }
         else
         {
@@ -59,6 +58,15 @@ public class PlayerManager : MonoBehaviour
         }
 
         animator.SetBool("notMoving", rb.linearVelocity == Vector2.zero);
+    }
+
+    public void ApplyGravityDirection(Vector2 newGravityDirection, Vector2 direction)
+    {
+        gravityDirection = newGravityDirection;
+        if (direction != Vector2.up)
+        {
+            moveAxis = new Vector2(-gravityDirection.y, gravityDirection.x);
+        }
     }
 
     public void OnPause()
