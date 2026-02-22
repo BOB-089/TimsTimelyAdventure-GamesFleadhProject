@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SlimeManager : MonoBehaviour, IFreezable, IUseDirectionalGravity
 {
-    [HideInInspector] public bool frozen;
+    [HideInInspector] public bool frozen { get; set; }
     private AttackZone attackZone;
     [HideInInspector] public Vector2 gravityDirection;
     [HideInInspector] public Vector2 moveAxis;
@@ -27,11 +27,15 @@ public class SlimeManager : MonoBehaviour, IFreezable, IUseDirectionalGravity
     public void OnFreeze() 
     {
         frozen = true;
+        GetComponent<SlimeMovement>().enabled = false;
+        transform.Find("AttackZone").GetComponent<AttackZone>().enabled = false;
     }
 
     public void OnUnfreeze() 
     {
         frozen = false;
+        GetComponent<SlimeMovement>().enabled = true;
+        transform.Find("AttackZone").GetComponent<AttackZone>().enabled = true;
     }
 
     public void AttackRelay()

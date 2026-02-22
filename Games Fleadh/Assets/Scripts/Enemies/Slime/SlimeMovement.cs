@@ -15,6 +15,7 @@ public class SlimeMovement : MonoBehaviour
     private Collider2D groundAheadCheck;
     private Animator animator;
     private AudioSource audioSource;
+    [HideInInspector] public bool dead;
 
     void Start()
     {
@@ -29,7 +30,7 @@ public class SlimeMovement : MonoBehaviour
 
     void Update()
     {
-        if (slimeManager.frozen) { return; }
+        if (dead || slimeManager.frozen) { return; }
 
         grounded = groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"));
         if (!wasGrounded && grounded)
@@ -63,7 +64,7 @@ public class SlimeMovement : MonoBehaviour
 
     void OnTriggerStay2D(Collider2D collision)
     {
-        if (slimeManager.frozen) { return; }
+        if (dead || slimeManager.frozen) { return; }
 
         if (collision.CompareTag("Player"))
         {
@@ -75,7 +76,7 @@ public class SlimeMovement : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D collision)
     {
-        if (slimeManager.frozen) { return; }
+        if (dead || slimeManager.frozen) { return; }
 
         if (collision.collider.CompareTag("Player"))
         {
@@ -85,7 +86,7 @@ public class SlimeMovement : MonoBehaviour
 
     void OnCollisionExit2D(Collision2D collision)
     {
-        if (slimeManager.frozen) { return; }
+        if (dead || slimeManager.frozen) { return; }
 
         if (collision.collider.CompareTag("Player"))
         {

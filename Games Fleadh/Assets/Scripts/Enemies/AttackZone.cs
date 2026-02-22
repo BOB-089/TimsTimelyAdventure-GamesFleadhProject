@@ -14,6 +14,7 @@ public class AttackZone : MonoBehaviour
     private Animator animator;
     private AudioSource audioSource;
     [SerializeField] private AudioClip attack;
+    [HideInInspector] public bool dead;
 
     void Start()
     {
@@ -26,6 +27,8 @@ public class AttackZone : MonoBehaviour
 
     private void OnTriggerStay2D(Collider2D collision)
     {
+        if (dead || transform.parent.GetComponent<IFreezable>().frozen) { return; }
+
         if (collision.name.Equals(player.name))
         {
             playerInRange = true;
@@ -58,6 +61,8 @@ public class AttackZone : MonoBehaviour
 
     public void Damage() 
     {
+        if (dead || transform.parent.GetComponent<IFreezable>().frozen) { return; }
+
         audioSource.PlayOneShot(attack, 5f);
         if (playerInRange) 
         { 

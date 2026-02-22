@@ -6,14 +6,12 @@ public class SlimeDeath : MonoBehaviour
 {
     private Health healthScript;
     private Animator animator;
-    private PlayerInput input;
     private Rigidbody2D rb;
 
     void Awake()
     {
         healthScript = GetComponent<Health>();
         animator = GetComponent<Animator>();
-        input = GetComponent<PlayerInput>();
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -24,7 +22,10 @@ public class SlimeDeath : MonoBehaviour
     private void HandleDeath()
     {
         animator.SetBool("Die", true);
+        GetComponent<SlimeMovement>().dead = true;
         GetComponent<SlimeMovement>().enabled = false;
+        transform.Find("AttackZone").GetComponent<AttackZone>().dead = true;
+        transform.Find("AttackZone").GetComponent<AttackZone>().enabled = false;
         rb.linearDamping = 2f;
     }
 }
