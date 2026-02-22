@@ -3,7 +3,6 @@ using UnityEngine;
 public class DirectionalGravity : MonoBehaviour
 {
     private PlayerManager playerManager;
-    private PlayerJump playerJump;
     private Rigidbody2D rb;
 
     private float gravityStrength = 9.81f;
@@ -12,7 +11,6 @@ public class DirectionalGravity : MonoBehaviour
     private void Start()
     {
         playerManager = GetComponent<PlayerManager>();
-        playerJump = GetComponent<PlayerJump>();
         rb = GetComponent<Rigidbody2D>();
 
         

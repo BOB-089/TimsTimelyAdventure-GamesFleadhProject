@@ -29,7 +29,6 @@ public class PlayerJump : MonoBehaviour
         rb = playerManager.rb;
         animator = playerManager.animator;
         mainAudioSource = playerManager.mainAudioSource;
-        groundCheck = playerManager.groundCheck;
     }
 
     private void Update()
@@ -45,6 +44,7 @@ public class PlayerJump : MonoBehaviour
 
     private void FixedUpdate()
     {
+        groundCheck = playerManager.groundCheck;
         playerManager.grounded = groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"));
         gravityAxisVelocity = Vector2.Dot(rb.linearVelocity, playerManager.gravityDirection); // Vector.Dot returns -1 if moving against gravity otherwise returns 1
         if (playerManager.grounded) //Landing

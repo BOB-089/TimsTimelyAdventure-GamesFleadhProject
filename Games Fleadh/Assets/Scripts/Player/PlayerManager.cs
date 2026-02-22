@@ -57,6 +57,8 @@ public class PlayerManager : MonoBehaviour
             baseCollider.enabled = true;
             groundCheck = baseGroundCheck;
         }
+
+        animator.SetBool("notMoving", rb.linearVelocity == Vector2.zero);
     }
 
     public void OnPause()
