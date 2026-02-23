@@ -1,9 +1,11 @@
 using UnityEngine;
+using static UnityEngine.Rigidbody2D;
 
 public class SlimeManager : MonoBehaviour, IFreezable, IUseDirectionalGravity
 {
     [HideInInspector] public bool frozen { get; set; }
     private AttackZone attackZone;
+    private SlimeMovement slimeMovement;
     [HideInInspector] public Vector2 gravityDirection;
     [HideInInspector] public Vector2 moveAxis;
 
@@ -11,6 +13,7 @@ public class SlimeManager : MonoBehaviour, IFreezable, IUseDirectionalGravity
     private void Start()
     {
         attackZone = transform.Find("AttackZone").GetComponent<AttackZone>();
+        slimeMovement = GetComponent<SlimeMovement>();
         gravityDirection = Physics2D.gravity.normalized;
         moveAxis = new Vector2(-gravityDirection.y, gravityDirection.x); // swapping x and y values to flip the axis
     }
@@ -27,15 +30,15 @@ public class SlimeManager : MonoBehaviour, IFreezable, IUseDirectionalGravity
     public void OnFreeze() 
     {
         frozen = true;
-        GetComponent<SlimeMovement>().enabled = false;
-        transform.Find("AttackZone").GetComponent<AttackZone>().enabled = false;
+        slimeMovement.enabled = false;
+        attackZone.enabled = false;
     }
 
     public void OnUnfreeze() 
     {
         frozen = false;
-        GetComponent<SlimeMovement>().enabled = true;
-        transform.Find("AttackZone").GetComponent<AttackZone>().enabled = true;
+        slimeMovement.enabled = true;
+        attackZone.enabled = true;
     }
 
     public void AttackRelay()

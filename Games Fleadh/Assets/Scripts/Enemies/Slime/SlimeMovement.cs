@@ -42,7 +42,7 @@ public class SlimeMovement : MonoBehaviour
         if (grounded) { jumpTimer -= Time.deltaTime; }
         if (jumpTimer <= 0f)
         {
-            if (grounded)
+            if (grounded && groundAheadCheck.IsTouchingLayers(LayerMask.GetMask("Ground")))
             {
                 Jump();
             }

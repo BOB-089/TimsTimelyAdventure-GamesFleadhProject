@@ -130,7 +130,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -29.27, y: 0.49, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2390122061190930510}
@@ -191,7 +191,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5551932255658496837, guid: 3d82f549d22f5664fb63f1343739cabc, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0.514151, b: 0.88777864, a: 1}
   m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
@@ -301,6 +301,7 @@ MonoBehaviour:
   jumpUpwardForce: 20
   jumpHorizontalForce: 5
   jumpInterval: 1
+  dead: 0
 --- !u!114 &2253579517605015691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -313,7 +314,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f635a856d76e254d809661b412cf80c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlimeManager
-  frozen: 0
   gravityDirection: {x: 0, y: 0}
   moveAxis: {x: 0, y: 0}
 --- !u!114 &8447656830656477707
@@ -608,8 +608,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 2.5, y: -0.25}
-  m_Size: {x: 0.2, y: 4}
+  m_Offset: {x: 2.5, y: -0.5}
+  m_Size: {x: 0.2, y: 2}
   m_Direction: 0
 --- !u!1 &7200024953434942917
 GameObject:
@@ -716,6 +716,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AttackZone
   attackDelay: 0
   attack: {fileID: 8300000, guid: 1632c4683817f5246800d2b5a1699e01, type: 3}
+  dead: 0
 --- !u!1 &7801883366577147409
 GameObject:
   m_ObjectHideFlags: 0

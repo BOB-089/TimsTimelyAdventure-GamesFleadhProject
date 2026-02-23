@@ -21,6 +21,7 @@ public class TimeStaff : MonoBehaviour
     private float slowMeter;
     private Vector3 savedVelocity;
     private float savedGravity;
+    private Color savedColor;
     private RigidbodyConstraints2D savedConstraints;
 
 
@@ -87,6 +88,7 @@ public class TimeStaff : MonoBehaviour
         savedVelocity = frozenObjRb.linearVelocity;
         savedGravity = objRb.gravityScale; 
         savedConstraints = objRb.constraints;
+        savedColor = objRb.GetComponent<SpriteRenderer>().color;
         objRb.linearVelocity = Vector2.zero;
         objRb.gravityScale = 0f; 
         objRb.constraints = RigidbodyConstraints2D.FreezeAll;
@@ -105,7 +107,7 @@ public class TimeStaff : MonoBehaviour
             frozenObjRb.constraints = savedConstraints;
             frozenObjRb.GetComponent<Animator>().speed = 1f;
             frozenObjRb.GetComponent<IFreezable>().OnUnfreeze();
-            frozenObjRb.GetComponent<SpriteRenderer>().color = Color.white;
+            frozenObjRb.GetComponent<SpriteRenderer>().color = savedColor;
             frozenObjRb = null;
         }
     }
