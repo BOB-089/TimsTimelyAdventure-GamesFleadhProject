@@ -8880,6 +8880,7 @@ GameObject:
   m_Component:
   - component: {fileID: 329955258}
   - component: {fileID: 329955257}
+  - component: {fileID: 329955259}
   m_Layer: 0
   m_Name: Level End
   m_TagString: Finish
@@ -8948,6 +8949,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 162324056}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &329955259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329955256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67865f5c27f9fd347aa73e9ab8c51a53, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  nextSceneID: 2
 --- !u!1 &351643106
 GameObject:
   m_ObjectHideFlags: 0
@@ -11568,6 +11582,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrapDamage
   damageInterval: 1
+  reentryCooldownDuration: 0.5
 --- !u!1001 &1890018995
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11740,6 +11755,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrapDamage
   damageInterval: 1
+  reentryCooldownDuration: 0.5
 --- !u!19719996 &1941178098
 TilemapCollider2D:
   m_ObjectHideFlags: 0
