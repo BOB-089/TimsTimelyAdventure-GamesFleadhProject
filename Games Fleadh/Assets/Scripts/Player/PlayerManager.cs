@@ -46,13 +46,13 @@ public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
     {
         if (sprinting)
         {
-            sprintCollider.enabled = true;
+            //sprintCollider.enabled = true;
             baseCollider.enabled = false;
             groundCheck = sprintGroundCheck;
         }
         else
         {
-            sprintCollider.enabled = false;
+            //sprintCollider.enabled = false;
             baseCollider.enabled = true;
             groundCheck = baseGroundCheck;
         }

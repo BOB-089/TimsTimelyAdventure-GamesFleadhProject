@@ -15,6 +15,7 @@ public class PlayerJump : MonoBehaviour
     private bool jumpShortened = false;
     private bool wasAirborne = false;
     private float gravityAxisVelocity;
+
     private Collider2D groundCheck;
     private PlayerManager playerManager;
     private Rigidbody2D rb;
