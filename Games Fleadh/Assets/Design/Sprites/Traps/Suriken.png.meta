@@ -1,31 +1,28 @@
 fileFormatVersion: 2
-guid: d07890097c60bce4fa207c2d0c948d36
+guid: 5f8221737ea3d724dadf0a5d2e374f48
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6147777685625707044
-    second: Fan_0
+      213: -6955790032328933191
+    second: Suriken_0
   - first:
-      213: -8516258206435792477
-    second: Fan_1
+      213: 6773459715169517474
+    second: Suriken_1
   - first:
-      213: -4117306756920022158
-    second: Fan_2
+      213: 6726424302046983146
+    second: Suriken_2
   - first:
-      213: 8614278585613346071
-    second: Fan_3
+      213: 1062175669879547232
+    second: Suriken_3
   - first:
-      213: 1238479702247936981
-    second: Fan_4
+      213: 6272456057867270974
+    second: Suriken_4
   - first:
-      213: -5274473948798862368
-    second: Fan_5
+      213: 5296617233920379225
+    second: Suriken_5
   - first:
-      213: -8058837272425426012
-    second: Fan_6
-  - first:
-      213: -1042171715792223178
-    second: Fan_7
+      213: -8662503132835019991
+    second: Suriken_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -117,181 +114,194 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fan_0
+      name: Suriken_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 32
-        height: 10
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 42a1bc59b3b415550800000000000000
-      internalID: 6147777685625707044
+      spriteID: 9b0c4d6a1d1187f90800000000000000
+      internalID: -6955790032328933191
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fan_1
+      name: Suriken_1
       rect:
         serializedVersion: 2
-        x: 35
+        x: 32
         y: 0
-        width: 26
-        height: 10
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3a9a3e5484c20d980800000000000000
-      internalID: -8516258206435792477
+      spriteID: 2aff81f39b9200e50800000000000000
+      internalID: 6773459715169517474
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fan_2
+      name: Suriken_2
       rect:
         serializedVersion: 2
-        x: 70
+        x: 64
         y: 0
-        width: 20
-        height: 10
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 27b677aa1536cd6c0800000000000000
-      internalID: -4117306756920022158
+      spriteID: ae3b01cb34f095d50800000000000000
+      internalID: 6726424302046983146
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fan_3
+      name: Suriken_3
       rect:
         serializedVersion: 2
-        x: 104
+        x: 96
         y: 0
-        width: 16
-        height: 10
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 715ecb3bbb01c8770800000000000000
-      internalID: 8614278585613346071
+      spriteID: 065ab34e42b9dbe00800000000000000
+      internalID: 1062175669879547232
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fan_4
+      name: Suriken_4
       rect:
         serializedVersion: 2
-        x: 136
+        x: 128
         y: 0
-        width: 16
-        height: 10
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5d3150a3ab6ff2110800000000000000
-      internalID: 1238479702247936981
+      spriteID: e3bfc6e3d8d3c0750800000000000000
+      internalID: 6272456057867270974
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fan_5
+      name: Suriken_5
       rect:
         serializedVersion: 2
-        x: 166
+        x: 160
         y: 0
-        width: 20
-        height: 10
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0ebbac093ed4dc6b0800000000000000
-      internalID: -5274473948798862368
+      spriteID: 9594903cf4d518940800000000000000
+      internalID: 5296617233920379225
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fan_6
+      name: Suriken_6
       rect:
         serializedVersion: 2
-        x: 195
+        x: 192
         y: 0
-        width: 26
-        height: 10
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4a39762c232492090800000000000000
-      internalID: -8058837272425426012
+      spriteID: 92309adeb4b98c780800000000000000
+      internalID: -8662503132835019991
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fan_7
+      name: Suriken_7
       rect:
         serializedVersion: 2
         x: 224
         y: 0
         width: 32
-        height: 10
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 634ce3d98567981f0800000000000000
-      internalID: -1042171715792223178
+      spriteID: b5fe829c00ef1a34989ad52d0af3a2b4
+      internalID: 631115378
       vertices: []
       indices: 
       edges: []
@@ -300,7 +310,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 17f6fbd7f95f30842b66ec443af711e4
     internalID: 0
     vertices: []
     indices: 
@@ -308,16 +318,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Fan_0: 6147777685625707044
-      Fan_1: -8516258206435792477
-      Fan_2: -4117306756920022158
-      Fan_3: 8614278585613346071
-      Fan_4: 1238479702247936981
-      Fan_5: -5274473948798862368
-      Fan_6: -8058837272425426012
-      Fan_7: -1042171715792223178
+      Suriken_0: -6955790032328933191
+      Suriken_1: 6773459715169517474
+      Suriken_2: 6726424302046983146
+      Suriken_3: 1062175669879547232
+      Suriken_4: 6272456057867270974
+      Suriken_5: 5296617233920379225
+      Suriken_6: -8662503132835019991
+      Suriken_7: 631115378
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

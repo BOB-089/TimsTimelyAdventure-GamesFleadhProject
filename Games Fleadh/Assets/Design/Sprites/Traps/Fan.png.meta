@@ -1,28 +1,31 @@
 fileFormatVersion: 2
-guid: 481b542e618c65d4fbd05f159cd1b4a2
+guid: d07890097c60bce4fa207c2d0c948d36
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1483665779731714255
-    second: Bomb_0
+      213: 6147777685625707044
+    second: Fan_0
   - first:
-      213: -1902917897002446259
-    second: Bomb_1
+      213: -8516258206435792477
+    second: Fan_1
   - first:
-      213: -5839540051515997725
-    second: Bomb_2
+      213: -4117306756920022158
+    second: Fan_2
   - first:
-      213: -5337159410277229379
-    second: Bomb_3
+      213: 8614278585613346071
+    second: Fan_3
   - first:
-      213: 4119226490080697988
-    second: Bomb_4
+      213: 1238479702247936981
+    second: Fan_4
   - first:
-      213: -3851982506454002795
-    second: Bomb_5
+      213: -5274473948798862368
+    second: Fan_5
   - first:
-      213: 6209065506319696928
-    second: Bomb_6
+      213: -8058837272425426012
+    second: Fan_6
+  - first:
+      213: -1042171715792223178
+    second: Fan_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -114,17 +117,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Bomb_0
+      name: Fan_0
       rect:
         serializedVersion: 2
-        x: 9
+        x: 0
         y: 0
-        width: 15
-        height: 19
+        width: 32
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -133,20 +149,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 13f20b985d5f86be0800000000000000
-      internalID: -1483665779731714255
+      spriteID: 42a1bc59b3b415550800000000000000
+      internalID: 6147777685625707044
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bomb_1
+      name: Fan_1
       rect:
         serializedVersion: 2
-        x: 41
+        x: 35
         y: 0
-        width: 15
-        height: 19
+        width: 26
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -155,64 +171,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d429f68314a7795e0800000000000000
-      internalID: -1902917897002446259
+      spriteID: 3a9a3e5484c20d980800000000000000
+      internalID: -8516258206435792477
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bomb_2
+      name: Fan_2
       rect:
         serializedVersion: 2
-        x: 44
-        y: 17
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3e109b92349c5fea0800000000000000
-      internalID: -5839540051515997725
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Bomb_3
-      rect:
-        serializedVersion: 2
-        x: 51
-        y: 18
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dbcdac83bc99ee5b0800000000000000
-      internalID: -5337159410277229379
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Bomb_4
-      rect:
-        serializedVersion: 2
-        x: 72
+        x: 70
         y: 0
-        width: 17
-        height: 25
+        width: 20
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -221,20 +193,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 48e93aa0bae6a2930800000000000000
-      internalID: 4119226490080697988
+      spriteID: 27b677aa1536cd6c0800000000000000
+      internalID: -4117306756920022158
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bomb_5
+      name: Fan_3
       rect:
         serializedVersion: 2
         x: 104
         y: 0
         width: 16
-        height: 26
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -243,20 +215,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5935acda1520b8ac0800000000000000
-      internalID: -3851982506454002795
+      spriteID: 715ecb3bbb01c8770800000000000000
+      internalID: 8614278585613346071
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Bomb_6
+      name: Fan_4
       rect:
         serializedVersion: 2
-        x: 134
+        x: 136
         y: 0
-        width: 21
-        height: 22
+        width: 16
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -265,8 +237,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 02401535e280b2650800000000000000
-      internalID: 6209065506319696928
+      spriteID: 5d3150a3ab6ff2110800000000000000
+      internalID: 1238479702247936981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fan_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebbac093ed4dc6b0800000000000000
+      internalID: -5274473948798862368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fan_6
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a39762c232492090800000000000000
+      internalID: -8058837272425426012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fan_7
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634ce3d98567981f0800000000000000
+      internalID: -1042171715792223178
       vertices: []
       indices: 
       edges: []
@@ -285,13 +323,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Bomb_0: -1483665779731714255
-      Bomb_1: -1902917897002446259
-      Bomb_2: -5839540051515997725
-      Bomb_3: -5337159410277229379
-      Bomb_4: 4119226490080697988
-      Bomb_5: -3851982506454002795
-      Bomb_6: 6209065506319696928
+      Fan_0: 6147777685625707044
+      Fan_1: -8516258206435792477
+      Fan_2: -4117306756920022158
+      Fan_3: 8614278585613346071
+      Fan_4: 1238479702247936981
+      Fan_5: -5274473948798862368
+      Fan_6: -8058837272425426012
+      Fan_7: -1042171715792223178
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
