@@ -6998,7 +6998,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3443747505427381893, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
       propertyPath: moveSpeed
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 4454120447900563627, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
       propertyPath: m_Name
@@ -8211,10 +8211,6 @@ PrefabInstance:
     - target: {fileID: 4454120447900563627, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
       propertyPath: m_Name
       value: CircularSaw
-      objectReference: {fileID: 0}
-    - target: {fileID: 4454120447900563627, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7193189182464528242, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
       propertyPath: m_LocalPosition.x

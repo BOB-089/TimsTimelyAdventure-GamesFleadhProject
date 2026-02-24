@@ -289,9 +289,10 @@ GameObject:
   - component: {fileID: 9184431739819206591}
   - component: {fileID: 849252258576935960}
   - component: {fileID: 3443747505427381893}
-  m_Layer: 0
+  - component: {fileID: 1568548377502678846}
+  m_Layer: 6
   m_Name: CircularSaw
-  m_TagString: Untagged
+  m_TagString: Trap
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -475,6 +476,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   moveSpeed: 20
   stickForce: 0.5
+--- !u!114 &1568548377502678846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4454120447900563627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 733327ce6a1d8d0499f76d1b0960ac64, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CircularSawManager
 --- !u!1 &4591861032093847366
 GameObject:
   m_ObjectHideFlags: 0

@@ -26,5 +26,11 @@ public class TimeProjectile : MonoBehaviour
             timeStaff.GetComponent<TimeStaff>().FreezeObject(collision.gameObject.GetComponent<Rigidbody2D>());
             Destroy(gameObject);
         }
+
+        if (collision.CompareTag("Trap"))
+        {
+            timeStaff.GetComponent<TimeStaff>().FreezeObject(collision.gameObject.GetComponent<Rigidbody2D>());
+            Destroy(gameObject);
+        }
     }
 }

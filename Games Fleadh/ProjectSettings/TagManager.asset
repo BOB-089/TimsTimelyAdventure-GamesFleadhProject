@@ -12,6 +12,7 @@ TagManager:
   - GravityLeftWall
   - GravityRightWall
   - Health
+  - Trap
   layers:
   - Default
   - TransparentFX
