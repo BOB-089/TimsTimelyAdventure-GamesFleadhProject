@@ -100,13 +100,4 @@ public class EnemyAI : MonoBehaviour
         playerInAggro = false;
         player = null;
     }
-
-    public void Die()
-    {
-        animator.SetTrigger("Death");
-        rb.linearVelocity = Vector2.zero;
-        rb.simulated = false;
-        GetComponent<Collider2D>().enabled = false;
-        Destroy(gameObject, 1.2f);
-    }
 }

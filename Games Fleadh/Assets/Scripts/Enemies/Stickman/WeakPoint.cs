@@ -15,6 +15,6 @@ public class WeakPoint : MonoBehaviour
             playerRb.linearVelocity = new Vector2(playerRb.linearVelocity.x, bounceForce);
         }
 
-        enemy.Die();
+        transform.parent.GetComponent<Health>().Damage();
     }
 }
