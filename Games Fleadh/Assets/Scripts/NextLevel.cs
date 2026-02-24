@@ -18,8 +18,11 @@ public class NextLevel : MonoBehaviour
         
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    void OnTriggerEnter2D(Collider2D other)
     {
-        SceneManager.LoadScene(nextSceneID);
+        if (other.CompareTag("Player"))
+        {
+            SceneManager.LoadScene(nextSceneID);
+        }
     }
 }
