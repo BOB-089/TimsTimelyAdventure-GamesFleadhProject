@@ -19,6 +19,10 @@ public class PauseMenu : MonoBehaviour
         pauseMenu = transform.Find("PauseMenu")?.gameObject;
     }
 
+    public void level1() { SceneManager.LoadScene("Level1"); }
+    public void level2() { SceneManager.LoadScene("Level2"); }
+    public void level3() { SceneManager.LoadScene("Level3"); }
+
     public void pause()
     {
         menuAudioSource.Play();
@@ -31,7 +35,6 @@ public class PauseMenu : MonoBehaviour
 
     public void unpause()
     {
-        if (SceneManager.GetActiveScene().name == "StartMenu") { SceneManager.LoadScene("Level1"); }
         if (SceneManager.GetActiveScene().name == "End") { Destroy(player); SceneManager.LoadScene("StartMenu"); }
         if (player.GetComponent<Health>().dead) { Destroy(player); SceneManager.LoadScene("StartMenu"); }
         menuAudioSource.Play();

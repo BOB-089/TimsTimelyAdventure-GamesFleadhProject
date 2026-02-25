@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 3796310075648195521}
   - component: {fileID: 4322070516239315618}
   - component: {fileID: 621261629936476183}
+  - component: {fileID: 733318832069769908}
   m_Layer: 0
   m_Name: Stickman
   m_TagString: Enemy
@@ -232,6 +233,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   gravityDirection: {x: 0, y: 0}
   moveAxis: {x: 0, y: 0}
+--- !u!114 &733318832069769908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3113309223954400041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7276ce4624bf484da2d9b6efcf13d00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StickmanDeath
 --- !u!1 &6252701917522968855
 GameObject:
   m_ObjectHideFlags: 0
