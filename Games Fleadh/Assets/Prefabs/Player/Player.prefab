@@ -544,9 +544,9 @@ MonoBehaviour:
   slowSpeed: 0.25
   slowRate: 2
   slowMeterMax: 3
-  slowMeterChargeRate: 3
-  emptyMeterPenalty: 0.5
-  timeProjectilePercantageCost: 20
+  slowMeterChargeRate: 2
+  emptyMeterPenalty: 1
+  timeProjectilePercantageCost: 25
 --- !u!114 &2163165198053444824
 MonoBehaviour:
   m_ObjectHideFlags: 0

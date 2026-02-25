@@ -72,7 +72,9 @@ public class TimeStaff : MonoBehaviour
             GameObject projectileInstance = Instantiate(projectile, firingPoint.transform.position, firingPoint.transform.rotation);
             projectileInstance.GetComponent<TimeProjectile>().timeStaff = gameObject;
             slowMeter -= slowMeterMax * (timeProjectilePercantageCost / 100f);
+            if (slowMeter < 0) { slowMeter = -emptyMeterPenalty; }
         }
+        else { slowMeter = -emptyMeterPenalty; }
     }
 
     public void FreezeObject(Rigidbody2D objRb)
