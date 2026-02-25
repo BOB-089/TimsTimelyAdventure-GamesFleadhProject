@@ -493,7 +493,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 47.44995, y: 11.499817}
+  m_AnchoredPosition: {x: 47.44995, y: 11.499878}
   m_SizeDelta: {x: 25, y: 25}
   m_Pivot: {x: -15.85, y: 10}
 --- !u!222 &1348346150812856697
@@ -2322,6 +2322,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Timer
   timerText: {fileID: 4742471518136667581}
+  finalTimeText: {fileID: 0}
+  personalBestText: {fileID: 0}
 --- !u!114 &1310246184061663270
 MonoBehaviour:
   m_ObjectHideFlags: 0
