@@ -12,7 +12,10 @@ public class CustomCursor : MonoBehaviour
     {
         rect = GetComponent<RectTransform>();
         canvas = GetComponentInParent<Canvas>();
-        cam = canvas.worldCamera;
+        if (canvas.renderMode == RenderMode.ScreenSpaceOverlay)
+            cam = null;
+        else
+            cam = canvas.worldCamera;
         Cursor.visible = false;
     }
 
