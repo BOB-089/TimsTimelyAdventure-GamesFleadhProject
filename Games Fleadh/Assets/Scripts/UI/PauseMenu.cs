@@ -1,5 +1,6 @@
 using TMPro;
 using Unity.VisualScripting.Antlr3.Runtime;
+using UnityEditor.Search;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -19,11 +20,11 @@ public class PauseMenu : MonoBehaviour
         pauseMenu = transform.Find("PauseMenu")?.gameObject;
     }
 
-    public void level1() { SceneManager.LoadScene("Level1"); }
-    public void level2() { SceneManager.LoadScene("Level2"); }
-    public void level3() { SceneManager.LoadScene("Level3"); }
+    public void Level1() { SceneManager.LoadScene("Level1"); }
+    public void Level2() { SceneManager.LoadScene("Level2"); }
+    public void Level3() { SceneManager.LoadScene("Level3"); }
 
-    public void pause()
+    public void Pause()
     {
         menuAudioSource.Play();
         pauseMenu.SetActive(true);
@@ -33,10 +34,19 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 0;
     }
 
-    public void unpause()
+    public void Restart()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    public void MainMenu()
+    {
+        SceneManager.LoadScene("StartMenu");
+    }
+
+    public void Unpause()
     {
         if (SceneManager.GetActiveScene().name == "End") { Destroy(player); SceneManager.LoadScene("StartMenu"); }
-        if (player.GetComponent<Health>().dead) { Destroy(player); SceneManager.LoadScene("StartMenu"); }
         menuAudioSource.Play();
         pauseMenu.SetActive(false);
         playerManager.paused = false;

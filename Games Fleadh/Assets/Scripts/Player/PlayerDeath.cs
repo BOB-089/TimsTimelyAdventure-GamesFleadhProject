@@ -33,5 +33,6 @@ public class PlayerDeath : MonoBehaviour
         timeStaff.GetComponent<ParentConstraint>().enabled = false;
         timeStaff.GetComponent<Rigidbody2D>().simulated = true;
         rb.linearDamping = 2f;
+        GameObject.Find("UI").GetComponent<PauseMenu>().Pause();
     }
 }

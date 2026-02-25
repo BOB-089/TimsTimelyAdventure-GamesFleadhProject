@@ -71,6 +71,6 @@ public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
 
     public void OnPause()
     {
-        if (!paused) { pauseMenu.pause(); } else { pauseMenu.unpause(); }
+        if (!paused) { pauseMenu.Pause(); } else { pauseMenu.Unpause(); }
     }
 }
