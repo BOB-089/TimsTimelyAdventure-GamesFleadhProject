@@ -9608,6 +9608,14 @@ PrefabInstance:
       propertyPath: m_Points.m_Paths.Array.data[0].Array.data[5].y
       value: -0.95051074
       objectReference: {fileID: 0}
+    - target: {fileID: 6206762336149975409, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
+      propertyPath: nextSceneID
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6206762336149975409, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
+      propertyPath: restartTimer
+      value: 3.5
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
