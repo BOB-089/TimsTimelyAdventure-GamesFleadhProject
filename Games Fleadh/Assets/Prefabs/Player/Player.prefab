@@ -547,6 +547,9 @@ MonoBehaviour:
   slowMeterChargeRate: 2
   emptyMeterPenalty: 1
   timeProjectilePercantageCost: 25
+  freezeCirclePrefab: {fileID: 5622362764237684207, guid: 2940fc8691b36a949a20256ab0ee91ec, type: 3}
+  startScale: 5
+  endScale: 1.5
 --- !u!114 &2163165198053444824
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -575,6 +578,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eeaea0c387c567a47a55e3e6312bb493, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDeath
+  pauseTimer: 2
+  nextSceneID: 0
 --- !u!70 &8618884602762782220
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -726,7 +731,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrapDamage
   damageInterval: 3
-  reentryCooldownDuration: 0.5
+  reentryCooldownDuration: 0.1
 --- !u!1 &7437409585976768814
 GameObject:
   m_ObjectHideFlags: 0

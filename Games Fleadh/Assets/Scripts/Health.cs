@@ -12,11 +12,17 @@ public class Health : MonoBehaviour
     [HideInInspector] public event Action Die;
 
     private AudioSource audioSource;
+    private float healCooldown = 0f;
 
     void Start()
     {
         health = maxHealth;
         audioSource = transform.Find("audioSource").GetComponent<AudioSource>();
+    }
+
+    void Update()
+    {
+        if (healCooldown > 0f) healCooldown -= Time.deltaTime;
     }
 
     public void Heal()
@@ -27,19 +33,19 @@ public class Health : MonoBehaviour
     public void Damage()
     {
         Vector3 bloodSpawnPos = transform.Find("audioSource").position;
-        bloodSpawnPos.z = 1f; // audioSource z is the same as the camera for volume
+        bloodSpawnPos.z = 1f;
         Instantiate(blood, bloodSpawnPos, Quaternion.identity);
         health--;
-        //audioSource.Play();
         if (health <= 0 && !dead) { dead = true; Die.Invoke(); }
     }
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Health") && health < maxHealth)
+        if (collision.CompareTag("Health") && health < maxHealth && healCooldown <= 0f)
         {
-            Heal();
+            healCooldown = 0.1f;
             Destroy(collision.gameObject);
+            Heal();
         }
     }
 }

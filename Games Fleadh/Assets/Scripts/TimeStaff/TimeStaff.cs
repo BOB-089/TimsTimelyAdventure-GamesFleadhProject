@@ -23,7 +23,10 @@ public class TimeStaff : MonoBehaviour
     private float savedGravity;
     private Color savedColor;
     private RigidbodyConstraints2D savedConstraints;
-
+    [SerializeField] private GameObject freezeCirclePrefab;
+    [SerializeField] private float startScale = 3f;
+    [SerializeField] private float endScale = 1f;
+    private GameObject activeFreezeCircle;
 
     void Start()
     {
@@ -36,28 +39,28 @@ public class TimeStaff : MonoBehaviour
     void Update()
     {
         slowTime = Mouse.current.rightButton.isPressed;
-        if (slowTime && slowMeter > 0) // slow time
+        if (slowTime && slowMeter > 0)
         {
             Time.timeScale = Mathf.MoveTowards(Time.timeScale, (slowSpeed), Time.unscaledDeltaTime * slowRate);
             slowMeter -= Time.unscaledDeltaTime;
         }
-        else // return time to normal
+        else
         {
             Time.timeScale = Mathf.MoveTowards(Time.timeScale, (1f), Time.unscaledDeltaTime * slowRate);
             slowMeter += Time.unscaledDeltaTime / slowMeterChargeRate;
         }
-        if (slowTime && slowMeter <= 0) { slowMeter = -emptyMeterPenalty; } // apply penalty
-        Time.fixedDeltaTime = 0.02f * Time.timeScale; // keeps physics running at 50 frames a second
-        slowMeter = Mathf.Min(slowMeter, slowMeterMax); // clamp
+        if (slowTime && slowMeter <= 0) { slowMeter = -emptyMeterPenalty; }
+        Time.fixedDeltaTime = 0.02f * Time.timeScale;
+        slowMeter = Mathf.Min(slowMeter, slowMeterMax);
         if (slowMeter >= 0)
         {
             slowMeterBar.fillAmount = Mathf.InverseLerp(0f, slowMeterMax, slowMeter);
-            slowMeterBar.color = new Color(0f, 1f, 1f, 0.4f); // cyan
+            slowMeterBar.color = new Color(0f, 1f, 1f, 0.4f);
         }
         else
         {
             slowMeterBar.fillAmount = Mathf.InverseLerp(-emptyMeterPenalty, 0f, slowMeter);
-            slowMeterBar.color = new Color(1f, 0f, 0f, 0.6f); // red
+            slowMeterBar.color = new Color(1f, 0f, 0f, 0.6f);
         }
 
         mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
@@ -88,15 +91,20 @@ public class TimeStaff : MonoBehaviour
         UnFreezeObject();
         frozenObjRb = objRb;
         savedVelocity = frozenObjRb.linearVelocity;
-        savedGravity = objRb.gravityScale; 
+        savedGravity = objRb.gravityScale;
         savedConstraints = objRb.constraints;
         savedColor = objRb.GetComponent<SpriteRenderer>().color;
         objRb.linearVelocity = Vector2.zero;
-        objRb.gravityScale = 0f; 
+        objRb.gravityScale = 0f;
         objRb.constraints = RigidbodyConstraints2D.FreezeAll;
         objRb.GetComponent<Animator>().speed = 0f;
         objRb.GetComponent<IFreezable>().OnFreeze();
         objRb.GetComponent<SpriteRenderer>().color = Color.cyan;
+
+        activeFreezeCircle = Instantiate(freezeCirclePrefab, objRb.transform.position, Quaternion.identity);
+        activeFreezeCircle.transform.SetParent(objRb.transform, worldPositionStays: true);
+        Vector3 p = objRb.transform.lossyScale;
+        activeFreezeCircle.transform.localScale = new Vector3(startScale / p.x, startScale / p.y, 1f);
         StartCoroutine(UnFreezeTimer(objRb));
     }
 
@@ -104,19 +112,37 @@ public class TimeStaff : MonoBehaviour
     {
         if (frozenObjRb != null)
         {
+            StopAllCoroutines();
             frozenObjRb.linearVelocity = savedVelocity;
-            frozenObjRb.gravityScale = savedGravity; 
+            frozenObjRb.gravityScale = savedGravity;
             frozenObjRb.constraints = savedConstraints;
             frozenObjRb.GetComponent<Animator>().speed = 1f;
             frozenObjRb.GetComponent<IFreezable>().OnUnfreeze();
             frozenObjRb.GetComponent<SpriteRenderer>().color = savedColor;
+            Destroy(activeFreezeCircle);
+            activeFreezeCircle = null;
             frozenObjRb = null;
         }
     }
 
     private System.Collections.IEnumerator UnFreezeTimer(Rigidbody2D objRb)
     {
-        yield return new WaitForSeconds(freezeDuration);
+        float timer = freezeDuration;
+        SpriteRenderer renderer = activeFreezeCircle.GetComponent<SpriteRenderer>();
+
+        while (timer > 0f)
+        {
+            timer -= Time.unscaledDeltaTime;
+            float timeLeft = 1f - (timer / freezeDuration);
+            float newScale = Mathf.Lerp(startScale, endScale, timeLeft);
+            Vector3 p = objRb.transform.lossyScale;
+            activeFreezeCircle.transform.localScale = new Vector3(newScale / p.x, newScale / p.y, 1f);
+            Color color = renderer.color;
+            color.a = Mathf.Lerp(1f, 0f, timeLeft);
+            renderer.color = color;
+            yield return null;
+        }
+
         if (frozenObjRb == objRb)
         {
             UnFreezeObject();
