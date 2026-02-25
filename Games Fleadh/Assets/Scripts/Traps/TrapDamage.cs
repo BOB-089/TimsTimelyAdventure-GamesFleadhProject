@@ -4,7 +4,7 @@ public class TrapDamage : MonoBehaviour
 {
     [SerializeField] private float damageInterval = 3f;
     private float currentDamageInterval;
-    [SerializeField] private float reentryCooldownDuration = 0.5f;
+    [SerializeField] private float reentryCooldownDuration = 0.1f;
     private float reentryCooldown;
     private bool colliding = false;
     private Transform owner;
@@ -42,6 +42,7 @@ public class TrapDamage : MonoBehaviour
                 colliding = true;
                 healthScript.Damage();
                 currentDamageInterval = damageInterval;
+                reentryCooldown = reentryCooldownDuration;
             }
         }
     }
@@ -51,7 +52,6 @@ public class TrapDamage : MonoBehaviour
         if (collision.gameObject.layer == LayerMask.NameToLayer("Traps"))
         {
             colliding = false;
-            currentDamageInterval = damageInterval;
             reentryCooldown = reentryCooldownDuration;
         }
     }

@@ -7831,6 +7831,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6477503494564680130, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
+      propertyPath: reentryCooldownDuration
+      value: 0.1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

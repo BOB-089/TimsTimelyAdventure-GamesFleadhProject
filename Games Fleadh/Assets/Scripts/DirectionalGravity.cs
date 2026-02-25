@@ -21,7 +21,7 @@ public class DirectionalGravity : MonoBehaviour
         rb.AddForce(gravityDirection * gravityStrength, ForceMode2D.Force);
     }
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    private void OnTriggerStay2D(Collider2D collision)
     {
         if (collision.CompareTag("GravityCeiling")) SetGravity(Vector2.up);
         else if (collision.CompareTag("GravityLeftWall")) SetGravity(Vector2.left);
