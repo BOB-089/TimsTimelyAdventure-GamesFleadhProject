@@ -9,31 +9,30 @@ public class LevelEndManager : MonoBehaviour
     public int currentScene;
     public int nextSceneID;
     public int menuID = 0;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 
     public void RetryLevel()
     {
+        ClearBlood();
         SceneManager.LoadScene(currentScene);
     }
 
     public void NextLevel()
     {
-        // Load Scene
+        ClearBlood();
         SceneManager.LoadScene(nextSceneID);
     }
 
     public void MainMenu()
     {
+        ClearBlood();
         SceneManager.LoadScene(menuID);
+    }
+
+    private void ClearBlood()
+    {
+        foreach (GameObject bloodParticles in GameObject.FindGameObjectsWithTag("Blood"))
+        {
+            Destroy(bloodParticles);
+        }
     }
 }

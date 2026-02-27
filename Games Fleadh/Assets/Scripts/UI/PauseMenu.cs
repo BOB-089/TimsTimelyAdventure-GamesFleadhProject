@@ -20,9 +20,17 @@ public class PauseMenu : MonoBehaviour
         pauseMenu = transform.Find("PauseMenu")?.gameObject;
     }
 
-    public void Level1() { SceneManager.LoadScene("Level1"); }
-    public void Level2() { SceneManager.LoadScene("Level2"); }
-    public void Level3() { SceneManager.LoadScene("Level3"); }
+    private void ClearBlood()
+    {
+        foreach (GameObject bloodParticles in GameObject.FindGameObjectsWithTag("Blood"))
+        {
+            Destroy(bloodParticles);
+        }
+    }
+
+    public void Level1() { ClearBlood(); SceneManager.LoadScene("Level1"); }
+    public void Level2() { ClearBlood(); SceneManager.LoadScene("Level2"); }
+    public void Level3() { ClearBlood(); SceneManager.LoadScene("Level3"); }
 
     public void Pause()
     {
@@ -41,6 +49,7 @@ public class PauseMenu : MonoBehaviour
 
     public void MainMenu()
     {
+        ClearBlood();
         SceneManager.LoadScene("StartMenu");
     }
 

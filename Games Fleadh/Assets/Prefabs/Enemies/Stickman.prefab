@@ -219,7 +219,7 @@ MonoBehaviour:
   maxHealth: 1
   health: 0
   dead: 0
-  blood: {fileID: 8114641112655367238, guid: 3b7e28a1550c74d49a027714633d8443, type: 3}
+  blood: {fileID: 6931810053304676727, guid: 859430b41955ef24cb0395948615ac6b, type: 3}
 --- !u!114 &621261629936476183
 MonoBehaviour:
   m_ObjectHideFlags: 0
