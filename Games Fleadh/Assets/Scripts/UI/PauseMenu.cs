@@ -50,6 +50,7 @@ public class PauseMenu : MonoBehaviour
     public void MainMenu()
     {
         ClearBlood();
+        Time.timeScale = 1;
         SceneManager.LoadScene("StartMenu");
     }
 
