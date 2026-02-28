@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class FinishTrigger : MonoBehaviour
+public class FinishLevelTrigger : MonoBehaviour
 {
     public Timer timer;
     public GameObject levelEnd;

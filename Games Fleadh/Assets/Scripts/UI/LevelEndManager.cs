@@ -12,7 +12,6 @@ public class LevelEndManager : MonoBehaviour
 
     public void RetryLevel()
     {
-        ClearBlood();
         SceneManager.LoadScene(currentScene);
     }
 
