@@ -27,5 +27,6 @@ public class SlimeDeath : MonoBehaviour
         transform.Find("AttackZone").GetComponent<AttackZone>().dead = true;
         transform.Find("AttackZone").GetComponent<AttackZone>().enabled = false;
         rb.linearDamping = 2f;
+        Destroy(gameObject, 1.2f);
     }
 }
