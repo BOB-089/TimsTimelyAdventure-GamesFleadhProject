@@ -9,7 +9,7 @@ public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
 
     [HideInInspector] public bool paused;
     private Collider2D baseCollider;
-    private Collider2D sprintCollider;
+    [SerializeField] private Collider2D footCollider;
     [HideInInspector] public bool sprinting = false;
     [HideInInspector] public Collider2D groundCheck;
     private Collider2D baseGroundCheck;
@@ -29,7 +29,6 @@ public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
         mainAudioSource = transform.Find("audioSource").GetComponent<AudioSource>();
         pauseMenu = FindFirstObjectByType<PauseMenu>(FindObjectsInactive.Include);
         baseCollider = GetComponent<PolygonCollider2D>();
-        sprintCollider = GetComponent<CapsuleCollider2D>();
         baseGroundCheck = transform.Find("GroundCheck").GetComponent<CapsuleCollider2D>();
         sprintGroundCheck = transform.Find("GroundCheck").GetComponent<CircleCollider2D>();
         groundCheck = baseGroundCheck;
@@ -46,13 +45,13 @@ public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
     {
         if (sprinting)
         {
-            //sprintCollider.enabled = true;
+            footCollider.enabled = false;
             baseCollider.enabled = false;
             groundCheck = sprintGroundCheck;
         }
         else
         {
-            //sprintCollider.enabled = false;
+            footCollider.enabled = true;
             baseCollider.enabled = true;
             groundCheck = baseGroundCheck;
         }

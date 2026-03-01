@@ -119,6 +119,7 @@ GameObject:
   - component: {fileID: 8564341344475117459}
   - component: {fileID: 8264561734518509148}
   - component: {fileID: 5574641529535074915}
+  - component: {fileID: 8618884602762782220}
   - component: {fileID: 1720901174469337112}
   - component: {fileID: 7293853440730753881}
   - component: {fileID: 2507877478372873638}
@@ -127,7 +128,6 @@ GameObject:
   - component: {fileID: 4944634754464861075}
   - component: {fileID: 2163165198053444824}
   - component: {fileID: 6206762336149975409}
-  - component: {fileID: 8618884602762782220}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -316,6 +316,43 @@ PolygonCollider2D:
       - {x: 0.49741566, y: -0.04681468}
       - {x: 0.42822254, y: 0.7338389}
   m_UseDelaunayMesh: 1
+--- !u!70 &8618884602762782220
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2972962388049661126}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.0034324033, y: -0.85}
+  m_Size: {x: 1.5, y: 0.25}
+  m_Direction: 1
 --- !u!70 &1720901174469337112
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -486,6 +523,7 @@ MonoBehaviour:
   rb: {fileID: 0}
   animator: {fileID: 0}
   paused: 0
+  footCollider: {fileID: 8618884602762782220}
   sprinting: 0
   groundCheck: {fileID: 0}
   grounded: 0
@@ -580,43 +618,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDeath
   pauseTimer: 2
   nextSceneID: 0
---- !u!70 &8618884602762782220
-CapsuleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2972962388049661126}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0.0034324033, y: -0.85}
-  m_Size: {x: 1.5, y: 0.25}
-  m_Direction: 1
 --- !u!1 &4507044971338087971
 GameObject:
   m_ObjectHideFlags: 0
