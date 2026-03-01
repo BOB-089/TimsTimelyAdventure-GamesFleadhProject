@@ -616,6 +616,7 @@ MonoBehaviour:
   dead: 0
   blood: {fileID: 6931810053304676727, guid: 859430b41955ef24cb0395948615ac6b, type: 3}
   hurt: {fileID: 8300000, guid: 4b7d952e3c8aeac4b8c95c728ab4d11d, type: 3}
+  heal: {fileID: 8300000, guid: 00179c40aa1c4784183e2f7335d09f27, type: 3}
 --- !u!114 &6206762336149975409
 MonoBehaviour:
   m_ObjectHideFlags: 0

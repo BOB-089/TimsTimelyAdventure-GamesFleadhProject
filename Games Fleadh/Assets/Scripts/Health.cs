@@ -14,6 +14,7 @@ public class Health : MonoBehaviour
 
     private AudioSource audioSource;
     [SerializeField] private AudioClip hurt;
+    [SerializeField] private AudioClip heal;
 
     void Start()
     {
@@ -28,7 +29,11 @@ public class Health : MonoBehaviour
 
     public void Heal()
     {
-        if (health < maxHealth) { health += 1; }
+        if (health < maxHealth) 
+        { 
+            health += 1;
+            if (heal) { audioSource.PlayOneShot(heal, 2f); }
+        }
     }
 
     public void Damage()
