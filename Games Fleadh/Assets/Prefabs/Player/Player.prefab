@@ -128,6 +128,7 @@ GameObject:
   - component: {fileID: 4944634754464861075}
   - component: {fileID: 2163165198053444824}
   - component: {fileID: 6206762336149975409}
+  - component: {fileID: 1057760389996751178}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -614,6 +615,7 @@ MonoBehaviour:
   health: 0
   dead: 0
   blood: {fileID: 6931810053304676727, guid: 859430b41955ef24cb0395948615ac6b, type: 3}
+  hurt: {fileID: 8300000, guid: 4b7d952e3c8aeac4b8c95c728ab4d11d, type: 3}
 --- !u!114 &6206762336149975409
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -628,6 +630,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDeath
   pauseTimer: 2
   nextSceneID: 0
+--- !u!81 &1057760389996751178
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2972962388049661126}
+  m_Enabled: 1
 --- !u!1 &4507044971338087971
 GameObject:
   m_ObjectHideFlags: 0
@@ -784,7 +794,7 @@ AudioSource:
   m_GameObject: {fileID: 7437409585976768814}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 24300002, guid: 48c62357286aad242b3998a6a1a22efd, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1

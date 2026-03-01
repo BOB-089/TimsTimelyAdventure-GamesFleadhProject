@@ -10,9 +10,10 @@ public class Health : MonoBehaviour
     [HideInInspector] public bool dead = false;
     [SerializeField] private GameObject blood;
     [HideInInspector] public event Action Die;
+    private float healCooldown = 0f;
 
     private AudioSource audioSource;
-    private float healCooldown = 0f;
+    [SerializeField] private AudioClip hurt;
 
     void Start()
     {
@@ -32,6 +33,8 @@ public class Health : MonoBehaviour
 
     public void Damage()
     {
+        audioSource.Stop();
+        audioSource.PlayOneShot(hurt, 2f);
         Vector3 bloodSpawnPos = audioSource.transform.position;
         bloodSpawnPos.z = 1f;
         Instantiate(blood, bloodSpawnPos, Quaternion.identity);

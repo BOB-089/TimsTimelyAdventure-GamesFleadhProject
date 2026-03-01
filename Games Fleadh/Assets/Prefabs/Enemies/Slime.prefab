@@ -335,6 +335,7 @@ MonoBehaviour:
   health: 0
   dead: 0
   blood: {fileID: 6931810053304676727, guid: 859430b41955ef24cb0395948615ac6b, type: 3}
+  hurt: {fileID: 8300000, guid: 31aeef6c01b0d4b4fab9a05e1879dac0, type: 3}
 --- !u!114 &516935602008204906
 MonoBehaviour:
   m_ObjectHideFlags: 0

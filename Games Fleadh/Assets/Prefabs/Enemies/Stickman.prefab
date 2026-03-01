@@ -17,7 +17,6 @@ GameObject:
   - component: {fileID: 4322070516239315618}
   - component: {fileID: 621261629936476183}
   - component: {fileID: 733318832069769908}
-  - component: {fileID: 1538829119823397064}
   m_Layer: 0
   m_Name: Stickman
   m_TagString: Enemy
@@ -220,6 +219,7 @@ MonoBehaviour:
   health: 0
   dead: 0
   blood: {fileID: 6931810053304676727, guid: 859430b41955ef24cb0395948615ac6b, type: 3}
+  hurt: {fileID: 8300000, guid: 41dc70a8c192de34aa5a054fda8ebdf0, type: 3}
 --- !u!114 &621261629936476183
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -246,18 +246,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7276ce4624bf484da2d9b6efcf13d00, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StickmanDeath
---- !u!114 &1538829119823397064
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3113309223954400041}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d7276ce4624bf484da2d9b6efcf13d00, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!1 &5770098216549022606
 GameObject:
   m_ObjectHideFlags: 0
