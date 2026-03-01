@@ -1485,17 +1485,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6022567395920808010, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
   m_PrefabInstance: {fileID: 1881715502}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1750075199 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5815250633379828905, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-  m_PrefabInstance: {fileID: 1881715502}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1dfce2f2767f8934184551d5a8a52684, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
 --- !u!1001 &1881715502
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1504,73 +1493,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1902637613}
     m_Modifications:
-    - target: {fileID: 1757174866497221924, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 1750075199}
-    - target: {fileID: 1757174866497221924, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Level1
-      objectReference: {fileID: 0}
     - target: {fileID: 2404432219069368996, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 1261372513}
-    - target: {fileID: 2435400490306739711, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 1750075199}
-    - target: {fileID: 2435400490306739711, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ExitGame
-      objectReference: {fileID: 0}
-    - target: {fileID: 4200001194922472734, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSize
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 4200001194922472734, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 4200001194922472734, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 4200001194922472734, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 1103148577810196588, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 4200001194922472734, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_hasFontAssetChanged
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4684929134738765428, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 1750075199}
-    - target: {fileID: 4684929134738765428, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Level2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5992320411829329383, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSize
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 5992320411829329383, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 5992320411829329383, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 5992320411829329383, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 1103148577810196588, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 5992320411829329383, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_hasFontAssetChanged
-      value: 0
+    - target: {fileID: 5939008681164636496, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 11.499893
       objectReference: {fileID: 0}
     - target: {fileID: 6022567395920808010, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
       propertyPath: m_Pivot.x
@@ -1652,57 +1581,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7277565260063275388, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 1750075199}
-    - target: {fileID: 7277565260063275388, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Level3
-      objectReference: {fileID: 0}
-    - target: {fileID: 7897588397187000453, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSize
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 7897588397187000453, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 7897588397187000453, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 7897588397187000453, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 1103148577810196588, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 7897588397187000453, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_hasFontAssetChanged
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 8612213596913685867, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
       propertyPath: m_Name
       value: 'UI '
-      objectReference: {fileID: 0}
-    - target: {fileID: 8966447190567575413, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSize
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 8966447190567575413, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 8966447190567575413, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 8966447190567575413, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 1103148577810196588, guid: 30f07fce5f410cf4ba51293a7fa43ad2, type: 2}
-    - target: {fileID: 8966447190567575413, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
-      propertyPath: m_hasFontAssetChanged
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
