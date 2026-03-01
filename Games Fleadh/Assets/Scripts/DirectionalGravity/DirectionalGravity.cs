@@ -43,6 +43,5 @@ public class DirectionalGravity : MonoBehaviour
         gravityDirection = direction.normalized;
         owner.GetComponent<IUseDirectionalGravity>().ApplyGravityDirection(gravityDirection, direction);
         owner.rotation = Quaternion.FromToRotation(Vector2.down, gravityDirection);
-        owner.Find("AudioSource").localPosition = new Vector3(owner.Find("AudioSource").localPosition.x, owner.Find("AudioSource").localPosition.y, direction == Vector2.up ? 20f : -20f);
     }
 }
