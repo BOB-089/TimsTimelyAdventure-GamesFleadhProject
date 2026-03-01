@@ -19,13 +19,16 @@ public class EnemyAI : MonoBehaviour
     private float attackTimer;
     private Vector3 originalScale;
 
+    private AudioSource audioSource;
+    [SerializeField] public AudioClip[] steps;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         originalScale = transform.localScale;
-
+        audioSource = transform.Find("AudioSource").GetComponent<AudioSource>();
     }
 
     void Update()
@@ -100,4 +103,6 @@ public class EnemyAI : MonoBehaviour
         playerInAggro = false;
         player = null;
     }
+
+    public void step() { audioSource.PlayOneShot(steps[Random.Range(0, steps.Length)]); }
 }

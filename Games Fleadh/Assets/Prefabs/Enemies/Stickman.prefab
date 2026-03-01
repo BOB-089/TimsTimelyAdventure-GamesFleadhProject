@@ -203,6 +203,12 @@ MonoBehaviour:
   moveSpeed: 2
   attackRange: 0.6
   attackCooldown: 1
+  steps:
+  - {fileID: 8300000, guid: 50c9fd57fa690d94b9f8cb6b21dcc03f, type: 3}
+  - {fileID: 8300000, guid: 24f6f1dfc2a01684b9996f3c3424855a, type: 3}
+  - {fileID: 8300000, guid: 58fd33e15dc3b114daa735b595f0a6df, type: 3}
+  - {fileID: 8300000, guid: 882cc51168f74374e96e70f7b1ac6973, type: 3}
+  - {fileID: 8300000, guid: 1ccbaeb69715fac4e9b8baa47a934a99, type: 3}
 --- !u!114 &4322070516239315618
 MonoBehaviour:
   m_ObjectHideFlags: 0
