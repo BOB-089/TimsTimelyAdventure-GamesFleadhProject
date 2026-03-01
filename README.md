@@ -15,7 +15,7 @@
   <li><b>Simple collision trap damage -</b> Damage on collision with small invulnerability time and tick damage</li>
   <li><b>Circular saw trap -</b> Hugs surfaces, rounds corners, Freezable</li>
   <li><b>Slime enemy -</b> Purely jump based movement, uses trigger checks to turn at walls it can't scale and try to avoid falls, chases player, attacks in range, killed by traps, works for directional gravity, Freezable</li>
-  <li><b>Stickman enemy -</b> Used like a moveable/removeable obstacle, basic movement, chases player, killed by player stop or traps, works for directional gravity, Freezable</li>
+  <li><b>Stickman enemy -</b> Used like a moveable/removeable obstacle, basic movement, chases player, killed by player stomp or traps, works for directional gravity, Freezable</li>
   <li><b>Timer UI -</b> Slows with time to reward slowing time</li>
   <li><b>Custom cursor</b></li>
   <li><b>Composite blood effects -</b> One particle system shoots out particles that collide with surfaces, another shoots out particles that slow to a stop and use sub emitters to transofrm to static particles, blood effects are only reset when going to a new level or the main menu</li>
