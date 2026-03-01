@@ -8793,7 +8793,6 @@ GameObject:
   m_Component:
   - component: {fileID: 351643111}
   - component: {fileID: 351643110}
-  - component: {fileID: 351643109}
   - component: {fileID: 351643108}
   - component: {fileID: 351643107}
   m_Layer: 0
@@ -8874,14 +8873,6 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!81 &351643109
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 351643106}
-  m_Enabled: 1
 --- !u!20 &351643110
 Camera:
   m_ObjectHideFlags: 0
@@ -32321,13 +32312,29 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2972962388049661126, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 1725137379}
   m_SourcePrefab: {fileID: 100100000, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
 --- !u!4 &1725137377 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5073916396317218732, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
   m_PrefabInstance: {fileID: 1725137376}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1725137378 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2972962388049661126, guid: 8a0071ec04efa6b47b72e7bcecf1122f, type: 3}
+  m_PrefabInstance: {fileID: 1725137376}
+  m_PrefabAsset: {fileID: 0}
+--- !u!81 &1725137379
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725137378}
+  m_Enabled: 1
 --- !u!1 &1758350100
 GameObject:
   m_ObjectHideFlags: 0
