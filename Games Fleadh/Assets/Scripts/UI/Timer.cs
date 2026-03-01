@@ -76,4 +76,13 @@ public class Timer : MonoBehaviour
 
         return string.Format("{0:00}:{1:00}:{2:000}", minutes, seconds, milliseconds);
     }
+
+    /*public void ResetAllPBs()
+    {
+        PlayerPrefs.DeleteAll();
+        PlayerPrefs.Save();
+
+        personalBest = -1f;
+        personalBestText.text = "Personal Best: --:--:---";
+    }*/
 }
