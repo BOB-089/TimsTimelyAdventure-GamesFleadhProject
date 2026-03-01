@@ -26,7 +26,7 @@ public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
     {
         rb = gameObject.GetComponent<Rigidbody2D>();
         animator = gameObject.GetComponent<Animator>();
-        audioSource = transform.Find("audioSource").GetComponent<AudioSource>();
+        audioSource = transform.Find("AudioSource").GetComponent<AudioSource>();
         pauseMenu = FindFirstObjectByType<PauseMenu>(FindObjectsInactive.Include);
         baseCollider = GetComponent<PolygonCollider2D>();
         baseGroundCheck = transform.Find("GroundCheck").GetComponent<CapsuleCollider2D>();

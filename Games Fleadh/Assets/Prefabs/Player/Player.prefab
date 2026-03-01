@@ -529,7 +529,7 @@ MonoBehaviour:
   grounded: 0
   gravityDirection: {x: 0, y: 0}
   moveAxis: {x: 0, y: 0}
-  mainAudioSource: {fileID: 0}
+  audioSource: {fileID: 0}
 --- !u!114 &6650809476270202248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -641,7 +641,7 @@ GameObject:
   - component: {fileID: 2870383152015356421}
   - component: {fileID: 6477503494564680130}
   m_Layer: 6
-  m_Name: bodyChecks
+  m_Name: BodyChecks
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -754,7 +754,7 @@ GameObject:
   - component: {fileID: 7750192557955405816}
   - component: {fileID: 7335246451740340694}
   m_Layer: 0
-  m_Name: audioSource
+  m_Name: AudioSource
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

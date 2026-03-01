@@ -22,7 +22,7 @@ public class AttackZone : MonoBehaviour
         owner = transform.parent.gameObject;
         Health = player.GetComponent<Health>();
         animator = owner.GetComponent<Animator>();
-        audioSource = owner.transform.Find("audioSource").GetComponent<AudioSource>();
+        audioSource = owner.transform.Find("AudioSource").GetComponent<AudioSource>();
     }
 
     private void OnTriggerStay2D(Collider2D collision)

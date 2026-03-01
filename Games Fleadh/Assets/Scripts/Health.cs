@@ -17,7 +17,7 @@ public class Health : MonoBehaviour
     void Start()
     {
         health = maxHealth;
-        audioSource = transform.Find("audioSource").GetComponent<AudioSource>();
+        audioSource = transform.Find("AudioSource").GetComponent<AudioSource>();
     }
 
     void Update()
@@ -32,7 +32,7 @@ public class Health : MonoBehaviour
 
     public void Damage()
     {
-        Vector3 bloodSpawnPos = transform.Find("audioSource").position;
+        Vector3 bloodSpawnPos = audioSource.transform.position;
         bloodSpawnPos.z = 1f;
         Instantiate(blood, bloodSpawnPos, Quaternion.identity);
         health--;

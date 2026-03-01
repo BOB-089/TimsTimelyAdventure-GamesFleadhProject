@@ -17,6 +17,8 @@ public class SlimeMovement : MonoBehaviour
     private Collider2D wallCheck;
     private Animator animator;
     private AudioSource audioSource;
+    [SerializeField] private AudioClip jump;
+    [SerializeField] private AudioClip land;
 
     void Start()
     {
@@ -27,7 +29,7 @@ public class SlimeMovement : MonoBehaviour
         groundAheadCheck = transform.Find("GroundAheadCheck").GetComponent<Collider2D>();
         wallCheck = transform.Find("WallCheck").GetComponent<Collider2D>();
         animator = GetComponent<Animator>();
-        audioSource = transform.Find("audioSource").GetComponent<AudioSource>();
+        audioSource = transform.Find("AudioSource").GetComponent<AudioSource>();
     }
 
     void Update()
@@ -39,12 +41,12 @@ public class SlimeMovement : MonoBehaviour
         if (!wasGrounded && grounded)
         {
             animator.SetTrigger("Land");
+            audioSource.PlayOneShot(land);
         }
 
         wasGrounded = grounded;
 
-        if (grounded)
-            jumpTimer -= Time.deltaTime;
+        if (grounded) { jumpTimer -= Time.deltaTime; }
 
         if (jumpTimer <= 0f)
         {
@@ -69,6 +71,7 @@ public class SlimeMovement : MonoBehaviour
     public void Jump()
     {
         animator.SetTrigger("Jump");
+        audioSource.PlayOneShot(jump);
         Vector2 moveAxis = slimeManager.moveAxis;
         Vector2 gravityDir = slimeManager.gravityDirection;
         float facing = Mathf.Sign(transform.localScale.x);

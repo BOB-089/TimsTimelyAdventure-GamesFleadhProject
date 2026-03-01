@@ -303,6 +303,8 @@ MonoBehaviour:
   jumpHorizontalForce: 5
   jumpInterval: 1
   dead: 0
+  jump: {fileID: 8300000, guid: 7b0d57d5a02cec7469aec34ced5f1a80, type: 3}
+  land: {fileID: 8300000, guid: b64f77e56ebfe714396e32a582416cc2, type: 3}
 --- !u!114 &2253579517605015691
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -425,7 +427,7 @@ GameObject:
   - component: {fileID: 2075927184553963411}
   - component: {fileID: 6272531499118668570}
   m_Layer: 0
-  m_Name: audioSource
+  m_Name: AudioSource
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -440,7 +442,7 @@ Transform:
   m_GameObject: {fileID: 5684382377658971524}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: -20}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -458,8 +460,8 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
-  m_Volume: 1
+  m_PlayOnAwake: 0
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -468,9 +470,9 @@ AudioSource:
   Priority: 128
   DopplerLevel: 1
   MinDistance: 1
-  MaxDistance: 500
+  MaxDistance: 10
   Pan2D: 0
-  rolloffMode: 0
+  rolloffMode: 1
   BypassEffects: 0
   BypassListenerEffects: 0
   BypassReverbZones: 0
@@ -503,7 +505,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
