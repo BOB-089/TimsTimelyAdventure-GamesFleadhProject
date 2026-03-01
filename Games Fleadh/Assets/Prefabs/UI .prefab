@@ -2352,6 +2352,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1dfce2f2767f8934184551d5a8a52684, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
+  mixer: {fileID: 24100000, guid: 48c62357286aad242b3998a6a1a22efd, type: 2}
 --- !u!1 &8080119346691190803
 GameObject:
   m_ObjectHideFlags: 0

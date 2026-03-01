@@ -4,6 +4,7 @@ using UnityEditor.Search;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.Audio;
 
 public class PauseMenu : MonoBehaviour 
 {
@@ -11,6 +12,7 @@ public class PauseMenu : MonoBehaviour
     private PlayerManager playerManager;
     private GameObject pauseMenu;
     private AudioSource menuAudioSource;
+    public AudioMixer mixer;
 
     private void Start()
     {
@@ -18,6 +20,11 @@ public class PauseMenu : MonoBehaviour
         playerManager = player?.GetComponent<PlayerManager>();
         menuAudioSource = GameObject.Find("MenuAudioSource").GetComponent<AudioSource>();
         pauseMenu = transform.Find("PauseMenu")?.gameObject;
+    }
+
+    private void Update()
+    {
+        mixer.SetFloat("Pitch", Time.timeScale);
     }
 
     private void ClearBlood()
