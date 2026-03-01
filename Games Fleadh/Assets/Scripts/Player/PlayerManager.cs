@@ -20,13 +20,13 @@ public class PlayerManager : MonoBehaviour, IUseDirectionalGravity
     private PauseMenu pauseMenu;
 
 
-    [HideInInspector] public AudioSource mainAudioSource;
+    [HideInInspector] public AudioSource audioSource;
 
     void Awake()
     {
         rb = gameObject.GetComponent<Rigidbody2D>();
         animator = gameObject.GetComponent<Animator>();
-        mainAudioSource = transform.Find("audioSource").GetComponent<AudioSource>();
+        audioSource = transform.Find("audioSource").GetComponent<AudioSource>();
         pauseMenu = FindFirstObjectByType<PauseMenu>(FindObjectsInactive.Include);
         baseCollider = GetComponent<PolygonCollider2D>();
         baseGroundCheck = transform.Find("GroundCheck").GetComponent<CapsuleCollider2D>();

@@ -307,8 +307,8 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.17963162, y: 0.9884163}
-      - {x: -0.19314963, y: 0.9923537}
+    - - {x: 0.14414631, y: 0.94069463}
+      - {x: -0.14909889, y: 0.94218475}
       - {x: -0.42855164, y: 0.72990316}
       - {x: -0.5042604, y: -0.060415715}
       - {x: -0.7202193, y: -0.8539422}
@@ -546,7 +546,17 @@ MonoBehaviour:
   accelerationTime: 0.3
   sprintMultiplier: 3
   decelerationMultiplier: 10
-  steps: []
+  steps:
+  - {fileID: 8300000, guid: 50c9fd57fa690d94b9f8cb6b21dcc03f, type: 3}
+  - {fileID: 8300000, guid: 24f6f1dfc2a01684b9996f3c3424855a, type: 3}
+  - {fileID: 8300000, guid: 58fd33e15dc3b114daa735b595f0a6df, type: 3}
+  - {fileID: 8300000, guid: 882cc51168f74374e96e70f7b1ac6973, type: 3}
+  - {fileID: 8300000, guid: 1ccbaeb69715fac4e9b8baa47a934a99, type: 3}
+  - {fileID: 8300000, guid: e8c520fb1919473449ec179656d36757, type: 3}
+  - {fileID: 8300000, guid: 18e4941d66301854ea3837f74c9d4b34, type: 3}
+  - {fileID: 8300000, guid: ab13d9d4941ccb644b8eb3c831df75e3, type: 3}
+  - {fileID: 8300000, guid: 31bc06a22e253614abd78c8d79847e6e, type: 3}
+  - {fileID: 8300000, guid: c840e2671478aa3499b3bd16b64f1120, type: 3}
 --- !u!114 &7009855632936605732
 MonoBehaviour:
   m_ObjectHideFlags: 0

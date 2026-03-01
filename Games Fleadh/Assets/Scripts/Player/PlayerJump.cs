@@ -20,7 +20,7 @@ public class PlayerJump : MonoBehaviour
     private PlayerManager playerManager;
     private Rigidbody2D rb;
     private Animator animator;
-    private AudioSource mainAudioSource;
+    private AudioSource audioSource;
     [SerializeField] private AudioClip jump;
     [SerializeField] private AudioClip land;
 
@@ -29,7 +29,7 @@ public class PlayerJump : MonoBehaviour
         playerManager = GetComponent<PlayerManager>();
         rb = playerManager.rb;
         animator = playerManager.animator;
-        mainAudioSource = playerManager.mainAudioSource;
+        audioSource = playerManager.audioSource;
     }
 
     private void Update()
@@ -47,7 +47,7 @@ public class PlayerJump : MonoBehaviour
     {
         groundCheck = playerManager.groundCheck;
         playerManager.grounded = groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"));
-        gravityAxisVelocity = Vector2.Dot(rb.linearVelocity, playerManager.gravityDirection); // Vector.Dot returns -1 if moving against gravity otherwise returns 1
+        gravityAxisVelocity = Vector2.Dot(rb.linearVelocity, playerManager.gravityDirection);
         if (playerManager.grounded) //Landing
         {
             isJumping = false;
@@ -58,19 +58,25 @@ public class PlayerJump : MonoBehaviour
             {
                 animator.SetTrigger("Land");
                 animator.ResetTrigger("Jump");
-                mainAudioSource.PlayOneShot(land, Mathf.InverseLerp(0f, 10f, Mathf.Abs(gravityAxisVelocity)));
+                audioSource.PlayOneShot(land);
                 wasAirborne = false;
             }
         }
         else //Coyote CountDown while airborne
         {
-            if (coyoteTimeCounter > 0) { coyoteTimeCounter -= Time.deltaTime; }
-            wasAirborne = true;
+            if (coyoteTimeCounter > 0) 
+            { 
+                coyoteTimeCounter -= Time.deltaTime; 
+            }
+            else
+            {
+                wasAirborne = true;
+            }
         }
 
         if (!isJumping && coyoteTimeCounter > 0f && jumpBufferCounter > 0) //Jump
         {
-            mainAudioSource.PlayOneShot(jump, 2f);
+            audioSource.PlayOneShot(jump, 2f);
             rb.linearVelocity -= playerManager.gravityDirection * gravityAxisVelocity; // removes velocity along gravity axis for pure jump
             rb.AddForce(jumpForce * -playerManager.gravityDirection, ForceMode2D.Impulse);
             isJumping = true;

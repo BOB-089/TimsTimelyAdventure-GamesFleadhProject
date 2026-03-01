@@ -16,7 +16,7 @@ public class PlayerMovement : MonoBehaviour
     private PlayerManager playerManager;
     private Rigidbody2D rb;
     private Animator animator;
-    private AudioSource mainAudioSource;
+    private AudioSource audioSource;
     [SerializeField] public AudioClip[] steps;
 
     void Start()
@@ -24,7 +24,7 @@ public class PlayerMovement : MonoBehaviour
         playerManager = GetComponent<PlayerManager>();
         rb = playerManager.rb;
         animator = playerManager.animator;
-        mainAudioSource = playerManager.mainAudioSource;
+        audioSource = playerManager.audioSource;
     }
 
     void Update()
@@ -60,5 +60,5 @@ public class PlayerMovement : MonoBehaviour
         moveDirection = playerManager.moveAxis * input;
     }
 
-    public void step() { if (playerManager.grounded) { mainAudioSource.PlayOneShot(steps[Random.Range(0, steps.Length)]); } }
+    public void step() { if (playerManager.grounded) { audioSource.PlayOneShot(steps[Random.Range(0, steps.Length)]); } }
 }
