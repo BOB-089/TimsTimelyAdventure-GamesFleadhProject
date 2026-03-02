@@ -1904,6 +1904,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1902637613}
     m_Modifications:
+    - target: {fileID: 1010814362485351080, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
+      propertyPath: m_MatchWidthOrHeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1010814362485351080, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 450
+      objectReference: {fileID: 0}
     - target: {fileID: 2404432219069368996, guid: bde7526955110b24dae96f55f1ccd60d, type: 3}
       propertyPath: m_Camera
       value: 

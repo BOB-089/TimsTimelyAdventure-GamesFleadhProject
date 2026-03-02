@@ -1,6 +1,3 @@
-using TMPro;
-using Unity.VisualScripting.Antlr3.Runtime;
-using UnityEditor.Search;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
