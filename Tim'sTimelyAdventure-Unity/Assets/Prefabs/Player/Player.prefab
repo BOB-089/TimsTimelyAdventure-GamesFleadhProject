@@ -589,7 +589,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   projectile: {fileID: 2445567549919680883, guid: ef7e6bf7bce6b054e9d11e701a3ef61f, type: 3}
-  freezeDuration: 1.5
+  freezeDuration: 2
   slowSpeed: 0.25
   slowRate: 2
   slowMeterMax: 3
@@ -790,7 +790,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 01ba0ecdc33288145abafb0a640caabd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrapDamage
-  damageInterval: 3
+  damageInterval: 1
   reentryCooldownDuration: 0.1
 --- !u!1 &7437409585976768814
 GameObject:

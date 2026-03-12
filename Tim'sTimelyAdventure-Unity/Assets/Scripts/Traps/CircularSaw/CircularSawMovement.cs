@@ -2,7 +2,8 @@ using UnityEngine;
 
 public class CircularSawMovement : MonoBehaviour
 {
-    [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] private float moveSpeed = 20f;
+    [SerializeField] private float maxSpeed = 5f;
     [SerializeField] private float stickForce = 0.5f;
 
     private Collider2D groundCheck;
@@ -89,7 +90,13 @@ public class CircularSawMovement : MonoBehaviour
         if (velocity != Vector2.zero)
         {
             released = false;
-            rb.linearVelocity = velocity.normalized * moveSpeed;
+            //rb.linearVelocity = velocity.normalized * moveSpeed;
+            rb.AddForce(velocity.normalized * moveSpeed, ForceMode2D.Force);
+
+            if (rb.linearVelocity.sqrMagnitude > maxSpeed * maxSpeed)
+            {
+                rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
+            }
         }
         else if (!released)
         {

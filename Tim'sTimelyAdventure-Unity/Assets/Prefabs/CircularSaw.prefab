@@ -475,7 +475,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6d8e7e08aa685c46b7089a3d7498c9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  moveSpeed: 10
+  moveSpeed: 999
+  maxSpeed: 5
   stickForce: 0.5
 --- !u!114 &1568548377502678846
 MonoBehaviour:
