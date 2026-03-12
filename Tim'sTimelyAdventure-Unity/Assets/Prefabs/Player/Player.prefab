@@ -652,7 +652,7 @@ GameObject:
   - component: {fileID: 2870383152015356421}
   - component: {fileID: 3466061356318235987}
   - component: {fileID: 6477503494564680130}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: BodyChecks
   m_TagString: Untagged
   m_Icon: {fileID: 0}

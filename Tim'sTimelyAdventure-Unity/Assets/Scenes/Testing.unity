@@ -4117,6 +4117,10 @@ PrefabInstance:
       value: CircularSaw (3)
       objectReference: {fileID: 0}
     - target: {fileID: 7193189182464528242, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7193189182464528242, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.370331
       objectReference: {fileID: 0}
@@ -4223,11 +4227,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4360254030984126067, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.16000175
+      value: -0.15999985
       objectReference: {fileID: 0}
     - target: {fileID: 5245553281771416973, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.15999794
+      value: -0.15999985
       objectReference: {fileID: 0}
     - target: {fileID: 5940435725581893096, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -4235,7 +4239,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6031582519131140881, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.07499695
+      value: -0.07500172
       objectReference: {fileID: 0}
     - target: {fileID: 6161268343604954237, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -4526,7 +4530,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1320538620143029784, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.12020016
+      value: -0.1201992
       objectReference: {fileID: 0}
     - target: {fileID: 2815934370155498355, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -4534,11 +4538,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2896471527299161291, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.1600008
+      value: -0.15999985
       objectReference: {fileID: 0}
     - target: {fileID: 4360254030984126067, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.15999985
+      value: -0.16000175
       objectReference: {fileID: 0}
     - target: {fileID: 5245553281771416973, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
@@ -4546,15 +4550,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5940435725581893096, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.15999985
+      value: -0.16000175
       objectReference: {fileID: 0}
     - target: {fileID: 6031582519131140881, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.07500172
+      value: -0.07499695
       objectReference: {fileID: 0}
     - target: {fileID: 6161268343604954237, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.15980053
+      value: -0.15979958
       objectReference: {fileID: 0}
     - target: {fileID: 6467854031495441939, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_Name
@@ -4570,7 +4574,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8011587678413635872, guid: 4e9dc57de037c3a439bb61d5592f1002, type: 3}
       propertyPath: m_ConnectedAnchor.y
-      value: -0.1600008
+      value: -0.15999985
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -7929,21 +7933,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1564140770}
     m_Modifications:
-    - target: {fileID: 3443747505427381893, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
-      propertyPath: moveSpeed
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 3644816328112742447, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
-      propertyPath: MinDistance
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4454120447900563627, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
       propertyPath: m_Name
       value: CircularSaw (2)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4454120447900563627, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7193189182464528242, guid: 665775fc57c66d04eb7fcfd75e726fd4, type: 3}
       propertyPath: m_LocalScale.x
