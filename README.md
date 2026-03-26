@@ -26,4 +26,5 @@
   <li>Sort all folder files, delete old game assets not wanted</li>
   <li>Ideas such as Ice (force) and gravity gun</li>
   <li>Go to sprite editor and make some custom sprites</li>
+  <li>Portals and other ideas for effectors</li>
 </ul>
