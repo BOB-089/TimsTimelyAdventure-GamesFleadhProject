@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5225276693236073138}
   - component: {fileID: 4904466445631189198}
   - component: {fileID: 5496191864280163907}
+  - component: {fileID: 2908705183290039468}
   m_Layer: 0
   m_Name: BodyChecks
   m_TagString: Untagged
@@ -96,6 +97,33 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TrapDamage
   damageInterval: 3
   reentryCooldownDuration: 0.5
+--- !u!50 &2908705183290039468
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1507817183777658395}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &1873887794896034623
 GameObject:
   m_ObjectHideFlags: 0
@@ -336,6 +364,7 @@ MonoBehaviour:
   dead: 0
   blood: {fileID: 6931810053304676727, guid: 859430b41955ef24cb0395948615ac6b, type: 3}
   hurt: {fileID: 8300000, guid: 31aeef6c01b0d4b4fab9a05e1879dac0, type: 3}
+  heal: {fileID: 0}
 --- !u!114 &516935602008204906
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -358,6 +387,7 @@ GameObject:
   m_Component:
   - component: {fileID: 28839173555876714}
   - component: {fileID: 2356604312541625578}
+  - component: {fileID: 928786670331826396}
   m_Layer: 0
   m_Name: WallCheck
   m_TagString: Untagged
@@ -417,6 +447,33 @@ CapsuleCollider2D:
   m_Offset: {x: 1, y: 2}
   m_Size: {x: 0.2, y: 1}
   m_Direction: 0
+--- !u!50 &928786670331826396
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3119741240664040490}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &5684382377658971524
 GameObject:
   m_ObjectHideFlags: 0
@@ -556,6 +613,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2390122061190930510}
   - component: {fileID: 7193648536566444690}
+  - component: {fileID: 168907699366529645}
   m_Layer: 0
   m_Name: GroundCheck
   m_TagString: Untagged
@@ -615,6 +673,33 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: -0.5}
   m_Size: {x: 1, y: 0.25}
   m_Direction: 1
+--- !u!50 &168907699366529645
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5798400405487511808}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &5918949954253168856
 GameObject:
   m_ObjectHideFlags: 0
@@ -625,6 +710,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7607236380246058435}
   - component: {fileID: 2740046948438440918}
+  - component: {fileID: 5716443561627170658}
   m_Layer: 0
   m_Name: GroundAheadCheck
   m_TagString: Untagged
@@ -684,6 +770,33 @@ CapsuleCollider2D:
   m_Offset: {x: 2.5, y: -0.5}
   m_Size: {x: 0.2, y: 2}
   m_Direction: 0
+--- !u!50 &5716443561627170658
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5918949954253168856}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &7200024953434942917
 GameObject:
   m_ObjectHideFlags: 0
@@ -695,6 +808,7 @@ GameObject:
   - component: {fileID: 4065908864822889622}
   - component: {fileID: 3904729481831808960}
   - component: {fileID: 6646615213891844031}
+  - component: {fileID: 5008215444832642696}
   m_Layer: 0
   m_Name: AttackZone
   m_TagString: Untagged
@@ -790,6 +904,33 @@ MonoBehaviour:
   attackDelay: 0
   attack: {fileID: 8300000, guid: 1632c4683817f5246800d2b5a1699e01, type: 3}
   dead: 0
+--- !u!50 &5008215444832642696
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7200024953434942917}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &7801883366577147409
 GameObject:
   m_ObjectHideFlags: 0
@@ -800,6 +941,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6889767541732267875}
   - component: {fileID: 8144428611655384104}
+  - component: {fileID: 7969163490735737286}
   m_Layer: 0
   m_Name: AgroZone
   m_TagString: Untagged
@@ -858,3 +1000,30 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 3
+--- !u!50 &7969163490735737286
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7801883366577147409}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
