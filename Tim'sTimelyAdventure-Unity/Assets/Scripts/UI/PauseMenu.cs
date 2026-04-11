@@ -35,6 +35,7 @@ public class PauseMenu : MonoBehaviour
     public void Level1() { ClearBlood(); SceneManager.LoadScene("Level1"); }
     public void Level2() { ClearBlood(); SceneManager.LoadScene("Level2"); }
     public void Level3() { ClearBlood(); SceneManager.LoadScene("Level3"); }
+    public void Level4() { ClearBlood(); SceneManager.LoadScene("Level4"); }
 
     public void Pause()
     {
