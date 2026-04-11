@@ -1,3 +1,4 @@
+using UnityEditor.VersionControl;
 using UnityEngine;
 
 public class SlimeMovement : MonoBehaviour
@@ -10,11 +11,13 @@ public class SlimeMovement : MonoBehaviour
     private bool wasGrounded = true;
     [HideInInspector] public bool dead;
 
+    private GameObject player;
     private SlimeManager slimeManager;
     private Rigidbody2D rb;
     private Collider2D groundCheck;
     private Collider2D groundAheadCheck;
-    private Collider2D wallCheck;
+    private Collider2D wallCheck; 
+    private Collider2D agroZone;
     private Animator animator;
     private AudioSource audioSource;
     [SerializeField] private AudioClip jump;
@@ -22,12 +25,14 @@ public class SlimeMovement : MonoBehaviour
 
     void Start()
     {
+        player = GameObject.Find("Player");
         slimeManager = GetComponent<SlimeManager>();
         rb = GetComponent<Rigidbody2D>();
         jumpTimer = jumpInterval;
         groundCheck = transform.Find("GroundCheck").GetComponent<Collider2D>();
         groundAheadCheck = transform.Find("GroundAheadCheck").GetComponent<Collider2D>();
         wallCheck = transform.Find("WallCheck").GetComponent<Collider2D>();
+        agroZone = transform.Find("AgroZone").GetComponent<Collider2D>();
         animator = GetComponent<Animator>();
         audioSource = transform.Find("AudioSource").GetComponent<AudioSource>();
     }
@@ -35,6 +40,8 @@ public class SlimeMovement : MonoBehaviour
     void Update()
     {
         if (dead || slimeManager.frozen) return;
+
+        if (agroZone.IsTouchingLayers(LayerMask.GetMask("Player"))) { Chase(); }
 
         grounded = groundCheck.IsTouchingLayers(LayerMask.GetMask("Ground"));
 
@@ -80,18 +87,15 @@ public class SlimeMovement : MonoBehaviour
         rb.AddForce(horizontal + vertical, ForceMode2D.Impulse);
     }
 
-    void OnTriggerStay2D(Collider2D collision)
+    void Chase()
     {
         if (dead || slimeManager.frozen) return;
 
-        if (collision.CompareTag("Player"))
-        {
-            Vector2 toPlayer = (collision.transform.position - transform.position).normalized;
-            float playerDirectionOnAxis = Vector2.Dot(toPlayer, slimeManager.moveAxis);
-            Vector3 scale = transform.localScale;
-            scale.x = Mathf.Sign(playerDirectionOnAxis) * Mathf.Abs(scale.x);
-            transform.localScale = scale;
-        }
+        Vector2 toPlayer = (player.transform.position - transform.position).normalized;
+        float playerDirectionOnAxis = Vector2.Dot(toPlayer, slimeManager.moveAxis);
+        Vector3 scale = transform.localScale;
+        scale.x = Mathf.Sign(playerDirectionOnAxis) * Mathf.Abs(scale.x);
+        transform.localScale = scale;
     }
 
     void OnCollisionEnter2D(Collision2D collision)
