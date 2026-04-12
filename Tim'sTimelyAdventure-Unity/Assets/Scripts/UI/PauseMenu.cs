@@ -32,8 +32,8 @@ public class PauseMenu : MonoBehaviour
         }
     }
 
-    public void Level1() { ClearBlood(); SceneManager.LoadScene("Level1"); }
-    public void Level2() { ClearBlood(); SceneManager.LoadScene("Level2"); }
+    public void Level1() { ClearBlood(); SceneManager.LoadScene("Physics Lvl1"); }
+    public void Level2() { ClearBlood(); SceneManager.LoadScene("Physics Lvl2"); }
     public void Level3() { ClearBlood(); SceneManager.LoadScene("Level3"); }
 
     public void Pause()
