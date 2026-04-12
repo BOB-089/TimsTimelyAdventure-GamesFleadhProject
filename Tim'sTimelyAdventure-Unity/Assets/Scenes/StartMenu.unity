@@ -894,7 +894,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 8849fe4f6b6d72843bfbbce44a3cfe1a, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.402
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -2122,5 +2122,5 @@ SceneRoots:
   m_Roots:
   - {fileID: 1261372514}
   - {fileID: 1902637613}
-  - {fileID: 1203896248}
   - {fileID: 209970645}
+  - {fileID: 1203896248}
