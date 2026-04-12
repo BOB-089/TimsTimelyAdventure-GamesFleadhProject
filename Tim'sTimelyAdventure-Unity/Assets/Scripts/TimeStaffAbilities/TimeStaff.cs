@@ -82,7 +82,7 @@ public class TimeStaff : MonoBehaviour
 
     public void FreezeObject(Rigidbody2D objRb)
     {
-        if (frozenObjRb == objRb)
+        if (frozenObjRb == objRb) // keep same object frozen
         {
             StopAllCoroutines();
             StartCoroutine(UnFreezeTimer(objRb));
@@ -100,7 +100,6 @@ public class TimeStaff : MonoBehaviour
         objRb.GetComponent<Animator>().speed = 0f;
         objRb.GetComponent<IFreezable>().OnFreeze();
         objRb.GetComponent<SpriteRenderer>().color = Color.cyan;
-
         activeFreezeCircle = Instantiate(freezeCirclePrefab, objRb.transform.position, Quaternion.identity);
         activeFreezeCircle.transform.SetParent(objRb.transform, worldPositionStays: true);
         Vector3 p = objRb.transform.lossyScale;

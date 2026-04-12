@@ -29,7 +29,7 @@ public class CircularSawMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        directionSign = transform.localScale.x >= 0 ? 1 : -1;
+        directionSign = transform.localScale.x >= 0 ? 1 : -1; // set direction
         Collider2D actualLeftWallCheck = directionSign == 1 ? leftWallCheck : rightWallCheck;
         Collider2D actualRightWallCheck = directionSign == 1 ? rightWallCheck : leftWallCheck;
 
@@ -90,7 +90,6 @@ public class CircularSawMovement : MonoBehaviour
         if (velocity != Vector2.zero)
         {
             released = false;
-            //rb.linearVelocity = velocity.normalized * moveSpeed;
             rb.AddForce(velocity.normalized * moveSpeed, ForceMode2D.Force);
 
             if (rb.linearVelocity.sqrMagnitude > maxSpeed * maxSpeed)
@@ -98,7 +97,7 @@ public class CircularSawMovement : MonoBehaviour
                 rb.linearVelocity = rb.linearVelocity.normalized * maxSpeed;
             }
         }
-        else if (!released)
+        else if (!released) // Remove velocity when collision stops
         {
             rb.linearVelocity = new Vector2(0f, 0f);
             released = true;
